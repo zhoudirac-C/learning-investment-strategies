@@ -1,4 +1,11 @@
 # 操作日志
+## 2026-12-04 | qing-learning ingest | 鳄鱼派 11/19 公众号 claims 提取（8 条，001~008）
+
+- 来源：公众号「像鳄鱼一样思考」11/19 18:00（人类的赞歌）；raw 文件 `sources/original/wechat/2026-11-19-股市：人类的赞歌（2026.11.19）.md`
+- Claims：`knowledge/claims/claim-20261119-001.yaml` ~ `claim-20261119-008.yaml`
+- 核心：海外机构三大拥挤交易；国产替代保卫战（中芯华虹顶住）；空头是最大多头（空平正反馈）；贵出贱取交易原则；融资平仓机制解释；冰冰冰点进冻库；普跌极限判断；咬牙坚持星星之火
+- wiki 已建 `knowledge/wiki/每日复盘/2026-11-19-鳄鱼派-人类的赞歌公众号.md`；claims/index.md 和 wiki/index.md 已更新
+
 ## 2026-12-04 | qing-learning ingest | 鳄鱼派 11/18 公众号 claims 提取（9 条，001~009）
 
 - 来源：公众号「像鳄鱼一样思考」11/18 18:00（破局靠先锋）；raw 文件 `sources/original/wechat/2026-11-18-股市：破局靠先锋（2026.11.18）.md`
