@@ -1,4 +1,11 @@
 # 操作日志
+## 2026-12-04 | qing-learning ingest | 鳄鱼派 11/17 公众号 claims 提取（10 条，001~010）
+
+- 来源：公众号「像鳄鱼一样思考」11/17 18:00（加速赶底）；raw 文件 `sources/original/wechat/2026-11-17-股市：加速赶底（2026.11.17）.md`
+- Claims：`knowledge/claims/claim-20261117-001.yaml` ~ `claim-20261117-010.yaml`
+- 核心：B浪反弹历史对比；核心权重分层（茅台迈瑞右侧/宁德阳光东财筑底/寒王海王酝酿）；科技未止跌内因外因分析；加速赶底信号确认；反弹幅度预判（指数20%/个股40-50%）；抄底不追高
+- wiki 已建 `knowledge/wiki/每日复盘/2026-11-17-鳄鱼派-加速赶底公众号.md`；claims/index.md 和 wiki/index.md 已更新
+
 ## 2026-12-04 | qing-learning ingest | 鳄鱼派 11/16 公众号 claims 提取（13 条，001~013）
 
 - 来源：公众号「像鳄鱼一样思考」11/16 18:00（一模一样）；raw 文件 `sources/original/wechat/2026-11-16-股市：一模一样（2026.11.16）.md`
