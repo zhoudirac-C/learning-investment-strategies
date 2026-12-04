@@ -1,4 +1,12 @@
 # 操作日志
+## 2026-12-04 | qing-learning ingest | 鳄鱼派 11/20-11/25 公众号 claims 批量提取（25 条）
+
+- 11-20 长征到哪一步？: 8 条 claims (001-008)
+- 11-23 闯关腊子口: 4 条 claims (001-004)
+- 11-24 轮流攀崖: 7 条 claims (001-007)
+- 11-25 还闯得过去吗？: 6 条 claims (001-006)
+- wiki 已建 4 篇；claims/index.md 和 wiki/index.md 已更新
+
 ## 2026-12-04 | qing-learning ingest | 鳄鱼派 11/19 公众号 claims 提取（8 条，001~008）
 
 - 来源：公众号「像鳄鱼一样思考」11/19 18:00（人类的赞歌）；raw 文件 `sources/original/wechat/2026-11-19-股市：人类的赞歌（2026.11.19）.md`
