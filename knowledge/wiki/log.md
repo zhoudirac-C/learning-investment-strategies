@@ -1,4 +1,11 @@
 # 操作日志
+## 2026-12-04 | qing-learning ingest | 鳄鱼派 11/16 公众号 claims 提取（13 条，001~013）
+
+- 来源：公众号「像鳄鱼一样思考」11/16 18:00（一模一样）；raw 文件 `sources/original/wechat/2026-11-16-股市：一模一样（2026.11.16）.md`
+- Claims：`knowledge/claims/claim-20261116-001.yaml` ~ `claim-20261116-013.yaml`
+- 核心：行情定性为荒诞延续；高股息对冲策略；龙哥不救赌徒尾盘捡便宜；AI 信仰将逐步弱化；未来或高股息+核心资产或多板块轮动；强调交易纪律不要追涨杀跌
+- wiki 已建 `knowledge/wiki/每日复盘/2026-11-16-鳄鱼派-一模一样公众号.md`；claims/index.md 和 wiki/index.md 已更新
+
 ## 2026-11-14 | qing-learning ingest | 鳄鱼派 11/10 公众号 补全 wiki 索引（7 条，001~007）
 
 - 来源：公众号「像鳄鱼一样思考」11/10 18:00（坐轿子，起起伏伏）；claims 已存在 `knowledge/claims/claim-20261110-001.yaml` ~ `claim-20261110-007.yaml`
