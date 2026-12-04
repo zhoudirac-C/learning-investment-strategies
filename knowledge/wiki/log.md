@@ -1,4 +1,11 @@
 # 操作日志
+## 2026-12-04 | qing-learning ingest | 鳄鱼派 11/18 公众号 claims 提取（9 条，001~009）
+
+- 来源：公众号「像鳄鱼一样思考」11/18 18:00（破局靠先锋）；raw 文件 `sources/original/wechat/2026-11-18-股市：破局靠先锋（2026.11.18）.md`
+- Claims：`knowledge/claims/claim-20261118-001.yaml` ~ `claim-20261118-009.yaml`
+- 核心：资金往国产替代聚集；昇腾产业链巨头定位；国产替代从题材到订单；科创50当先锋突围；弹性半仓顶格；全军希望打造良性循环
+- wiki 已建 `knowledge/wiki/每日复盘/2026-11-18-鳄鱼派-破局靠先锋公众号.md`；claims/index.md 和 wiki/index.md 已更新
+
 ## 2026-12-04 | qing-learning ingest | 鳄鱼派 11/17 公众号 claims 提取（10 条，001~010）
 
 - 来源：公众号「像鳄鱼一样思考」11/17 18:00（加速赶底）；raw 文件 `sources/original/wechat/2026-11-17-股市：加速赶底（2026.11.17）.md`
