@@ -1,0 +1,281 @@
+{
+  "batch_id": "batch-006",
+  "reviews": [
+    {
+      "claim_id": "claim-20261015-002-k",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 逐字支持下跌时不肯左侧买入、右侧来临时犹豫、反弹结束后才集中进场的群体行为序列；这是可复用的行为观察，但当前只有一个来源日期，且原文没有定义止跌、右侧和反弹结束的识别标准，不能直接形成终态新规则。",
+      "evidence_quote": "每当市场跌起来像刹不住的时候，人们都不想左侧捡便宜，但止跌后，右侧行情来临时也犹豫不决，最终反弹结束了再进场梭哈。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需聚合其他日期的同类行为证据，并补充左侧、右侧及反弹末端的可识别条件后再评估新增 pattern。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "left-right-entry-behavior",
+      "theme_name": "左侧恐慌与右侧犹豫行为",
+      "candidate_pattern": {
+        "slug": "left-right-entry-behavior",
+        "name": "左侧恐慌与右侧犹豫的末端追入",
+        "description": "群体在市场下跌不止时不愿左侧捡便宜，止跌后右侧行情来临时仍犹豫，往往到反弹结束后才集中进场梭哈。",
+        "trigger": [
+          "IF 市场下跌且看似止不住 THEN 观察群体是否不愿左侧捡便宜",
+          "IF 止跌后右侧行情来临 THEN 观察群体是否仍犹豫不决",
+          "IF 反弹结束 THEN 观察群体是否才集中进场梭哈"
+        ],
+        "steps": [
+          "观察下跌阶段的左侧买入意愿",
+          "观察止跌后的右侧参与意愿",
+          "识别反弹末端的集中追入行为"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若群体在下跌阶段积极左侧买入、右侧出现后及时参与，且不在反弹末端集中追入，则该行为序列不成立。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261016-005-a",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 原文是评级栏目的更新安排和评论区吐槽说明。暂停更新属于内容生产选择，没有提出可复用的交易信号、市场机制或风控规则，不应包装成交易方法论新主题。",
+      "evidence_quote": "最近更新的评级暂停，因为行情持续萎靡，确实没有太大看点，大家也是一肚子火，这篇文章评论区开放吐槽",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅为栏目更新安排，无交易规则内容。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261016-005-b",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 只陈述当天卫浴电器和半导体设备资金流入并触发监控的盘面事实，没有给出异动监控的通用触发阈值、后续操作或失效条件，属于当日行情记录。",
+      "evidence_quote": "稍微有看点的就是今天盘面异动，卫浴电器和半导体设备资金流入触发了异动监控。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "当日板块异动记录，不形成独立规则证据。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261016-005-c",
+      "decision": "observing",
+      "pattern_id": "gator-ch56-2026-10-16-10-22",
+      "rationale": "raw 是对前一交易日同步回购、发利好及护盘资金买宽基的单日推断，并未把这一组合表述为普遍规则；它也没有直接满足 ch56 的“优质资产到前期平台且上证50ETF放量则进入捡便宜窗口”条件，故既不能 reinforce 既有触发器，也不足以 refine。",
+      "evidence_quote": "昨天收盘后肯定是有窗口指导了，不约而同的开始回购开始发利好，就连最近抠搜的汪汪队都买了不少宽基。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需更多日期验证“同步回购/发利好+护盘资金买宽基”是否被持续用作窗口指导信号，并明确其与 ch56 捡便宜触发条件的区别；当前不把单日推断写成规则。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "window-guidance-support-signals",
+      "theme_name": "窗口指导与护盘同步信号",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261016-005-d",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 确实把科创50抹平年内涨幅、继续下跌不好交代与融资联系起来，但采用的是针对当日科技股的反问表达；claim 所述“监管和交易所不会允许”的政策约束底并未在 raw 中明说，尚不足以抽象成一般底部规则。",
+      "evidence_quote": "科技股有点跌不动了，毕竟科创50都已经抹平年内所有涨幅了。再跌就是真不好交代了，就这样的表现还想融资？",
+      "conflict_quote": "",
+      "set": {},
+      "note": "缺口包括：约束主体、融资约束传导链、适用板块和失效条件均未明说，且只有一个来源日期；需跨日期证据确认“融资约束形成政策底”是否真是反复使用的一般机制。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "financing-constraint-policy-floor",
+      "theme_name": "融资约束与政策底",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261016-004-a",
+      "decision": "observing",
+      "pattern_id": "gator-ch56-2026-10-16-10-22",
+      "rationale": "raw 确有护盘止血、机构筑底、点火、杠杆进场、散户接力的五步流程，且完整序列比 ch56 当前步骤更具体；但 claim 引文第3步与 raw 存在“游资/油资”的实质字面差异，按来源核验契约不能直接用该引文 reinforce 或 refine。",
+      "evidence_quote": "现在也是一样的逻辑，按照上涨流程：1、龙哥护盘先把市场的血先止住; 2、机构响应捡便宜，把底部买扎实; 3、震荡一段时间后，游资进场点火; 4、短线情绪回暖后，杠杆哥进场，出现大涨; 5、散户喊着牛回速归梭哈，市场加速上涨;",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需先回查原始公众号或修正并重新核验 claim 引文，再判断是否把完整五步资金接力流程补入 ch56；当前保留观察，不作为规则修改证据。",
+      "source_verified": false,
+      "source_issue": "claim.evidence_quote 第3步为“游资进场点火”，raw 第64行实际为“油资进场点火”；去除空白后仍有该汉字差异，且 raw 是微信公众号文本而非 ASR，不能按明显 ASR 格式差异豁免。",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261016-004-b",
+      "decision": "reinforce",
+      "pattern_id": "gator-ch23-liquidity-fund-behavior",
+      "rationale": "raw 的“融资余额五连跌=杀杠杆”是 ch23“融资余额连续3–4天减少需警惕资金撤离”的同向实例，“大涨需要杠杆哥贡献”也直接支持上涨需要增量资金的既有描述；它没有新增或修改触发条件。",
+      "evidence_quote": "融资余额五连跌，这一整周都是在杀杠杆，下周多留意，要出现大涨，杠杆哥的贡献必不可少。杠杆哥，属于市场里最纯粹的投机客，只看情绪和趋势。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261016-004-c",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 明确提出杠杆资金和程序化交易会放大波动，并区分短线与长线受影响程度，属于可复用的一般机制；但目前只有一个来源日期，且没有给出杠杆或程序化活跃程度、波动放大的度量方法，故保留为候选观察主题。",
+      "evidence_quote": "杠杆资金跟程序化交易一样，会放大市场的波动，所以市场经常出现，要嘛KTV要嘛ICU的行情。短线选手会受到很大的影响，但长线还好，因为看的不是短期行情。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需其他日期的同机制证据，并补充波动放大和资金活跃程度的观察口径；跨日期聚合后再决定是否新增 pattern。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "leverage-programmatic-volatility",
+      "theme_name": "杠杆与程序化交易的波动放大",
+      "candidate_pattern": {
+        "slug": "leverage-programmatic-volatility",
+        "name": "杠杆与程序化交易的波动放大机制",
+        "description": "杠杆资金和程序化交易会放大市场波动，使极端上涨与极端下跌更常见；短线交易受影响较大，长线因不聚焦短期行情而受影响较小。",
+        "trigger": [
+          "IF 杠杆资金与程序化交易参与市场 THEN 注意其可能放大短期波动，并区分对短线与长线的不同影响"
+        ],
+        "steps": [
+          "识别杠杆资金和程序化交易对波动的放大作用",
+          "分别评估极端波动对短线与长线决策的影响"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若杠杆资金与程序化交易活跃并未增加短期波动或极端行情频率，则该放大机制需修正。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261016-004-e",
+      "decision": "refine",
+      "pattern_id": "gator-ch16-decision-6-steps",
+      "rationale": "raw 明确提出“基本面决定做不做、技术面决定怎么做”的长线分工；ch16 当前只写信息收集以及基本面失真时切换技术面，没有这项正常决策分工。因此它不是对既有条款的简单例证，而应作为六步元结构中的独立步骤补入，同时不改变原有降级条件。",
+      "evidence_quote": "这就是之前直播聊的，做长线，基本面决定做不做，技术面决定怎么做。",
+      "conflict_quote": "决策流程六步（元结构）",
+      "set": {
+        "steps": [
+          "决策流程六步（元结构）",
+          "长线决策分工：基本面决定做不做，技术面决定怎么做"
+        ]
+      },
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261016-004-f",
+      "decision": "observing",
+      "pattern_id": "gator-ch45-index-sector-mismatch",
+      "rationale": "raw 的可复用内容是牛熊均为结构性、低估错杀板块可形成局部行情；它没有讨论 ch45 的短期错位后中期共振、长期不共振与风格切换等既有规则，也没有描述具体指数与板块错位，不能直接 reinforce ch45。作为独立结构性行情主题又只有单日证据，故观察。",
+      "evidence_quote": "观点还是不变，这个位置不必恐慌，牛是结构性的，不牛也是结构性的，我们的市场，低估和被错杀的板块太多太多，稍微拉一两个出来炒一炒又能走波行情。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需更多来源日期确认结构性牛熊与局部机会是否独立成规则，或出现明确讨论指数—板块错位及共振的证据后再关联 ch45；当前不修改其条款。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "structural-market-local-opportunities",
+      "theme_name": "结构性牛熊与局部机会",
+      "candidate_pattern": {
+        "slug": "structural-market-local-opportunities",
+        "name": "结构性牛熊与低估错杀板块的局部行情",
+        "description": "市场牛与不牛都可能是结构性的；当存在较多低估和被错杀板块时，局部板块被拉动即可形成一波行情，不必以全面牛市为前提。",
+        "trigger": [
+          "IF 市场中存在较多低估和被错杀板块 THEN 即使不是全面牛市，也观察局部板块是否形成独立行情"
+        ],
+        "steps": [
+          "区分全面牛熊与结构性行情",
+          "跟踪低估和被错杀板块是否出现局部行情"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若不存在全面牛市时，低估或被错杀板块普遍无法形成局部行情，则该结构性判断需修正。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261016-004-g",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 提出科技去魅后因捆绑指数仍可能维持部分科技震荡、避免下跌过快，这是可观察的维稳机制，不等同于单纯当日涨跌点评；但仅有一个科技板块单日样本，指数捆绑程度及维稳拉升的识别标准均未给出。",
+      "evidence_quote": "市场正在对科技去魅，但也不会完全不拉科技，因为科技捆绑指数，至少得让部分科技震荡震荡，别跌太快。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需跨日期或其他高权重板块证据确认该机制，并明确其与 ch56 护盘规则的边界以及“指数捆绑”的识别口径后再决定新增或合并。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "index-linked-sector-support",
+      "theme_name": "指数捆绑板块的维稳拉升",
+      "candidate_pattern": {
+        "slug": "index-linked-sector-support",
+        "name": "指数捆绑板块的去魅与维稳拉升",
+        "description": "板块被去魅不代表完全不再拉升；当该板块与指数紧密捆绑时，仍可能通过维持部分成分股震荡来避免指数下跌过快。",
+        "trigger": [
+          "IF 科技板块正在去魅 AND 科技捆绑指数 THEN 观察是否仍拉升部分科技以维持震荡并减缓指数下跌"
+        ],
+        "steps": [
+          "判断板块是否正在去魅",
+          "观察部分成分股是否被用于维持板块和指数震荡"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若板块去魅后完全不再出现维稳性拉升，或其成分股表现与指数稳定无关，则该机制需修正。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261019-004-a",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 逐字支持“市场偏空但ETF突然放量后量化节奏被调动并出现S级评分”的记录，可能包含可复用信号；但它只描述上周五一次事件，没有定义S级评分、突然放量或量化节奏的判定方法，不能直接把 claim 解释中的因果机制写成通用规则。",
+      "evidence_quote": "上周五尾盘直接迎来S级评分，虽然市场偏空，但是由于突然放量的ETF资金，量化节奏被完全调动起来了。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需补充S级评分规则、ETF放量阈值、量化节奏指标及其他日期的重复样本；在这些缺口解决前仅观察，不建立独立信号 pattern。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "etf-volume-quant-rhythm",
+      "theme_name": "ETF放量与量化节奏评分",
+      "candidate_pattern": null
+    }
+  ]
+}

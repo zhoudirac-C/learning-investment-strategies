@@ -1,0 +1,1219 @@
+[version] 1.4-draft
+[applied] 197
+[skipped] 0
+--- /home/ubuntu/learning-investment-strategies/infra/data/gator_pattern_evolution/state.json (before)
++++ /home/ubuntu/learning-investment-strategies/infra/data/gator_pattern_evolution/state.json (after)
+@@ -2212,9 +2212,9 @@
+     },
+     "claim-20261113-002": {
+       "status": "observing",
+-      "proposal_id": "20261114-gator-20261113-review",
+-      "updated_at": "2026-11-15T01:25:52+08:00",
+-      "note": "继续观察不同日期的可验证证据；不得转成反向跟随大V买卖的规则。"
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "当前 claim 只有2026-11-13的直接证据；需与其他日期的独立样本核对“通知割肉/追进”序列，并明确识别方法、时间窗口及失效条件。"
+     },
+     "claim-20261113-003": {
+       "status": "applied",
+@@ -2263,6 +2263,1182 @@
+       "proposal_id": "20261115-gator-right-side-scope",
+       "updated_at": "2026-11-15T16:57:23+08:00",
+       "note": ""
++    },
++    "claim-20261020-005-a": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261020-005-b": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261020-005-c": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "缺少第二轮下跌、资金重新选中等适用条件，且claim引文未覆盖只是反弹、不要梭哈的相邻原文；需补足证据后再判断是否支持ch14或形成独立的反弹级别规则。"
++    },
++    "claim-20261020-005-g": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261020-005-k": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-20单源，且内容停留在不敢做、拿不住的现象描述；需其他日期的独立证据，并补足左侧入场、分批、持有或退出规则后再聚合。"
++    },
++    "claim-20261022-004-a": {
++      "status": "rejected",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "被取代历史版本，不作为独立规则证据"
++    },
++    "claim-20261022-004-b": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-10-22 一个来源日期，且 30/40/50 幅度句存在 ASR 省略；需更清晰的原文及跨日期证据，确认阈值含义和双轴关系后再决定是否形成规则。"
++    },
++    "claim-20261022-004-c": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "只有 2026-10-22 单来源日期的本轮/2022 年对比，原文未给出可跨周期复用的条件或阈值；需其他日期的同类论述验证叙事广度、发行广度与赎回时长之间的一般关系。"
++    },
++    "claim-20261022-004-d": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需剔除宁德当日价位评论，并取得其他来源日期对订单、排产、下游需求验证方法的论述；当前仅 2026-10-22 单日期，尚不能形成独立的拐点确认规则。"
++    },
++    "claim-20261022-004-f": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "缺口有二：一是需明确“等市场底/爆仓”针对股票指数建仓还是商品期货，才能判断与 ch49 打底仓条款是否同范围冲突；二是需核实最终时长口径究竟是 8-10、10-18 还是 8-18 个交易日，并取得跨日期规则证据。"
++    },
++    "claim-20261022-004-g": {
++      "status": "rejected",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "被取代历史版本，不作为独立规则证据"
++    },
++    "claim-20261104-007": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "当前只有 2026-11-04 单日期封面 OCR，ASR 因长视频被跳过；需完整转写及其他日期的规则性论述，才能判断“波动市最后一道门”是否为可执行规则。"
++    },
++    "claim-20261104-008": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "65 分钟视频未转写，且只有 2026-11-04 单日期封面信息；需取得真实转写，核实支出口径及是否存在与价差收益的对比，再评估该主题。；原文核验：raw 仅支持标题及“用股息覆盖支出”；“生活支出”“而非仅靠价差获利”未在 raw 出现，这些扩展不作为已核实规则内容。"
++    },
++    "claim-20261104-009": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先取得该 65 分钟视频的真实转写，核实“稳定盈利最后一道门”和“性格而非智力”的完整上下文；当前不能形成独立规则，也不能仅根据 statement 保留原新主题分类。；原文核验：指定的 _1 raw 在第 30-34 行仅有“视频转写”和“ASR跳过: 长视频 65 分钟超过 20 分钟阈值，请手动转写”，随后直接进入视频封面；claim.evidence_quote 中的整段引文不存在。"
++    },
++    "claim-20261104-010": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需取得完整视频转写，核对积攒股本、年度股息覆盖生活支出、财富自由及收租类比是否均为原话，并补充跨日期证据后再聚合主题。；原文核验：指定的 _1 raw 只有标题、ASR 跳过标记和封面链接，没有“积攒股本”“生活支出”“财富自由”或“包租公包租婆”等引文；非 _1 文件的封面 OCR 不能替代该条指定 raw 的引文核验。"
++    },
++    "claim-20261104-011": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "raw 无法核实，原 reinforce 不成立；需获得真实转写，核对“十五六年”“九年”、上班攒钱、吃息复投和偶尔做差价的准确语境后，再评估其与 ch27 长线配置规则的关系。；原文核验：指定的 _1 raw 明确记录长视频 ASR 跳过，且没有图片 OCR 段；claim.evidence_quote 中的十五六年、九年、上班攒钱及买高股息等话术均未出现。"
++    },
++    "claim-20261104-012": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先取得该视频的真实转写，核实避险叙事、3%股息率仍抱团及赚差价含义后，才能判断是否修正ch29规则。；原文核验：实际raw第30-34行只有转写元信息和“ASR跳过: 长视频65分钟超过20分钟阈值”提示；claim.evidence_quote中的市场叙事、高股息抱团及3%股息率内容均未出现在raw。"
++    },
++    "claim-20261104-013": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "缺少可核实的视频转写；需补raw并区分四川成渝与蜀道集团的指代，核实2028年承诺和十点几股息率后，再与其他日期的高股息选股证据聚合。；原文核验：实际raw仅保留标题、BV号及ASR跳过提示，没有四川成渝、高速路、2028年承诺或十点几股息率的原文。"
++    },
++    "claim-20261104-014": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需补真实转写，核实分红写入章程、地产周期影响及美的格力比较的原话；目前不能据此提炼安全垫入场或高股息选股规则。；原文核验：实际raw第34行明确显示长视频ASR跳过，全文相关段落没有格力、地产周期、公司章程或美的对比的转写。"
++    },
++    "claim-20261104-015": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需补真实转写，核实30%要求与历史80%-90%分红的主体和语境，并以其他日期证据区分可复用选股条件与当日避险炒作。；原文核验：实际raw只有ASR跳过提示，无双汇、现金流、扩张阶段或分红比例的原文，claim引文无法核实。"
++    },
++    "claim-20261104-016": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先补真实转写，并澄清ASR疑似错字“要闻一些”的原意；核实2028年分红承诺及民企波动、高股息相对稳健的表述后再分类。；原文核验：实际raw无新奥、燃气、民企、2028年承诺或股价稳健性的转写，只有长视频ASR跳过提示。"
++    },
++    "claim-20261106-001": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "目前只有2026-11-06一个来源日期，且10%-20%、22000-23000均为本次美股案例；需其他日期的前高转支撑实例及失效条件，不能把本次点位固化为通用阈值。"
++    },
++    "claim-20261106-002": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先把引文修复为raw中的准确连续片段，分别处理政策影响与产业链闭环；当前也只有2026-11-06单日证据，不能形成跨日期新主题。；原文核验：引文将raw第35行前段“民主党会限制AI的发展……”与后段“AI的下半场一定是应用……”无省略号拼接，中间略过多段内容；“是昨天那个也给大家写的很清楚”位置不对应，且把后段“后面的话就很早就给大家说了”改成“然后”。"
++    },
++    "claim-20261106-003": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "只有2026-11-06一个来源日期；“全球最低之一”没有相关系数、观察窗口或市场范围，需跨日期证据并明确A股整体与AI科技产业链的适用边界。"
++    },
++    "claim-20261106-004": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "目前只有2026-11-06单日证据；需其他日期的产业链样本验证下游商业化、上游订单持续性及证伪边界，避免把一次AI行情评论直接普遍化。"
++    },
++    "claim-20261109-008": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261109-009": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需找到上一期的真实独立来源或其他日期证据；同时结合个人生活支出、股本积累与分红持续性验证目标口径，不能仅凭本期回顾语直接新增规则。"
++    },
++    "claim-20261109-010": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "只有2026-11-09一个来源日期；需跨日期样本验证四因清单的完备性，并单独验证“四项排除后继续持有”的边界，不能外推成无条件持有或取消止损。"
++    },
++    "claim-20261109-011": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅见 2026-11-09 一个 source_date；需另一日期对“吃息为主、差价为辅”的独立表述后再聚合。"
++    },
++    "claim-20261109-012": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "原 ch22 关联未覆盖“高股息投资/价值投机”的分类规则；且仅有 2026-11-09 单日期证据，需跨日期验证后再聚合。"
++    },
++    "claim-20261109-013": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "安全垫主题目前仅有 2026-11-09 单日期证据；需其他日期独立说明安全垫的风控含义或适用边界后再聚合。"
++    },
++    "claim-20261109-014": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "三维构建规则虽可由 raw 核实，但仅有 2026-11-09 一个来源日期；需另一日期对品种、择时、资金管理至少一个维度作独立复现。"
++    },
++    "claim-20261109-015": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-11-09 单日期证据；需其他日期进一步验证“厚度—机会成本—时间成本—个人适配”的一般关系。"
++    },
++    "claim-20261111-011": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-11-11 单日期证据；需其他日期独立区分单次利率调整与连续加息周期，并进一步明确可观察的周期判定条件。"
++    },
++    "claim-20261111-012": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "关闭为特定行情复盘证据；不得据此提炼“加息周期不影响B浪”的一般规则。"
++    },
++    "claim-20261111-013": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-11-11 单日期证据，且“并非完全同步”不能扩写为“不会直接传导”；需跨日期证据及外资流动、国内政策响应等传导条件的进一步说明。"
++    },
++    "claim-20261111-014": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261111-015": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "只有 2026-11-11 单日期证据；“华尔街”“作对”的操作含义及趋势、仓位或失效条件均不明确，需后续日期给出可执行定义。"
++    },
++    "claim-20261111-016": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "关闭的是本条时点行情判断；若后续出现跨日期、可验证的板块联动切换条件，可另行形成主题。"
++    },
++    "claim-20261111-017": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261111-018": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261015-002-b": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先把证据改为 raw 中连续的完整原句，并补充不同日期的同类表述，以确认‘右侧信号未出仍可试多’是一般规则例外，而非仅适用于本次市场底的单日操作。；原文核验：raw 原句为‘总结：市场底正在形成，时间还不够，往下空间有限，震荡磨底，可以开始试多，右侧信号尚未出现。’；claim 引文以‘……’替代中间整段文字，不是单纯空白、标点或 ASR 格式差异。"
++    },
++    "claim-20261015-002-c": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "目前仅有 2026-10-15 单日期证据；需跨日期重复验证该机制，并区分通用验证窗口与本例三个交易日的特定时限后再聚合。"
++    },
++    "claim-20261015-002-d": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261015-002-e": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "目前仅有 2026-10-15 单日期证据；需补充不同日期的同类机制表述，并复核应独立形成主题还是补充 gator-ch47-longge-3-axes，暂不新增或改写规则。"
++    },
++    "claim-20261015-002-f": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先将 claim 证据改为 raw 连续原文，再补充不同 source_date 的同类做空时机表述；当前仅保留潜在主题观察，不生成独立规则。；原文核验：raw 为‘我喜欢在6月底7月初大盘4100多’及‘科技腰斩再腰斩，其他板块被错杀再错杀的时候做空’；claim 引文删去‘6’和‘7’，并用‘……’替代‘其他板块被错杀再错杀’等文字，不属于单纯空白、标点或 ASR 格式差异。"
++    },
++    "claim-20261015-002-g": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需补充作者对‘普通板块’与进攻/防御属性关系的直接定义，或不同日期的明确分类表述；当前不能据此从第9章进攻板块中删除科技相关行业。"
++    },
++    "claim-20261015-002-j": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "目前仅有 2026-10-15 单日期证据；需不同 source_date 的重复表述，并补充如何把利益驱动转化为可观察的分析步骤，当前不新增规则。"
++    },
++    "claim-20261015-002-k": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需聚合其他日期的同类行为证据，并补充左侧、右侧及反弹末端的可识别条件后再评估新增 pattern。"
++    },
++    "claim-20261016-005-a": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅为栏目更新安排，无交易规则内容。"
++    },
++    "claim-20261016-005-b": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "当日板块异动记录，不形成独立规则证据。"
++    },
++    "claim-20261016-005-c": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需更多日期验证“同步回购/发利好+护盘资金买宽基”是否被持续用作窗口指导信号，并明确其与 ch56 捡便宜触发条件的区别；当前不把单日推断写成规则。"
++    },
++    "claim-20261016-005-d": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "缺口包括：约束主体、融资约束传导链、适用板块和失效条件均未明说，且只有一个来源日期；需跨日期证据确认“融资约束形成政策底”是否真是反复使用的一般机制。"
++    },
++    "claim-20261016-004-a": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先回查原始公众号或修正并重新核验 claim 引文，再判断是否把完整五步资金接力流程补入 ch56；当前保留观察，不作为规则修改证据。；原文核验：claim.evidence_quote 第3步为“游资进场点火”，raw 第64行实际为“油资进场点火”；去除空白后仍有该汉字差异，且 raw 是微信公众号文本而非 ASR，不能按明显 ASR 格式差异豁免。"
++    },
++    "claim-20261016-004-c": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需其他日期的同机制证据，并补充波动放大和资金活跃程度的观察口径；跨日期聚合后再决定是否新增 pattern。"
++    },
++    "claim-20261016-004-f": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需更多来源日期确认结构性牛熊与局部机会是否独立成规则，或出现明确讨论指数—板块错位及共振的证据后再关联 ch45；当前不修改其条款。"
++    },
++    "claim-20261016-004-g": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需跨日期或其他高权重板块证据确认该机制，并明确其与 ch56 护盘规则的边界以及“指数捆绑”的识别口径后再决定新增或合并。"
++    },
++    "claim-20261019-004-a": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需补充S级评分规则、ETF放量阈值、量化节奏指标及其他日期的重复样本；在这些缺口解决前仅观察，不建立独立信号 pattern。"
++    },
++    "claim-20261019-004-b": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-10-19 单一来源，且只有消息时差与收割现象的判断，缺少跨日期证据及可执行的触发、失效条件，继续观察。"
++    },
++    "claim-20261019-004-c": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "目前只有创新药这一个单日事件；需补充不同 source_date 的同类案例、未兑现案例及适用边界，不能把单次盘后兑现提升为必然规则。"
++    },
++    "claim-20261019-003-d": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "当日行情路径预判，不作为独立规则修正。"
++    },
++    "claim-20261019-003-e": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "单日期、主观年度行情定位，没有可复用规则内容。"
++    },
++    "claim-20261019-003-h": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-10-19 单一来源；‘金融泡沫挤压’与‘产业暴雷’的可观测判别指标、失效条件及跨日期案例均不足，候选规则暂不写回。"
++    },
++    "claim-20261020-007-a": {
++      "status": "rejected",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "被取代历史版本，不作为独立规则证据"
++    },
++    "claim-20261020-007-b": {
++      "status": "rejected",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "被取代历史版本，不作为独立规则证据"
++    },
++    "claim-20261020-007-d": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-10-20 一个 source_date；“多次”“行情拉扯不清/混沌”尚无判定阈值，也缺少不同日期复现，待跨批次补足证据后再决定是否聚合。"
++    },
++    "claim-20261020-007-e": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-10-20 一个 source_date；raw 只说“实属不该出现”，没有明确“政策将托底”的触发条件、品种范围和操作响应，需后续原文确认该因果链。"
++    },
++    "claim-20261020-007-f": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-10-20 一个 source_date；需补足 ETF 范围、持续流入的判定窗口、“政策到位/信号枪”的确认标准，并确认其与 ch56 右侧确认分层的关系。"
++    },
++    "claim-20261020-006-b": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261020-006-c": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261021-009-a": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-10-21 一个 source_date；“一夜持股法”没有进出场、持有周期、风险边界或识别指标，需不同日期原文复现后再提炼规则。"
++    },
++    "claim-20261021-009-b": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-21单一来源、单一ETF的现象与类比，缺少可复用触发条件、失效条件及跨日期证据；需后续同类原文确认‘份额增+净值跌’是否被作者稳定用作吸筹信号。"
++    },
++    "claim-20261021-009-c": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261021-008-b": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅2026-10-21一个来源日期；需其他日期或行业案例验证该区分不是对宁德单次行情的解释，并补充‘预期内下滑’与‘新增暴雷’的可核验边界。"
++    },
++    "claim-20261022-005-c": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅2026-10-22一个来源日期，且‘估值超高’没有数值或可复核口径；需跨日期同类表述及其他案例验证后，再决定是否聚合为独立规则。"
++    },
++    "claim-20261022-005-d": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261022-005-e": {
++      "status": "rejected",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "被取代历史版本，不作为独立规则证据"
++    },
++    "claim-20261022-005-f": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261022-006-a": {
++      "status": "rejected",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "被取代历史版本，不作为独立规则证据"
++    },
++    "claim-20261022-006-b": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅2026-10-22单一来源，且‘销户’带情绪表达；需跨日期重复表述确认其为稳定纪律，并厘清适用的护盘假设与持仓边界后再聚合。"
++    },
++    "claim-20261022-006-c": {
++      "status": "rejected",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "被取代历史版本，不作为独立规则证据"
++    },
++    "claim-20261022-006-d": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261022-006-e": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261104-001": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需将 claim 引文与 raw 的“会越猛”对齐并重新核验后再关闭；当前按原文核验失败保留 observing。；原文核验：raw 第175行是“未来的加速上涨会越猛”，claim 写成“未来的加速上涨会更猛”；还将 raw 的独立引号段落与下一段合并，存在非纯标点用字差异。"
++    },
++    "claim-20261104-002": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需补齐 raw 的“更多的”并重核 claim；引文修正前不得关闭或登记矛盾。；原文核验：raw 第185行为“那么会带来更多的增量资金”，claim evidence_quote 为“那么会带来增量资金”，漏掉“更多的”。"
++    },
++    "claim-20261104-003": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "本条只是2026-11-04的仓位示例，尚不能证明“5层/半仓”是通用阈值，也不足以 refine ch29；需与其他日期的攻守配置证据聚合，并明确适用条件与失效条件。"
++    },
++    "claim-20261104-004": {
++      "status": "rejected",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "原 reinforce 关联明显错误，且该条仅为2026-11-04的指数选择建议，应关闭错误关联，不作为 ch47 规则证据。"
++    },
++    "claim-20261104-005": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "只有2026-11-04关于疯涨与高股息错杀的概括，“越疯/错杀”没有量化定义，且原文夹杂性格评价；需跨日证据确认这是稳定的风格轮动机制，而非当日情绪表达。"
++    },
++    "claim-20261104-006": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "只有2026-11-04中国电信一次卖出举例，尚不能把大资金抛售推广到所有防御资产；需跨日和跨标的证据，并明确风偏回升的识别条件。"
++    },
++    "claim-20261105-001": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需补充不同 source_date 的反弹案例，并明确缩量/放量、低开/冲高及“人越多”的可观察口径；当前仅形成候选，不输出 new_theme。"
++    },
++    "claim-20261105-002": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "单条只是2026-11-05的个人仓位安排，不能独立 refine ch29 或新增固定半仓规则；需与其他日期证据确认适用条件、比例是否稳定及调整触发。"
++    },
++    "claim-20261105-003": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-11-05单一事件与来源日期，且原文使用“核心原因”的强因果表述而无论证过程；需后续不同日期的政策与价格证据，区分短期不确定性和中期政策预期后再考虑候选规则。"
++    },
++    "claim-20261105-004": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需补充不同日期的AI政策与资金表现，明确何为政策仅限制节奏、何为叙事一致转向及逢低条件；当前证据不足以形成通用规则。"
++    },
++    "claim-20261105-005": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "目前仅核实到 2026-11-05 单日期表述，缺少不同情景押注强弱、持续主线确认及失效条件的跨日期证据，暂作非终态观察。"
++    },
++    "claim-20261106-005": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261106-006": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261106-007": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261106-008": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261106-009": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "目前只有 2026-11-06 单日市场判断，缺少低位低估的识别标准、海外冲击适用范围及对冲有效性的后续证据，不能据此形成“不会下跌”的防御承诺。"
++    },
++    "claim-20261106-010": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有单日期的个人当前仓位实例，普遍适用范围、不同投资者的比例调整、再平衡条件与失效标准均缺失，需后续跨日期证据。"
++    },
++    "claim-20261106-012": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261109-001": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "等待另一日期对“分时强势不单独构成更高周期趋势确认”的直接证据；不得把11-06的泛化追涨杀跌当作该窄命题的跨日期支持。"
++    },
++    "claim-20261109-002": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "引文与 raw 仅有段落空白差异，原文可核实；但目前只有 2026-11-09 单日期原则性表述，缺少个人承受能力评估、弹性度量及对应仓位比例，需后续证据补全。"
++    },
++    "claim-20261109-004": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-11-09 单一来源日期；“止跌”“横一横”没有客观判定标准，也缺少传导失效条件，需要不同日期的同类原文补足。"
++    },
++    "claim-20261109-005": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-11-09 单一来源日期；缺口收复、市场结构和市场环境的确认标准均未展开，需要跨日期证据及明确触发、失效条件。"
++    },
++    "claim-20261109-006": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-11-09 单一来源日期；“坑填了”“逼近填了”缺少量化定义，且原文只说“做考虑”而非确定卖出，需要更多日期原文确认行为与动作。"
++    },
++    "claim-20261109-007": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261110-001": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261110-002": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261110-003": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "ch33 的板块异动、共振扩散交易条件在本条原文中均未出现；市场持续性主题也仅有 2026-11-10 单一来源日期，且“权重反弹”“两条腿走路”没有客观确认阈值。"
++    },
++    "claim-20261110-004": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261110-006": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261110-007": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-11-10 单一来源日期；个股方案如何灵活调整、何时再平衡以及与指数策略的边界均未说明，需要不同日期的原文补足。"
++    },
++    "claim-20261111-001": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-11-11 单一来源日期；B浪的识别标准、“加息不影响”的适用范围及失效条件均未给出，需要不同日期证据和历史反例核查。"
++    },
++    "claim-20261111-002": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261111-003": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261111-004": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "该一般原则目前仅由 2026-11-11 这一条 claim 支撑，需等待不同 source_date 的同类证据聚合，再确认是否新增规则。"
++    },
++    "claim-20261111-005": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-11-11 单日期语境，且‘市场活过来’‘填坑’‘疯’的识别口径和适用边界缺失；需后续不同日期证据确认这是否为独立规则，而非当日行情评论。"
++    },
++    "claim-20261111-008": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "情绪传播带动踏空资金入场的反馈机制目前仅见 2026-11-11 这一条 claim，缺少不同日期的重复证据，也尚无可计算的情绪或资金识别阈值，继续观察。"
++    },
++    "claim-20261111-009": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "该 claim 仅覆盖 2026-11-11，虽已形成较完整的反弹操作原则，仍需跨 source_date 的同类 claim 聚合后再决定是否新增 pattern。"
++    },
++    "claim-20261111-010": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261112-001": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261112-002": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261112-003": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "屏蔽噪音的操作纪律目前仅由 2026-11-12 这一条 claim 直接支撑，需不同 source_date 的同类证据进一步确认其独立主题和适用边界。"
++    },
++    "claim-20261112-004": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "缺少其他日期的独立同主题证据，以及“市场噪音”的可识别边界和具体执行步骤，暂不能形成一般规则。"
++    },
++    "claim-20261112-006": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需要跨日期验证散户拥挤与震荡之间的重复关系，并补充拥挤行为的可观测指标、适用市场阶段及失效条件。"
++    },
++    "claim-20261112-007": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261112-008": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "缺少其他日期的独立证据，也缺少避免二元判势后的具体观察维度、执行步骤和失效边界。"
++    },
++    "claim-20261112-009": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "本条直接证据仅来自2026-11-12；需跨日期验证同类机制，并补足追高拥挤、收割发生及规则失效的可观测条件。"
++    },
++    "claim-20261020-001": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需要其他日期的独立护盘案例，并补充负反馈/正反馈的观测指标、护盘动作与停止条件；当前视频转写也只有前21分40秒，不能据未获取部分补全规则。"
++    },
++    "claim-20261020-002": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需要跨日期验证“换着拉—防大机构套利”的重复证据，并补充轮换对象、触发条件及如何判断套利风险；不能仅凭本条固化为完整战术规则。"
++    },
++    "claim-20261020-004": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "缺少其他市场阶段的独立证据，以及用科技板块判断情绪时具体看哪些价格/成交信号、如何据此行动和何时失效，暂不能写成规则。"
++    },
++    "claim-20261020-005": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需要跨日期证据说明“走老路”的具体机制，并补充谁调整预期、通过什么可观测动作调整、适用阶段及失效条件。"
++    },
++    "claim-20261020-008": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261020-009": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-20单日期证据；需其他日期确认“偶尔往西”适用的护盘阶段、轮动识别信号及失效条件。"
++    },
++    "claim-20261020-011": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-20单日期证据；“情绪不好起来”未给出可观测指标，需后续日期确认该联动是否稳定及其与护盘轮动的关系。"
++    },
++    "claim-20261020-012": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-20单日期证据；需其他日期确认权重回调与拉小票的轮动关系，以及排除护盘失效所需的独立信号。"
++    },
++    "claim-20261020-013": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261022-001": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-20以外的另一条单日期记录并不适用：本条实际仅有2026-10-22单日期、单ASR来源；需跨日期确认赎回杀跌的适用范围，以及阶段寻底完成的确认与失效信号。"
++    },
++    "claim-20261022-002": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "“留头不留尾、留末不留初”的具体划分及“反弹级别不会特别小”的确认条件均未说明；需其他来源日期澄清术语并验证适用范围，暂不生成候选规则。"
++    },
++    "claim-20261022-003": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-22单日期、单ASR来源；需跨日期验证该顺序是否稳定并补充各阶段识别信号，原文赎回跌幅与时长的口语阈值不宜由单条ASR直接固化。"
++    },
++    "claim-20261022-004": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261022-006": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "先回补准确引文并澄清“很容易涨”的指向及期货与现货的联动条件；目前只有2026-10-22单日期ASR，不能据此建立反转规则。；原文核验：raw 原文为“而且这这周现货还没止跌呢，对吧？现货还没止跌，你期货这边的空头气势正盛的时候就很容易涨。”；claim.evidence_quote 在“对吧？”后少了“现货还没止跌，你”，属于未标省略的文字差异。"
++    },
++    "claim-20261022-007": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261022-008": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261022-009": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需改为raw连续引文，并补充不同日期对V/U适用条件的证据，再判断是否细化ch49；本批不改规则。；原文核验：raw在“第一种就是急杀走V了”与“这个牛里面”之间还有“啊，就之前给大家讲过……我给大家聊那个不牛市，通常都是走V的那个急杀后的见底。”等实质内容；claim以“……”替代，不能按连续原文核验。"
++    },
++    "claim-20261022-010": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "先补齐引文后重核；按当前完整语境，该条更接近单次行情定位而非独立规则主题。；原文核验：raw第36行实际为“那个节点，啊，这种，啊，这种，邦下来”，claim写成“那个节点，啊，这种，啊，邦下来”，漏掉一个“这种，”，不属于空白或标点差异。"
++    },
++    "claim-20261022-011": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先按raw真实顺序改为连续引文，再补不同日期的非牛市V型证据，之后才能评估是否补充ch49；当前不作规则变更。；原文核验：raw第37行先出现“这是这种，就是说急跌后，啊，其实离我们最近的不是二二年……二一、二四年”，随后才出现“就不牛市里面的话，急跌就是这种”；claim颠倒了两段顺序并以省略号拼接。"
++    },
++    "claim-20261022-012": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261022-013": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先改为raw连续引文，再复核是否仅强化ch22的短期基本面驱动；当前不写回规则证据。；原文核验：raw第56行在“这波反弹以后，对吧？”与“后面就真的是看基本面了”之间还有关于仓位比例、弹性品种和行业机会的多句内容；claim未标省略直接拼接。"
++    },
++    "claim-20261022-015": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261022-016": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261022-017": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需与其他日期的V型确认、左右侧入场规则共同复核；当前不另建独立主题，也不把“迅速”写成交易阈值。"
++    },
++    "claim-20261022-018": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先修正claim来源并重新核验引文，再判断是否为ch49证据；当前不修改规则。；原文核验：claim.source_path指向sources/raw/财经/2026-10-22-鳄鱼派-视频-急跌后见底信号.md，但该文件完整转写无此引文；相同内容见于sources/raw/财经/2026-10-22-鳄鱼派-视频-基金赎回杀恐慌.md第36行，且claim引文仍以省略号拼接。"
++    },
++    "claim-20261023-006-a": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-23单日；需跨日期验证“区间而非点位”与禁梭哈是否稳定，并明确与ch49两阶段底部模型的边界。"
++    },
++    "claim-20261023-007-a": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先将证据修正为可核验的连续原文，再复核其是否仅强化既有上证50护盘规则；当前不作规则证据写回。；原文核验：claim.evidence_quote 将 raw 第66—136行中相隔较远的两处文字拼接，并把‘上证50，因为科技最少……’改为‘上证50。’；中间省略了原因、指数比较和股指期货风险等内容，超出空白、标点或格式差异。"
++    },
++    "claim-20261023-008-a": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-23单一来源日期；‘不行就撤’尚未给出可复核的失效或退出条件，需要跨日期同主题证据补充。"
++    },
++    "claim-20261023-009-a": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261023-010-a": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-23单一来源日期；未定义美债期限、‘继续下行’的观察窗口及内资风险偏好的度量指标，需要跨日期证据验证该传导关系。"
++    },
++    "claim-20261026-016": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-26单一来源日期；缺少独立赎回数据及对其他开盘下挫原因的排除，需要跨日期案例确认适用边界，不能把‘开盘瀑布’无条件等同于基民赎回。"
++    },
++    "claim-20261026-017": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-26单一来源日期；‘一个点左右’未明确是涨跌幅还是振幅，‘没有基民’的可复制标的范围也未界定，需要跨日期同主题证据。"
++    },
++    "claim-20261026-018": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261026-020": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-26单一来源日期；历史例子仍属于同一来源，‘确定性高’缺统计验证，‘短暂’也没有时间阈值，需跨日期证据并避免把两融回升误作所有右侧交易的必要信号。"
++    },
++    "claim-20261026-021": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先将引文更正并核验为 raw 的‘这个可能就针对于’，再重新判断；当前内容主要是单日反弹定性和历史类比，不应直接生成新主题。；原文核验：claim.evidence_quote 写作‘这个可能就针于’，raw 第34行实际为‘这个可能就针对于’；缺少‘对’字，不属于空白、标点或明显 ASR 格式差异。"
++    },
++    "claim-20261026-022": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-26单一来源日期；底部区域、放量和资金承接均缺少可复核口径，需要跨日期证据，且不得把‘放量就是好事’脱离底部承接语境普遍化。"
++    },
++    "claim-20261026-023": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-10-26单一来源日期；除避免单一科技视角外，没有给出非科技方向的可复用筛选条件，白酒例子不能上升为固定推荐，需要跨日期证据。"
++    },
++    "claim-20261026-024": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "原 ch09 关联不足以支持 refine，应先按独立主题观察；仅有2026-10-26单一来源日期，‘无脑狂欢、扶摇直上’的识别指标及‘主力军’判定标准均未量化，需要跨日期证据。"
++    },
++    "claim-20261027-024": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-10-27 单日证据，且“降低预期”和6:4配置均针对当时反弹环境；需其他日期确认其是否作为稳定规则反复使用。"
++    },
++    "claim-20261027-025": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "只有 2026-10-27 当日证据，需其他日期确认6:4是否脱离当时环境仍可复用；当前不应替换 ch04 的个人7:2底仓/波段仓口径。"
++    },
++    "claim-20261027-026": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "缺少 ch07 所需的信号条件，且配置主题仅有 2026-10-27 单日来源；需补充其他日期或更明确的防御/进攻切换表述。"
++    },
++    "claim-20261027-028": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-10-27 单日回顾，且“印度”的具体指代、适用市场及杠杆/资金集中度的识别条件不清；需后续原文明确后再形成规则。"
++    },
++    "claim-20261027-029": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅见 2026-10-27 单日来源，作者还表示当晚要回顾历史案例；目前缺少区分逆情绪打压与真实利空的证据标准及跨日期案例。"
++    },
++    "claim-20261027-030": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "只有 2026-10-27 单日的假设性表述，且当日并无大利空证据；需后续案例说明如何验证隐性利空、如何与“解药”分支区分。"
++    },
++    "claim-20261027-031": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261027-032": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261027-014": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-10-27 单日证据；原文虽以内部博弈、承接等作语境说明，但尚未给出内因与海外因子的可操作权重，需跨日期验证。；原文核验：claim.evidence_quote 开头为“就说还是那句话”，raw 为“就是说还是那句话”；仅多一个“是”的轻微 ASR 差异，输出引文已取共同连续部分。"
++    },
++    "claim-20261027-015": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261027-016": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需先把证据修正为 raw 中连续的引文，再复核该参与门槛；此外该主题目前仅见 2026-10-27 单日来源，仍需其他日期确认是否为稳定规则。；原文核验：claim.evidence_quote 将“不见得有这波强”与“你可以做”直接相连；raw 两句之间还有“对吧？这么讲大家就很明白了。”，不属于空白、标点或单纯 ASR 格式差异。"
++    },
++    "claim-20261027-018": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "缺少不同 source_date 的重复验证，尤其缺少‘现在这个环境’的可识别条件及该配比是否跨环境适用的证据；保留单日期候选，等待聚合。"
++    },
++    "claim-20261027-019": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "需补充不同日期的相同原则，以及该禁令是否仅限缩量、反弹或高弹性追涨环境；当前不能升级为无条件的永久风格切换禁令。"
++    },
++    "claim-20261027-020": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有 2026-10-27 一次科技反弹语境下的心态提醒，缺少不同日期的重复表述及可执行的识别、处置条件；先按潜在心理纪律观察，不生成候选规则。；原文核验：raw 对应引文末尾为逗号并紧接后文，claim 改为句号；仅末尾标点差异，不影响原意。"
++    },
++    "claim-20261027-021": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "缺少不同 source_date 的重复证据，以及无杠杆交易‘做好’的判定标准、商品仓位上限和抄底确认条件；候选仅保留原文原则，不补造量化阈值。"
++    },
++    "claim-20261027-022": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "只有 2026-10-27 的单个生猪案例，尚缺其他日期对01合约季节性、四月类比及空平/收盘两点确认信号的复现；也需确认横盘信号必须与现货止跌配合的具体条件。；原文核验：claim 完整引文以‘……’省略关于加权、现货渠道等中间内容；所保留各段已分别在 raw 第42、44、45行找到，本次选用的连续引文也与 raw 省略标记所连接的原句一致，省略未改变信号含义。"
++    },
++    "claim-20261028-001": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261028-002": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261028-003": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "原文未定义‘活下去’的可执行标准；以稳定主题 survival-first 留待与其他日期的同主题证据聚合，本单条不直接新增规则。；原文核验：raw 句末没有句号，claim 补了句号；仅标点差异。"
++    },
++    "claim-20261029-027": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261029-028": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "使用与 2026-10-28 同类表述一致的 survival-first 主题，便于按不同 source_date 聚合；当前仍缺仓位、回撤、杠杆或离场等可执行条件，本单条不直接新增规则。"
++    },
++    "claim-20261102-001": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261102-002": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-11-02单日方向预测；需补充不同日期的资金流入证据，以及“非科技”范围、流入识别指标和失效条件，暂不并入ch45。"
++    },
++    "claim-20261102-003": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
++    },
++    "claim-20261102-004": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-11-02一个来源日期，且各指标如何组合、何为“放量幅度/市场结构达标”未量化；需跨日期验证后再立规。"
++    },
++    "claim-20261102-006": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-11-02单日表述；“连阳”根数、“持续进场”时长或口径及与既有左侧分批捡便宜的关系均未说明，需后续原文澄清。"
++    },
++    "claim-20261103-003": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-11-03一个来源日期；“观念形成/旧共识改变”缺少可观察指标，也未证明是新周期的充分条件，需跨日期验证。"
++    },
++    "claim-20261103-004": {
++      "status": "observing",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": "仅有2026-11-03单日来源；“极致区间”没有量化定义，3600/3700是当日点位，且时间效应与后续月K反弹之间尚未形成可验证期限，需补证据。"
++    },
++    "claim-20261103-005": {
++      "status": "reviewed-irrelevant",
++      "proposal_id": "20261116-gator-241-review-status",
++      "updated_at": "2026-11-16T10:56:36+08:00",
++      "note": ""
+     }
+   }
+ }
+--- framework/proposals/20261116-gator-241-review-status.yaml (before)
++++ framework/proposals/20261116-gator-241-review-status.yaml (after)
+@@ -1,6 +1,6 @@
+ proposal_id: 20261116-gator-241-review-status
+ school: gator
+-status: approved
++status: applied
+ source_report: reports/gator-pattern-evolution-20261115.md
+ generated_at: '2026-11-16T00:06:23+08:00'
+ approved_by: user
+@@ -941,3 +941,5 @@
+   claim_id: claim-20261103-005
+   rationale: raw 只是在当日宽基百亿买盘背景下提出卖方和未来接力方的反问，前文虽称股民、基民是最大潜在增量，但没有识别这两类资金或据此操作的规则，原 new_theme 不成立。
+   evidence_quote: 今天这种宽基百亿的买盘下，还在卖的是谁？未来指数持续大涨后，哪些资金最可能进场接力？
++applied_at: '2026-11-16T10:56:36+08:00'
++applied_pattern_version: 1.4-draft
+
+[dry-run] 未落盘

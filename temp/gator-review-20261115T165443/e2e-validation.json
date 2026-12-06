@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-11-16T00:24:54+08:00",
+  "scope": "corrected proposals; temporary copies only; test-only approval markers",
+  "independent_review_major_fixed": true,
+  "proposal_order": [
+    "status",
+    "evidence",
+    "refinements"
+  ],
+  "dry_run_no_write": true,
+  "replay_byte_identical": true,
+  "final_temp_version": "1.6-draft",
+  "final_temp_pattern_count": 51,
+  "temp_review_status_counts": {
+    "observing": 133,
+    "reviewed-irrelevant": 56,
+    "applied": 42,
+    "rejected": 8
+  },
+  "temp_pending_counts": {
+    "pending_review": 133,
+    "unclassified": 0,
+    "orphans": 0,
+    "unresolved_drifts": 0
+  },
+  "production_files_unchanged": true,
+  "proposal_results": {
+    "status": {
+      "dry_run_no_write": true,
+      "apply_output": [
+        "[version] 1.4-draft",
+        "[applied] 197",
+        "[skipped] 0"
+      ]
+    },
+    "evidence": {
+      "dry_run_no_write": true,
+      "apply_output": [
+        "[version] 1.5-draft",
+        "[applied] 32",
+        "[skipped] 0"
+      ]
+    },
+    "refinements": {
+      "dry_run_no_write": true,
+      "apply_output": [
+        "[version] 1.6-draft",
+        "[applied] 10",
+        "[skipped] 0"
+      ]
+    }
+  }
+}

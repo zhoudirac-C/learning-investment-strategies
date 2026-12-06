@@ -1,0 +1,293 @@
+{
+  "batch_id": "batch-020",
+  "reviews": [
+    {
+      "claim_id": "claim-20261102-001",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 围绕明日互换便利招标、当日会议预热和证券情绪号召力展开，属于特定事件下的金融工具板块评论；“都是工具板块”未形成可复用的触发或操作规则。",
+      "evidence_quote": "证券、保险、银行，都是工具板块。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261102-002",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 仅给出未来1—3年资金流向的方向性判断，未出现 ch45 所要求的沪深300新低、50/300守住或指数与板块持续不共振等错位条件，不能作为该规则例证；作为潜在中长期轮动主题，也还缺识别指标和跨日期证据。",
+      "evidence_quote": "未来 1-3年的维度，资金逐渐流入非科技板块是主旋律，科技会出现一定的反弹，但不是任何人都能把握得住。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-11-02单日方向预测；需补充不同日期的资金流入证据，以及“非科技”范围、流入识别指标和失效条件，暂不并入ch45。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "non-tech-capital-rotation",
+      "theme_name": "非科技板块中长期资金轮动",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261102-003",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 只复述这几周杠杆赌科技及上周五400多亿爆仓的已发生事件，没有提出一般杠杆限制、触发条件或风控规则，保持 irrelevant。",
+      "evidence_quote": "这几周以来，去赌科技大涨的，上杠杆的数不胜数，但很多都爆仓了。上周五，就献祭了 400 多亿的杠杆哥。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261102-004",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 中“三根阳线”描述老乡大规模回归，并非统一右侧买点；可复用内容是区分市场结构，并以融资余额、OBV、MACD、成交量、放量幅度等辅助判断右侧信号。原 new_theme 只能保留为单日期观察。",
+      "evidence_quote": "所以，右侧咱只聊有哪些信号，大家自行判断，看看融资余额、看看 obv、macd，看看成交量、市场结构，等等这些技术指标，来辅助做决策。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-11-02一个来源日期，且各指标如何组合、何为“放量幅度/市场结构达标”未量化；需跨日期验证后再立规。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "right-side-signal-confirmation",
+      "theme_name": "右侧信号的多指标辅助确认",
+      "candidate_pattern": {
+        "slug": "right-side-signal-confirmation",
+        "name": "右侧信号的多指标辅助确认",
+        "description": "右侧买点不能机械等同于“三根阳线”；原文将三根阳线用于描述老乡大规模回归。判断右侧信号时，应区分市场结构，并以融资余额、OBV、MACD、成交量、放量幅度等作为辅助。",
+        "trigger": "需要判断右侧行情或右侧买点，尤其要区分逼空大涨与小阳线逐步加速时",
+        "steps": [
+          "先识别是否属于杀杠杆后的逼空大涨，或小阳线逐步加速等结构",
+          "结合融资余额、OBV、MACD、成交量、放量幅度和市场结构辅助判断",
+          "把三根阳线理解为部分老乡回归的门槛，不作为所有交易者的统一买入阈值"
+        ],
+        "thresholds": [
+          "杀杠杆后的逼空大涨且市场结构、放量幅度达标时，原文认为右侧信号较易判断",
+          "缺少明显单日大涨、仅以小阳线逐步加速时，原文认为右侧信号更迷惑"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若市场结构和放量幅度达标仍不能区分有效右侧信号，或多指标辅助持续给出误判，则需重新评估该判断框架"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261102-005",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 明确在会议结果未知时，以裁判扫货宽基ETF为跟随依据，具备潜在规则而非单纯指数点评；但只有当日一次信号，不能由单条候选直接立规。",
+      "evidence_quote": "会议有没有出超预期的东西目前未知，但是，裁判今天有扫货宽基指数 ETF，跟裁判站一边，赢面还是大。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-11-02单日“扫货”表述，未给买入规模、持续性或宽基ETF范围的量化口径；可与后续官方ETF托底证据跨日期聚合。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "official-broad-etf-support",
+      "theme_name": "官方宽基ETF托底与杠杆出清",
+      "candidate_pattern": {
+        "slug": "official-broad-etf-support",
+        "name": "官方宽基ETF托底与杠杆出清",
+        "description": "官方资金买入宽基或指数ETF被视为托底信号，但托底不等于救助所有高杠杆投机板块；原文在会议结果未知时主张与裁判站一边，并在另一日描述杠杆出清后官方分批买入。",
+        "trigger": "市场出现官方资金买入宽基或指数ETF的托底迹象，且需要区分指数托底与板块投机救助时",
+        "steps": [
+          "核实买入是否覆盖宽基或指数ETF而非单一投机板块",
+          "区分指数托底与高杠杆板块被救助，不把前者等同于后者",
+          "观察杠杆出清和官方买入是否持续，再评估跟随宽基方向的赢面"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若官方宽基ETF买入被证伪、不能形成持续托底，或跟随官方方向并未提高可观察的胜率，则该候选规则不成立"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261102-006",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 明确给左侧选手增加连阳和增量资金持续进场两个等待条件；ch30 仅说增量资金是短线选股前提及两种选股姿势，并未覆盖左侧入场时机，直接 reinforce 会新增条件，故不写入。",
+      "evidence_quote": "左侧选手，就耐心等连阳，等增量资金持续进场。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-11-02单日表述；“连阳”根数、“持续进场”时长或口径及与既有左侧分批捡便宜的关系均未说明，需后续原文澄清。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "left-side-entry-confirmation",
+      "theme_name": "左侧入场的连阳与增量资金确认",
+      "candidate_pattern": {
+        "slug": "left-side-entry-confirmation",
+        "name": "左侧入场的连阳与增量资金确认",
+        "description": "左侧选手等待连阳和增量资金持续进场后再行动；该表述是入场确认要求，不等同于ch30的短线选股两种姿势。",
+        "trigger": "采用左侧策略、尚未获得连阳与增量资金持续进场确认时",
+        "steps": [
+          "耐心等待连阳出现",
+          "观察增量资金是否持续进场",
+          "两项确认缺失时不把该表述解释为立即加仓信号"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若连阳与增量资金持续进场出现后仍不能改善左侧入场表现，或二者与作者后续左侧分批规则冲突，则需重新评估该候选"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261103-001",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 进一步区分买指数ETF托底与救助杠杆科技，并描述杠杆爆破后分批进场，属于官方托底路径的一般性假设；不能由本条直接立规，与11月2日的跟随裁判信号保留同主题观察。",
+      "evidence_quote": "下午也录了个视频，目前龙哥的意思很明显，要救市，继续买指数 ETF，但不救赌徒，上杠杆赌科技大涨的，龙哥偏不拉，杠杆爆破了一批，龙哥就进场买一批，他不怕浮亏，也不怕暂时被套。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "本条自身仅为2026-11-03一次救市描述；“杠杆爆破一批就买一批”没有可执行阈值，也未证明官方买入对所有板块的托底效果，需跨日期与失效证据。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "official-broad-etf-support",
+      "theme_name": "官方宽基ETF托底与杠杆出清",
+      "candidate_pattern": {
+        "slug": "official-broad-etf-support",
+        "name": "官方宽基ETF托底与杠杆出清",
+        "description": "官方资金买入宽基或指数ETF被视为托底信号，但托底不等于救助所有高杠杆投机板块；原文在会议结果未知时主张与裁判站一边，并在另一日描述杠杆出清后官方分批买入。",
+        "trigger": "市场出现官方资金买入宽基或指数ETF的托底迹象，且需要区分指数托底与板块投机救助时",
+        "steps": [
+          "核实买入是否覆盖宽基或指数ETF而非单一投机板块",
+          "区分指数托底与高杠杆板块被救助，不把前者等同于后者",
+          "观察杠杆出清和官方买入是否持续，再评估跟随宽基方向的赢面"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若官方宽基ETF买入被证伪、不能形成持续托底，或跟随官方方向并未提高可观察的胜率，则该候选规则不成立"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261103-002",
+      "decision": "reinforce",
+      "pattern_id": "gator-ch45-index-sector-mismatch",
+      "rationale": "raw 在早上普涨、下午普跌及指数大跌背景下，明确称上证50愈发稳健且ETF放量增加，直接对应 ch45 的“50/300守住”及指数与板块错位场景，只新增证据，不改变规则条件。",
+      "evidence_quote": "定海神针上证50，愈发稳健，ETF放量明显增加。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261103-003",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 将“没有科技领涨其他板块也能持续上涨、救市不一定先救科技”的观念形成视为新周期前提，并给出旧共识未变则反弹后重回下跌的反面对照；这是可复用周期假设，但仅单日。",
+      "evidence_quote": "越来越多的人，会改变观念“原来没科技领涨，市场其他板块也能持续涨、原来救市不一定立马救科技”。新观念的形成，是开启新周期的前提。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-11-03一个来源日期；“观念形成/旧共识改变”缺少可观察指标，也未证明是新周期的充分条件，需跨日期验证。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "consensus-shift-new-cycle",
+      "theme_name": "市场共识切换与新周期",
+      "candidate_pattern": {
+        "slug": "consensus-shift-new-cycle",
+        "name": "市场共识切换与新周期",
+        "description": "非科技板块持续上涨、救市不必然先救科技等事实可动摇单一科技领涨共识；原文把新观念形成视为开启新周期的前提，并认为旧共识不变时反弹后仍会重回旧路下跌。",
+        "trigger": "评估救市或板块轮动后的反弹能否发展为新周期时",
+        "steps": [
+          "识别是否仍存在“科技为王、其他都是垃圾”的旧共识",
+          "观察非科技板块上涨是否具有持续性，以及救市路径是否不再只救科技",
+          "把新观念形成作为新周期的必要观察项，而非仅凭单日反弹确认"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若旧有单一科技共识未变、非科技上涨缺乏持续性，则不确认新周期；若旧共识不变仍能形成持续新周期，则“新观念是前提”被削弱"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261103-004",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 将压缩到极致的弹簧与杠杆减少、筑底板块增多、增量资金增加相连，认为时间越久修复可能性越高；这是一般性市场弹簧假设，不只是3600/3700点位评论，但原 new_theme 只能转为单日期观察。",
+      "evidence_quote": "现在就是反过来，3700我看多，3600我也看多，而且时间越久，我越乐观，因为当弹簧压缩到极致区间时，时间，也是我的朋友。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-11-03单日来源；“极致区间”没有量化定义，3600/3700是当日点位，且时间效应与后续月K反弹之间尚未形成可验证期限，需补证据。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "market-spring-compression",
+      "theme_name": "市场弹簧压缩与时间效应",
+      "candidate_pattern": {
+        "slug": "market-spring-compression",
+        "name": "市场弹簧压缩与时间效应",
+        "description": "当市场弹簧压缩到极致区间时，原文将杠杆减少、筑底板块增多、当前及潜在增量资金增加视为随时间推移改善修复预期的迹象；该观点不等于精确预测底部点位或日期。",
+        "trigger": "市场经历显著压缩，需要评估中期修复而非猜测精确底部时",
+        "steps": [
+          "观察杠杆是否持续减少",
+          "观察筑底板块是否增多",
+          "核查当前与潜在增量资金是否增加",
+          "将时间效应与上述变化共同评估，不单独以某个指数点位外推"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若杠杆、筑底板块和增量资金均未改善，或时间推移伴随市场持续恶化，则不适用“压缩后时间是朋友”的判断"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261103-005",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 只是在当日宽基百亿买盘背景下提出卖方和未来接力方的反问，前文虽称股民、基民是最大潜在增量，但没有识别这两类资金或据此操作的规则，原 new_theme 不成立。",
+      "evidence_quote": "今天这种宽基百亿的买盘下，还在卖的是谁？未来指数持续大涨后，哪些资金最可能进场接力？",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    }
+  ]
+}

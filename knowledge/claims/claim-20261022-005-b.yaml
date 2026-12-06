@@ -23,21 +23,21 @@ links:
 topic: 核心资产-定价权争夺
 stance: market-regime
 related_stocks:
-- code: '600941'
-  name: 中国移动
-  role: 核心资产-外资爆杀示例
-- code: '600660'
-  name: 福耀玻璃
-  role: 核心资产-外资爆杀示例
-- code: '000651'
-  name: 格力电器
-  role: 核心资产-外资爆杀示例
-- code: '510050'
-  name: 上证50ETF华夏
-  role: 护盘资金主战场-定价权
-- code: '300750'
-  name: 宁德时代
-  role: 创业板-外资爆杀拖累创业板
+  - code: '600941'
+    name: 中国移动
+    role: 核心资产-外资爆杀示例
+  - code: '600660'
+    name: 福耀玻璃
+    role: 核心资产-外资爆杀示例
+  - code: '000651'
+    name: 格力电器
+    role: 核心资产-外资爆杀示例
+  - code: '510050'
+    name: 上证50ETF华夏
+    role: 护盘资金主战场-定价权
+  - code: '300750'
+    name: 宁德时代
+    role: 创业板-外资爆杀拖累创业板
 tags:
 - 核心资产
 - 定价权
@@ -45,9 +45,9 @@ tags:
 - 上证50
 school: gator
 direction:
-  value: neutral
-  basis_kind: index
-  basis_code: sh000016
-  rationale: 方法论解读下跌结构，非方向判断；核心指向上证50
-  annotated_at: 2026-10-24
-  annotator: m3-direction-v1
+value: neutral
+basis_kind: index
+basis_code: sh000016
+rationale: 方法论解读下跌结构，非方向判断；核心指向上证50
+annotated_at: 2026-10-24
+annotator: m3-direction-v1

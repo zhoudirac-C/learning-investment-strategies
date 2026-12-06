@@ -1,49 +1,49 @@
 claims:
 - id: claim-20261017-009
-  source_path: sources/original/bilibili/2026-10-17-2202-视频-Ai叙事亮起黄灯（周复盘） 感谢观看，一键三连。.md
-  source_date: '2026-10-17'
-  source_type: 视频
-  up_id: '1420210197'
-  up_name: 青枫浦上Q
-  extracted_at: '2026-10-24T13:09:19+08:00'
-  claim_type: market-cycle
-  subject: 国家队托底与不看空理由
-  timeframe: short-term
-  statement: UP称国家队持续在尾盘买入，因此虽已杀到相对低位仍不悲观，并预期外部扰动下的跌幅会逐渐走缓；但具体底点未知，市场仍可能继续下行。现阶段抄底或等长阳意义不大，UP更希望市场慢慢上去。
-  evidence_quote: 你问我哪里是底，不知道。它也有可能会继续往下走，但是在这个地方，我觉得已经是相对低位的区间了。国家队在这个地方是不停的在买……国家队也在不停的加码……会把整个的跌幅开始慢慢的平缓……只要说跌幅开始走缓，那么离底也就不远了……我并不期待有一个长阳，我反而是希望它能够慢慢上去
-  interpretation: 国家队买入是UP不悲观和预期跌幅趋缓的依据，不是下跌空间封顶或底点确认；观察跌幅走缓而非抢抄底，仍保留继续下行可能。
-  confidence: high
-  status: active
-  intensity: medium
-  supersedes: ["claim-20260609-001-c", "claim-20260818-049"]
-  contradicts: []
-  supplements: ["claim-20260722-004"]
-  last_discovered: 2026-10-24
-  links:
-    wiki_pages: []
-    methodology_pages: []
-    cases: []
-  topic: market-bottom
-  stance: market-regime
-  related_stocks: []
-  tags:
+source_path: sources/original/bilibili/2026-10-17-2202-视频-Ai叙事亮起黄灯（周复盘） 感谢观看，一键三连。.md
+source_date: '2026-10-17'
+source_type: 视频
+up_id: '1420210197'
+up_name: 青枫浦上Q
+extracted_at: '2026-10-24T13:09:19+08:00'
+claim_type: market-cycle
+subject: 国家队托底与不看空理由
+timeframe: short-term
+statement: UP称国家队持续在尾盘买入，因此虽已杀到相对低位仍不悲观，并预期外部扰动下的跌幅会逐渐走缓；但具体底点未知，市场仍可能继续下行。现阶段抄底或等长阳意义不大，UP更希望市场慢慢上去。
+evidence_quote: 你问我哪里是底，不知道。它也有可能会继续往下走，但是在这个地方，我觉得已经是相对低位的区间了。国家队在这个地方是不停的在买……国家队也在不停的加码……会把整个的跌幅开始慢慢的平缓……只要说跌幅开始走缓，那么离底也就不远了……我并不期待有一个长阳，我反而是希望它能够慢慢上去
+interpretation: 国家队买入是UP不悲观和预期跌幅趋缓的依据，不是下跌空间封顶或底点确认；观察跌幅走缓而非抢抄底，仍保留继续下行可能。
+confidence: high
+status: active
+intensity: medium
+supersedes: ["claim-20260609-001-c", "claim-20260818-049"]
+contradicts: []
+supplements: ["claim-20260722-004"]
+last_discovered: 2026-10-24
+links:
+wiki_pages: []
+methodology_pages: []
+cases: []
+topic: market-bottom
+stance: market-regime
+related_stocks: []
+tags:
   - 国家队
   - 托底
   - 跌幅走缓
   - 长阳
 
-  direction:
-    value: bullish
-    basis_kind: index
-    basis_code: sh000300
-    rationale: 相对低位与国家队买入使UP不悲观并预期跌幅趋缓，但底点未确认且仍可能下行
-    annotated_at: 2026-10-24
-    annotator: m3-direction-v1
-  outcome:
-    result: pending_data
-    reason: 第 5 交易日未到（最新 2026-10-23）
-    evaluated_at: 2026-10-24
-    window_days: 5
-    basis_code: sh000300
-    t0_date: 2026-10-19
-    t0_close: 4174.53
+direction:
+value: bullish
+basis_kind: index
+basis_code: sh000300
+rationale: 相对低位与国家队买入使UP不悲观并预期跌幅趋缓，但底点未确认且仍可能下行
+annotated_at: 2026-10-24
+annotator: m3-direction-v1
+outcome:
+result: pending_data
+reason: 第 5 交易日未到（最新 2026-10-23）
+evaluated_at: 2026-10-24
+window_days: 5
+basis_code: sh000300
+t0_date: 2026-10-19
+t0_close: 4174.53

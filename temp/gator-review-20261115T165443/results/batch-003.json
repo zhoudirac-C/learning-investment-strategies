@@ -1,0 +1,296 @@
+{
+  "batch_id": "batch-003",
+  "reviews": [
+    {
+      "claim_id": "claim-20261104-012",
+      "decision": "observing",
+      "pattern_id": "gator-ch29-shortterm-cash-defense",
+      "rationale": "该claim意在给既有“股价上涨导致股息率下降、失去高股息光环后遭抛售”规则增加避险叙事抱团例外，但目标pattern主体仍是弱市空仓与现金防御；实际raw没有转写，无法确认例外条件、适用范围及原分类给出的冲突引文是否成立，不能refine。",
+      "evidence_quote": "「所以说当市场叙事没有叙事到避险，没有叙事到高股息的时候，遍地五百分之六、百分之七的高股息多得很，但是人们不喜欢。当叙事一旦叙事到这个高股息避险抱团之后，对吧？你要见尾盘还是有的，因为还是很多资金不相信今天起来了，还是会继续避险的。你看百分之三的股息率也会继续给你抱团。」",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需先取得该视频的真实转写，核实避险叙事、3%股息率仍抱团及赚差价含义后，才能判断是否修正ch29规则。",
+      "source_verified": false,
+      "source_issue": "实际raw第30-34行只有转写元信息和“ASR跳过: 长视频65分钟超过20分钟阈值”提示；claim.evidence_quote中的市场叙事、高股息抱团及3%股息率内容均未出现在raw。",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261104-013",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "高速路资本扩张期结束、现金流、分红承诺与股息率可能形成高股息基本面选股主题，但当前只是个票观点且实际raw无法核验，不能直接形成候选规则。",
+      "evidence_quote": "「还有这个这个四川成渝，也就是高速路。啊，大家对高速路第一印象就是高速路亏钱修的，对，前几年修都是亏钱，但是这几年不修了，纯赚呐。高速费一过就是钱……这个是承诺到二八年，啊，蜀道集团那个刚性承诺……都还有十点几。」",
+      "conflict_quote": "",
+      "set": {},
+      "note": "缺少可核实的视频转写；需补raw并区分四川成渝与蜀道集团的指代，核实2028年承诺和十点几股息率后，再与其他日期的高股息选股证据聚合。",
+      "source_verified": false,
+      "source_issue": "实际raw仅保留标题、BV号及ASR跳过提示，没有四川成渝、高速路、2028年承诺或十点几股息率的原文。",
+      "review_confidence": "high",
+      "theme_key": "high-dividend-stock-selection",
+      "theme_name": "高股息基本面选股",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261104-014",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "分红章程、股息率、地产链压制和同类公司走势比较可能提供选股线索，但claim混合基本面与入场判断，且实际raw无转写，不能确认哪些内容是作者明确提出的可复用规则。",
+      "evidence_quote": "「格力这个大家很熟悉了，对吧？董小姐的，也是写进公司章程的，啊，你现在股息率又挺高。但是格力大家考虑一个点，就是地产周期嘛，对吧？你说空调这些要卖得好，电器卖得好，那就是地产链嘛，啊，有一定压制，但还好……美的和格力就一样的，都是搞电器的，啊，这两个大家可以并排看一下它们的股价走势。」",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需补真实转写，核实分红写入章程、地产周期影响及美的格力比较的原话；目前不能据此提炼安全垫入场或高股息选股规则。",
+      "source_verified": false,
+      "source_issue": "实际raw第34行明确显示长视频ASR跳过，全文相关段落没有格力、地产周期、公司章程或美的对比的转写。",
+      "review_confidence": "high",
+      "theme_key": "high-dividend-stock-selection",
+      "theme_name": "高股息基本面选股",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261104-015",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "扩张期结束、现金流充裕和持续高分红可构成高股息选股的一般线索，但近期避险炒作属于当时行情，且全部个股原话在实际raw中缺失，不能关闭为规则证据或无关项。",
+      "evidence_quote": "「双汇的这个大家猪肉啊，对吧？卖火腿肠的，他说现在还有人吃火腿肠吗？有，人家也会转型，对吧？啊，也是近期避险炒了一下……分红也是比较高的，现金流也很充裕，过了扩张阶段了，就每年就收入、赚钱、分红，啊，要求百分之三十，历史上基本上就按百分之八十到九十的来分。」",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需补真实转写，核实30%要求与历史80%-90%分红的主体和语境，并以其他日期证据区分可复用选股条件与当日避险炒作。",
+      "source_verified": false,
+      "source_issue": "实际raw只有ASR跳过提示，无双汇、现金流、扩张阶段或分红比例的原文，claim引文无法核实。",
+      "review_confidence": "high",
+      "theme_key": "high-dividend-stock-selection",
+      "theme_name": "高股息基本面选股",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261104-016",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "原分类以个股点评为由判irrelevant，但raw无法核实，依复核规则不能终态关闭；民企属性、分红承诺与相对稳健是否构成一般选股条件也尚不确定。",
+      "evidence_quote": "「新奥这个大家可能比较陌生，它是一个民企，做燃气的，也是承诺到二八年，啊，大家可以去看一下它的股价走势，做燃气的，对，民企的话股价波动就会大一些，啊，但是整体来说比其他的非高股息的要闻一些，啊，也很稳健。」",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需先补真实转写，并澄清ASR疑似错字“要闻一些”的原意；核实2028年分红承诺及民企波动、高股息相对稳健的表述后再分类。",
+      "source_verified": false,
+      "source_issue": "实际raw无新奥、燃气、民企、2028年承诺或股价稳健性的转写，只有长视频ASR跳过提示。",
+      "review_confidence": "high",
+      "theme_key": "high-dividend-stock-selection",
+      "theme_name": "高股息基本面选股",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261106-001",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw第34-35行除本次美股10%-20%和约23000点预测外，还说一般会调到前一阶段高点附近，包含潜在“前顶转支撑”规则；但具体数值明显是单日指数预判，需跨日期证据才能分离通用方法与当日评论。",
+      "evidence_quote": "那这波为什么说先看个百分之十到二十之间呢？就是说它基本上下来到二千二千三二千三附近，呃二万三，啊，附近，基本上就到前一个顶转支撑。这是第一个技术上来看美股，我为什么说先看个百分之十多点儿。啊，保守一点嘛，对吧。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "目前只有2026-11-06一个来源日期，且10%-20%、22000-23000均为本次美股案例；需其他日期的前高转支撑实例及失效条件，不能把本次点位固化为通用阈值。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "prior-peak-support-pullback",
+      "theme_name": "前顶转支撑回调预判",
+      "candidate_pattern": {
+        "slug": "prior-peak-support-pullback",
+        "name": "前顶转支撑的回调观察",
+        "description": "评估指数技术性回调时，将前一阶段高点由压力转为支撑的位置作为首个支撑观察区；单次10%-20%或具体点位仅是当日案例，不直接固化为通用阈值。",
+        "trigger": "指数发生回调，需要判断第一技术支撑观察区时。",
+        "steps": [
+          "识别本轮上涨前一阶段的明确高点区域。",
+          "回调接近该区域时观察其是否由前压力转为支撑，而不是仅因恐慌外推崩盘。",
+          "将单次回调幅度和点位预测标记为案例参数，结合其他日期样本再决定是否通用化。"
+        ],
+        "thresholds": [
+          "本次美股案例仅记录：保守先看10%多一点，宽口径10%-20%，前高支撑约23000点附近；不得外推为固定阈值。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "指数到达前高区域后未出现支撑反应并继续有效跌破，则本次前顶转支撑预判失效。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261106-002",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw分别支持政策限制不等于停止AI发展，以及下游应用商业化支撑上游订单的逻辑；但claim.evidence_quote把第35行不同位置的文字直接拼接并改变连接语，不是连续原文或单纯ASR格式差异，不能作为已核实规则证据。",
+      "evidence_quote": "民主党会限制AI的发展，市场昨天和这两天交易的也是这个逻辑，但是它不是说完全就不让AI发展了。啊，是昨天那个也给大家写的很清楚。啊，然后AI的下半场一定是应用，一定是大模型。因为只有这样，你这个产业链才能健康发展。啊，下游能够火起来，能够出现真正意义上的商业化落地，能够出现真正意义上有用的应用，你才能说你上游的订单能够持续增长。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需先把引文修复为raw中的准确连续片段，分别处理政策影响与产业链闭环；当前也只有2026-11-06单日证据，不能形成跨日期新主题。",
+      "source_verified": false,
+      "source_issue": "引文将raw第35行前段“民主党会限制AI的发展……”与后段“AI的下半场一定是应用……”无省略号拼接，中间略过多段内容；“是昨天那个也给大家写的很清楚”位置不对应，且把后段“后面的话就很早就给大家说了”改成“然后”。",
+      "review_confidence": "high",
+      "theme_key": "ai-application-commercialization-loop",
+      "theme_name": "AI应用商业化闭环",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261106-003",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw第36行连续支持A股半封闭、整体与海外同步率低，同时明确AI全球化共振使科技板块经常跟随海外，包含整体与局部分层的可复用视角；引文仅有问号改句号等标点差异。但只有单日定性表述，尚不足以形成普遍跨市场规则。",
+      "evidence_quote": "A股的话不是一个妈生的，那港股的话就更不是一个妈生的，对吧。更不是一个妈生的。啊，就是本身我们国内它就是一个半封闭市场，啊，它不是说完全跟着海外同步的。啊，只是这两年AI的这个全球化发展的共振，产业链的共振，哎，导致了什么呢？我们经常，我们的科技经常跟着海外的科技走。其实我们跟海外的那个同步率其实是全球基本上最低的股市之一。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "只有2026-11-06一个来源日期；“全球最低之一”没有相关系数、观察窗口或市场范围，需跨日期证据并明确A股整体与AI科技产业链的适用边界。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "cross-market-correlation-regime",
+      "theme_name": "跨市场同步率与跟跌判断",
+      "candidate_pattern": {
+        "slug": "cross-market-correlation-regime",
+        "name": "跨市场同步率与跟跌判断",
+        "description": "美股下跌不能直接推出A股整体必然跟跌；A股整体与科技产业链应分层，AI全球化共振可能提高科技板块与海外市场的局部联动。",
+        "trigger": "美股或海外科技板块大跌，需要评估A股是否跟随时。",
+        "steps": [
+          "区分A股整体指数与科技、AI等具体产业链，不用局部联动替代整体相关性。",
+          "检查中长期同步表现及当期是否存在全球产业链共振。",
+          "在没有新增联动证据时，不把美股单日下跌直接解释为A股整体必跌。"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若在多种市场环境下A股整体都持续高度同步美股，或AI产业链在海外冲击时并未表现出更高局部联动，则需修正该分层判断。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261106-004",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw第35行逐字支持该引文，明确指出上游无限扩张与下游无法产生收益之间的叙事矛盾，具备产业链收益闭环的一般方法价值；但当前仅一个来源日期，且结论聚焦AI，应先观察而非直接新增主题。",
+      "evidence_quote": "之前交易的逻辑是啥？之前也是我之前给大家讲过的，为什么说AI这个宏大叙事它有一个致命的弱点，致命的一个短板。啊都觉得上游卖铲子的能够业绩无限增长，然而对于下游的应用企业，认为人家数据那个什么的资本开支增加了，啊觉得下游就应该跌，就应该像死狗一样。啊一个产业上游你认为它能无限扩张，你下游市场又认为它起不来，它不能产生真正的收益，那你上游的东西最终卖给谁呢？",
+      "conflict_quote": "",
+      "set": {},
+      "note": "目前只有2026-11-06单日证据；需其他日期的产业链样本验证下游商业化、上游订单持续性及证伪边界，避免把一次AI行情评论直接普遍化。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "ai-application-commercialization-loop",
+      "theme_name": "AI应用商业化闭环",
+      "candidate_pattern": {
+        "slug": "ai-application-commercialization-loop",
+        "name": "AI应用商业化与上下游订单闭环",
+        "description": "AI上游硬件和卖铲子式扩张不能脱离下游应用的商业化收益无限外推；下游形成真实应用与收益，才是上游订单持续增长的重要支撑。",
+        "trigger": "评估AI产业链上游高增长叙事与下游应用走弱并存时。",
+        "steps": [
+          "核查下游是否出现真实有用的应用和商业化落地。",
+          "核查上游订单增长是否最终由下游收益和持续资本开支支撑。",
+          "若上游被假设无限扩张而下游无法产生收益，将其识别为产业链叙事矛盾，而非可独立持续的景气。"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若下游长期无商业化收益而上游订单与现金流仍跨周期持续增长，或下游应用落地后仍无法形成持续上游需求，则该闭环判断需修正。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261109-008",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "原句在raw第34行可逐字核实，但只是把高股息专题称为稳定盈利的“最后一道门”，属于专题定位和强调性口号，没有标的筛选、触发条件、操作步骤或风控规则。",
+      "evidence_quote": "高股息专题是检验你能否在股市稳定盈利的最后一道门。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261109-009",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw第34行逐字支持“攒股本、年度股息覆盖生活支出”的长期目标，具备可复用的高股息体系核心理念；但原文明确说这是回顾上一期内容，本批次没有上一期的独立raw和source_date，不能仅凭回顾性一句话满足跨日期要求。",
+      "evidence_quote": "高股息的核心理念是攒股本，啊，早日实现每年的股息收入能覆盖生活支出，是最终目标。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需找到上一期的真实独立来源或其他日期证据；同时结合个人生活支出、股本积累与分红持续性验证目标口径，不能仅凭本期回顾语直接新增规则。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "dividend-income-capital-accumulation",
+      "theme_name": "高股息攒股本与股息覆盖支出",
+      "candidate_pattern": {
+        "slug": "dividend-income-capital-accumulation",
+        "name": "高股息攒股本与股息覆盖支出",
+        "description": "高股息长期体系以积累股本为核心，以每年股息收入能够覆盖生活支出为最终目标，而不是以短期差价作为主要目标。",
+        "trigger": "建立以长期股息收入为目标的高股息交易体系时。",
+        "steps": [
+          "以持续积累股本作为组合建设的核心方向。",
+          "按年度股息收入与个人年度生活支出测算目标进度。",
+          "以年度股息能够覆盖生活支出作为最终目标，并单独核算生活支出差异。"
+        ],
+        "thresholds": [
+          "最终目标：每年股息收入大于或等于每年生活支出；原文未给通用本金或股息率门槛。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若策略不再以积累股本为核心，或年度股息收入长期不能接近覆盖生活支出，则尚未实现该体系设定的目标。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261109-010",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw第34-36行可逐项核实四类原因：伪高股息、买入股息率不高、强周期上升期追高、未分批导致成本过高；引文中的省略号对应长段案例省略，第三、第四项仅清理口语填充，未改变含义。该诊断框架有规则价值，但仍为单日期证据。",
+      "evidence_quote": "我给大家列了几个，四点。第一个就是，哎，它不是一个长期稳定的高股息公司。...第二种就是买的时候股息率就不高。...第三个就是周期性行业...第四个就是没有分批，导致成本过高。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "只有2026-11-09一个来源日期；需跨日期样本验证四因清单的完备性，并单独验证“四项排除后继续持有”的边界，不能外推成无条件持有或取消止损。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "high-dividend-drawdown-diagnosis",
+      "theme_name": "高股息浮亏四因排查",
+      "candidate_pattern": {
+        "slug": "high-dividend-drawdown-diagnosis",
+        "name": "高股息浮亏四因排查",
+        "description": "高股息持仓的股息收入未能覆盖股价浮亏时，依次排查标的是否长期稳定高股息、买入股息率是否足够、是否在强周期上升期追高、是否未分批导致成本过高；四项排除后再检查市场风格和行业周期，不把短期浮亏单独当作体系失效。",
+        "trigger": "高股息持仓约一年后，股息收入仍未覆盖股价下跌造成的浮亏时。",
+        "steps": [
+          "排查是否因股价大跌或一次性收益形成伪高股息，确认分红是否来自可持续主营业务。",
+          "按往年分红与当前股价复算买入时股息率，并评估下一年分红能否维持。",
+          "对强周期行业检查是否在业绩、股息率和股价同处高位时追入。",
+          "检查是否一次性买入导致成本过高，并用分批买入改善成本分布。",
+          "四项均排除后，再观察市场风格是否尚未切向高股息或行业周期是否尚未到来，同时继续检查公司基本面和分红可持续性。"
+        ],
+        "thresholds": [
+          "一年仅为原文排查案例窗口，不是通用止损或无条件持有期限。",
+          "原文未给统一合格股息率、分批次数或最大浮亏阈值。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若排除四项后出现公司基本面恶化、分红不可持续、罕见公司黑天鹅或永久性损失风险，则“正常浮亏、继续吃息”的解释失效。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    }
+  ]
+}

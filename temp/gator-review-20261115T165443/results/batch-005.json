@@ -1,0 +1,258 @@
+{
+  "batch_id": "batch-005",
+  "reviews": [
+    {
+      "claim_id": "claim-20261111-017",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 原文是在已知加息预期下安抚对本轮 B 浪反弹的担忧，属于当次事件与行情判断；该 claim 未提出可跨场景复用的交易条件或仓位规则。",
+      "evidence_quote": "所以说后面这个B浪反弹，大家不必因为这个加息的事情而干嘛呢？而过度担心，是没必要担心的啊。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261111-018",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 明确表述本轮 B 浪仍会有但过程可能曲折，这是对当前市场路径的预测，没有给出可复用的触发条件、操作步骤或失效条件。该 claim 自身 status 为 active，不属于被取代历史版本。",
+      "evidence_quote": "所以说不会完全跟着海外的节奏走。啊，我们该有的B浪反弹还是会有，只是不见得有这么顺畅，啊，可能会曲折一点。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261015-002-a",
+      "decision": "reinforce",
+      "pattern_id": "gator-ch49-bottom-structure-2-types",
+      "rationale": "raw 总结称市场底正在形成、仍以震荡磨底推进，右侧信号未出前仅开始试多，直接印证第49章市场需自行磨底、市场底未完成时只打底仓的既有规则，没有新增阈值或改变加仓条件。",
+      "evidence_quote": "总结：市场底正在形成，时间还不够，往下空间有限，震荡磨底，可以开始试多，右侧信号尚未出现。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261015-002-b",
+      "decision": "observing",
+      "pattern_id": "gator-ch07-defense-vs-offense",
+      "rationale": "raw 总结中确有‘可以开始试多，右侧信号尚未出现’，但 claim.evidence_quote 使用省略号拼接了原文；而且这一次底部试多操作不足以直接细化第7章一般性的攻防信号规则，原 refine 证据不足。",
+      "evidence_quote": "总结：……可以开始试多，右侧信号尚未出现。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需先把证据改为 raw 中连续的完整原句，并补充不同日期的同类表述，以确认‘右侧信号未出仍可试多’是一般规则例外，而非仅适用于本次市场底的单日操作。",
+      "source_verified": false,
+      "source_issue": "raw 原句为‘总结：市场底正在形成，时间还不够，往下空间有限，震荡磨底，可以开始试多，右侧信号尚未出现。’；claim 引文以‘……’替代中间整段文字，不是单纯空白、标点或 ASR 格式差异。",
+      "review_confidence": "medium",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261015-002-c",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 的‘大胆假设，小心求证’及护不住后重新假设包含可复用的假设—验证—失效更新机制；但三个交易日是本次护盘假设的特定窗口，且目前只有一个来源日期，不能直接新增通用规则。",
+      "evidence_quote": "大胆假设，小心求证。目前的我假设就是护得住，三个交易日内见效。等护不住了，再做新的假设。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "目前仅有 2026-10-15 单日期证据；需跨日期重复验证该机制，并区分通用验证窗口与本例三个交易日的特定时限后再聚合。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "hypothesis-validation-window",
+      "theme_name": "假设验证窗口与失效更新",
+      "candidate_pattern": {
+        "slug": "hypothesis-validation-window",
+        "name": "假设验证窗口与失效更新",
+        "description": "先提出可验证的市场假设并设定验证窗口，窗口内跟踪假设是否成立；假设失效后重新提出假设，而不是继续沿用原判断。三个交易日是本例护盘假设的窗口，不是通用固定阈值。",
+        "trigger": [
+          "提出护盘或其他市场假设并据此操作时"
+        ],
+        "steps": [
+          "明确假设内容及可观察的验证窗口",
+          "在窗口内验证假设是否成立",
+          "假设失效后重新假设并更新操作依据"
+        ],
+        "thresholds": [
+          "本例护盘假设的验证窗口为三个交易日，不得直接套用于其他假设"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "验证窗口内出现与原假设相反的结果，或护盘被确认护不住"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261015-002-d",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 只说最近已发两次播种信号、本次不再有第三次，并预计三日内见效，是本轮操作次数与效果时点说明；原文没有提出所有左侧介入一律最多两次的通用纪律，claim.interpretation 的无限加码推论超出了原文。",
+      "evidence_quote": "最近发了两次捡便宜播种的红鳄，不会有第三次了。三个交易日内，这两次的播种就会有成效。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261015-002-e",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 直接给出护盘只起引导作用、涨跌取决于买卖力量及机构和市场资金响应的一般机制，不是单纯当日涨跌点评；但目前只有单日期证据，尚需确认其应独立沉淀还是并入既有护盘流程规则。",
+      "evidence_quote": "当市场抛压大于龙哥护盘时，依然会跌，当市场买盘大于龙哥抛压时，依然会涨。龙哥只起引导作用，机构和市场资金的响应才是关键。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "目前仅有 2026-10-15 单日期证据；需补充不同日期的同类机制表述，并复核应独立形成主题还是补充 gator-ch47-longge-3-axes，暂不新增或改写规则。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "support-guidance-market-response",
+      "theme_name": "护盘引导与资金响应机制",
+      "candidate_pattern": {
+        "slug": "support-guidance-market-response",
+        "name": "护盘引导与资金响应机制",
+        "description": "护盘只是引导，不是上涨或见底的充分条件；涨跌结果取决于护盘与市场抛压的相对力量，以及机构和市场资金是否响应。",
+        "trigger": [
+          "出现大金融、中字头或宽基ETF等护盘动作，需要判断护盘效果时"
+        ],
+        "steps": [
+          "比较市场抛压与护盘力量",
+          "观察机构和市场资金是否响应",
+          "不要仅凭护盘次数判断当日一定上涨或市场已经见底"
+        ],
+        "thresholds": [
+          "IF 市场抛压大于护盘力量 THEN 仍可能下跌",
+          "IF 市场买盘大于抛压 THEN 仍可能上涨"
+        ],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261015-002-f",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 能看出作者偏好在市场疯狂的高位做空、拒绝在恐慌低位继续追杀，具有潜在的做空生态位规则价值；但 claim 引文含数字删节和省略号拼接，且只有单日期证据，不能作为终态规则证据。",
+      "evidence_quote": "我喜欢在月底月初大盘4100多，市场疯狂的时候做空，赚科技泡沫破灭的钱。当然，也有人喜欢在大盘3700，科技腰斩再腰斩……的时候做空，赚恐慌的钱。同样是飞行员，咱们流派和理念不同，我不做赶尽杀绝。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需先将 claim 证据改为 raw 连续原文，再补充不同 source_date 的同类做空时机表述；当前仅保留潜在主题观察，不生成独立规则。",
+      "source_verified": false,
+      "source_issue": "raw 为‘我喜欢在6月底7月初大盘4100多’及‘科技腰斩再腰斩，其他板块被错杀再错杀的时候做空’；claim 引文删去‘6’和‘7’，并用‘……’替代‘其他板块被错杀再错杀’等文字，不属于单纯空白、标点或 ASR 格式差异。",
+      "review_confidence": "high",
+      "theme_key": "shorting-ecological-niche",
+      "theme_name": "做空生态位与入场时机",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261015-002-g",
+      "decision": "observing",
+      "pattern_id": "gator-ch09-offense-defense-sectors",
+      "rationale": "raw 将当时的科技称为普通板块，并认为低估超跌科技反弹正常，但没有直接重定义半导体、人工智能的进攻/防御属性；‘普通板块’是否意味着取消进攻属性语义不明，原 refine 不能成立。raw 与 claim 引文仅多一个逗号，属于允许的标点差异。",
+      "evidence_quote": "后面的科技，跟风光锂、大金融、大消费、医药等等一样，只是一个普通的板块，低估的超跌的科技，反弹涨涨也是正常现象。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需补充作者对‘普通板块’与进攻/防御属性关系的直接定义，或不同日期的明确分类表述；当前不能据此从第9章进攻板块中删除科技相关行业。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261015-002-h",
+      "decision": "reinforce",
+      "pattern_id": "gator-ch29-shortterm-cash-defense",
+      "rationale": "raw 对银行、煤炭当日下跌的解释是部分高股息再涨会触发大资金抛售，直接印证第29章高股息上涨后会因股息率下降而失去防御光环并遭遇抛售的既有说明；本例没有增加新的数值阈值或适用条件。",
+      "evidence_quote": "今天银行煤炭为什么跌，昨天复盘已经写了，有些高股息再涨，就会触发大资金的抛售。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261015-002-i",
+      "decision": "reinforce",
+      "pattern_id": "gator-ch47-longge-3-axes",
+      "rationale": "raw 所列买大金融和中字头、买宽基指数 ETF、开会发利好，直接支持第47章既有三板斧类别及后续利好步骤，没有修改其顺序细节、阈值或失守条件。ETF 两侧的差异仅为 raw 的换行和空白。",
+      "evidence_quote": "隔壁韩股已经在开会研究救市了，我们继续走三板斧的流程：买大金融、中字头；买宽基指数ETF、开会发利好。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261015-002-j",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 明确提出股票是人的游戏、了解人性和利益驱动比基本面及技术面更重要，属于可复用的方法论原则；但当前只有单日期表述，尚需跨日期证据及更具体的应用边界。",
+      "evidence_quote": "股票最终，是人的游戏，了解人性，比研究基本面、技术面，更加重要。人性说来复杂，其实也很简单，利益，是驱动大多数人行动的主要原因。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "目前仅有 2026-10-15 单日期证据；需不同 source_date 的重复表述，并补充如何把利益驱动转化为可观察的分析步骤，当前不新增规则。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "interest-driven-market-behavior",
+      "theme_name": "利益驱动的市场行为分析",
+      "candidate_pattern": {
+        "slug": "interest-driven-market-behavior",
+        "name": "人性与利益驱动优先",
+        "description": "股票是参与者之间的博弈；理解人性与利益驱动比单独研究基本面、技术面更重要，多数人的行动主要受其利益驱动。",
+        "trigger": [
+          "分析市场涨跌、资金行为或参与者决策时"
+        ],
+        "steps": [
+          "识别相关市场参与者",
+          "分析其利益诉求及可能采取的行动",
+          "优先用利益驱动理解多数参与者行为，而非只看基本面或技术形态"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    }
+  ]
+}

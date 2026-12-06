@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-11-16T00:12:31+08:00",
+  "scope": "temporary copies only; test-only approval markers",
+  "proposal_order": [
+    "status",
+    "evidence",
+    "refinements",
+    "new_themes"
+  ],
+  "dry_run_no_write": true,
+  "replay_byte_identical": true,
+  "final_temp_version": "1.7-draft",
+  "final_temp_pattern_count": 52,
+  "new_pattern_id": "gator-ch57-rebound-intraday-trend-confirmation",
+  "temp_review_status_counts": {
+    "observing": 132,
+    "reviewed-irrelevant": 57,
+    "rejected": 8,
+    "applied": 42
+  },
+  "temp_pending_counts": {
+    "pending_review": 132,
+    "unclassified": 0,
+    "orphans": 0,
+    "unresolved_drifts": 0
+  },
+  "production_files_unchanged": true,
+  "proposal_results": {
+    "status": {
+      "dry_run_no_write": true,
+      "apply_output": [
+        "[version] 1.4-draft",
+        "[applied] 197",
+        "[skipped] 0"
+      ]
+    },
+    "evidence": {
+      "dry_run_no_write": true,
+      "apply_output": [
+        "[version] 1.5-draft",
+        "[applied] 30",
+        "[skipped] 0"
+      ]
+    },
+    "refinements": {
+      "dry_run_no_write": true,
+      "apply_output": [
+        "[version] 1.6-draft",
+        "[applied] 10",
+        "[skipped] 0"
+      ]
+    },
+    "new_themes": {
+      "dry_run_no_write": true,
+      "apply_output": [
+        "[version] 1.7-draft",
+        "[applied] 1",
+        "[skipped] 0"
+      ]
+    }
+  }
+}

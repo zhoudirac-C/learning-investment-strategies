@@ -32,17 +32,17 @@ tags:
 - 做空态度翻转
 - 孤独交易者
 direction:
-  value: bearish
-  basis_kind: index
-  basis_code: sh000001
-  rationale: 钟摆摆至恐惧端佐证看空；大盘4100点指上证
-  annotated_at: 2026-10-24
-  annotator: m3-direction-v1
+value: bearish
+basis_kind: index
+basis_code: sh000001
+rationale: 钟摆摆至恐惧端佐证看空；大盘4100点指上证
+annotated_at: 2026-10-24
+annotator: m3-direction-v1
 outcome:
-  result: pending_data
-  reason: 第 5 交易日未到（最新 2026-10-23）
-  evaluated_at: 2026-10-24
-  window_days: 5
-  basis_code: sh000001
-  t0_date: 2026-10-22
-  t0_close: 3658.03
+result: pending_data
+reason: 第 5 交易日未到（最新 2026-10-23）
+evaluated_at: 2026-10-24
+window_days: 5
+basis_code: sh000001
+t0_date: 2026-10-22
+t0_close: 3658.03

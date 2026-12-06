@@ -1,0 +1,360 @@
+{
+  "batch_id": "batch-004",
+  "reviews": [
+    {
+      "claim_id": "claim-20261109-011",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第37-38行明确把攒股本、分红复投和吃息设为高股息体系核心，把偶然差价定义为可收下但不主动追求的馈赠，具有可复用规则内容；但目标 pattern 为 null，且目前只有 2026-11-09 一个来源日期，不能凭单条直接新增主题。",
+      "evidence_quote": "就像种麦子一样啊，这是做高股息这个交易体系的核心。那么差价对于我们来说是什么啊？差价就像麦田里面突然长出了几个西瓜",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅见 2026-11-09 一个 source_date；需另一日期对“吃息为主、差价为辅”的独立表述后再聚合。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "high-dividend-dividend-first",
+      "theme_name": "高股息吃息优先与差价馈赠",
+      "candidate_pattern": {
+        "slug": "high-dividend-dividend-first",
+        "name": "高股息吃息优先与差价馈赠",
+        "description": "高股息体系以攒股本、分红复投和股息覆盖生活支出为核心目标；持有期间偶然出现的差价收益可以收下，但不把主动做差价设为体系目标，收下后仍回到攒股吃息。",
+        "trigger": "以高股息标的进行长期配置，或持有期间出现较大浮动差价、需要判断是否改变投资目标时。",
+        "steps": [
+          "先确认目标是攒股本和吃股息，而非依赖持续高抛低吸获取收入。",
+          "用分红复投或新增长期资金逐步增加股本。",
+          "偶然出现可接受的差价时可止盈收下，随后继续寻找符合高股息目标的配置机会。",
+          "未出现差价时继续按分红和基本面持有，不因羡慕差价转为频繁波段。"
+        ],
+        "thresholds": [
+          "IF 差价偶然出现 THEN 可视为额外馈赠收下，并继续以种麦子式攒股为目标。",
+          "IF 差价未出现 THEN 不主动惦记，不以频繁交易替代吃息目标。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若主要目标转为主动赚差价、主要决策依据转为技术面，则不再属于本吃息优先模式，应另按价值投机边界评估。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261109-012",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第38-39行不仅比较多空的基本面顶底，还明确按主要决策依据和目标是“种麦子”还是“种西瓜”划分高股息投资与价值投机。ch22 现有规则要求做多有基本面顶、做空有基本面底，并未规定高股息体系的这一分类边界，直接 reinforce 会新增语义；该可复用新主题目前又只有一个来源日期，故保留观察。",
+      "evidence_quote": "在高股息公司里面做波段赚差价，决策的依据是技术面超过了基本面",
+      "conflict_quote": "",
+      "set": {},
+      "note": "原 ch22 关联未覆盖“高股息投资/价值投机”的分类规则；且仅有 2026-11-09 单日期证据，需跨日期验证后再聚合。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "high-dividend-vs-value-speculation",
+      "theme_name": "高股息投资与价值投机边界",
+      "candidate_pattern": {
+        "slug": "high-dividend-vs-value-speculation",
+        "name": "高股息投资与价值投机边界",
+        "description": "在高股息公司中交易并不自动等于高股息投资；若反复波段或做T的主要依据是走势、K线、趋势线、网格等技术因子，且目标转为赚差价，则归为价值投机。以攒股吃息为目标、基本面仍为主要依据时，偶然收取差价不改变体系归属。",
+        "trigger": "在高股息股票或红利ETF中频繁做波段、做T、网格或趋势交易，需要判断所用方法是否仍属高股息投资时。",
+        "steps": [
+          "检查首要目标仍是攒股本吃息，还是已经转为主动赚差价。",
+          "检查交易决策主要依据是基本面和股息，还是K线、走势、趋势线、网格等技术因子。",
+          "目标仍以吃息为主且差价只是偶然馈赠的，保留高股息投资分类。",
+          "技术面超过基本面并主导反复波段的，归为价值投机，不与高股息吃息体系混用。"
+        ],
+        "thresholds": [
+          "IF 技术面是主要决策依据且超过基本面 THEN 归为价值投机。",
+          "IF 仅因持有期间获得差价收益 THEN 不足以单独判定为价值投机，仍需检查目标和主要决策依据。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若基本面仍是主要决策依据、攒股吃息仍是主要目标，则不能仅因存在波段收益或差价收入超过股息而判定为价值投机。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261109-013",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第40行以走钢丝高度、安全绳和气垫解释安全垫，并明确“交易一定要有安全垫、要做风控”，属于一般风控定义而非当日行情；但没有对应现有 pattern，且定义、构建和适配证据均来自同一个 2026-11-09 来源，暂不能完成跨日期新主题聚合。",
+      "evidence_quote": "做交易的，不管你做啥的，都是高空走钢丝。安全垫就是你在几楼走钢丝，身上有没有绑安全绳，下面的气垫厚不厚。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "安全垫主题目前仅有 2026-11-09 单日期证据；需其他日期独立说明安全垫的风控含义或适用边界后再聚合。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "safety-cushion-framework",
+      "theme_name": "交易安全垫构建与适配",
+      "candidate_pattern": {
+        "slug": "safety-cushion-framework",
+        "name": "交易安全垫构建与适配",
+        "description": "安全垫是交易失误后仍有后路的风控安排，由品种选择、择时和资金管理共同构成。更厚的安全垫通常伴随更高机会成本和时间成本，应依据风险承受能力、资金性质及下跌后的加仓能力选择适合厚度，而非无限追求极厚。",
+        "trigger": "建立高股息或其他交易仓位前，以及决定是否等待更低价格、分批买入、使用杠杆或保留后续加仓资金时。",
+        "steps": [
+          "品种上优先检查波动弹性、长期稳定性、分红保障和主营业务稳定性。",
+          "择时上联合检查股息率、估值、行业周期和技术形态，避免把加速上涨脉冲当作低风险买点。",
+          "资金上采用分批操作，使用长钱，保留生活和应急资金，避免借贷及杠杆资金侵蚀安全垫。",
+          "比较继续等待更低价格的风险收益与机会、时间成本，并确保安全垫变薄时仍有可承受的后路。"
+        ],
+        "thresholds": [
+          "入门品种顺序可按红利ETF、高股息央企国企、民营企业逐步增加难度。",
+          "IF 安全垫做薄 THEN 必须能承受更大下行波动，并保留下跌后继续加仓或持有的后路。",
+          "IF 已经梭哈且下跌后无钱或不愿加仓 THEN 当前安全垫厚度与自身情况不适配。",
+          "IF 一味等待历史性大机会 THEN 必须同时接受可能等待数年甚至更久并错过其他机会的成本。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若所谓安全垫依赖短期急钱、杠杆或不稳定分红，则不能认定已形成相应风控保障。",
+          "若继续加厚安全垫并未改善可承受风险，却持续造成个人无法承受的机会或时间成本，则不应继续机械加厚。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261109-014",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第40-42行完整给出安全垫加厚的三个维度：品种选择，结合股息率、估值、周期和技术面的择时，以及分批、长钱、避免杠杆和保留稳定资金来源的资金管理，规则内容明确；但目标 pattern 为 null，且只有 2026-11-09 单日期，先观察而不直接新增。",
+      "evidence_quote": "怎么让安全垫更厚呢？这有几点。品种的选择",
+      "conflict_quote": "",
+      "set": {},
+      "note": "三维构建规则虽可由 raw 核实，但仅有 2026-11-09 一个来源日期；需另一日期对品种、择时、资金管理至少一个维度作独立复现。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "safety-cushion-framework",
+      "theme_name": "交易安全垫构建与适配",
+      "candidate_pattern": {
+        "slug": "safety-cushion-framework",
+        "name": "交易安全垫构建与适配",
+        "description": "安全垫是交易失误后仍有后路的风控安排，由品种选择、择时和资金管理共同构成。更厚的安全垫通常伴随更高机会成本和时间成本，应依据风险承受能力、资金性质及下跌后的加仓能力选择适合厚度，而非无限追求极厚。",
+        "trigger": "建立高股息或其他交易仓位前，以及决定是否等待更低价格、分批买入、使用杠杆或保留后续加仓资金时。",
+        "steps": [
+          "品种上优先检查波动弹性、长期稳定性、分红保障和主营业务稳定性。",
+          "择时上联合检查股息率、估值、行业周期和技术形态，避免把加速上涨脉冲当作低风险买点。",
+          "资金上采用分批操作，使用长钱，保留生活和应急资金，避免借贷及杠杆资金侵蚀安全垫。",
+          "比较继续等待更低价格的风险收益与机会、时间成本，并确保安全垫变薄时仍有可承受的后路。"
+        ],
+        "thresholds": [
+          "入门品种顺序可按红利ETF、高股息央企国企、民营企业逐步增加难度。",
+          "IF 安全垫做薄 THEN 必须能承受更大下行波动，并保留下跌后继续加仓或持有的后路。",
+          "IF 已经梭哈且下跌后无钱或不愿加仓 THEN 当前安全垫厚度与自身情况不适配。",
+          "IF 一味等待历史性大机会 THEN 必须同时接受可能等待数年甚至更久并错过其他机会的成本。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若所谓安全垫依赖短期急钱、杠杆或不稳定分红，则不能认定已形成相应风控保障。",
+          "若继续加厚安全垫并未改善可承受风险，却持续造成个人无法承受的机会或时间成本，则不应继续机械加厚。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261109-015",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第43-51行明确说明安全垫越厚会主动放弃部分机会，并可能为历史性大行情等待多年；同时以日K或周K、是否留有加仓后路说明“适合”取决于个人承受力。这是可复用的权衡规则，不是单纯当日评论；但来源日期单一，不能直接形成新主题。",
+      "evidence_quote": "安全垫不是越厚越好，啊，你要考虑你的机会成本",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有 2026-11-09 单日期证据；需其他日期进一步验证“厚度—机会成本—时间成本—个人适配”的一般关系。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "safety-cushion-framework",
+      "theme_name": "交易安全垫构建与适配",
+      "candidate_pattern": {
+        "slug": "safety-cushion-framework",
+        "name": "交易安全垫构建与适配",
+        "description": "安全垫是交易失误后仍有后路的风控安排，由品种选择、择时和资金管理共同构成。更厚的安全垫通常伴随更高机会成本和时间成本，应依据风险承受能力、资金性质及下跌后的加仓能力选择适合厚度，而非无限追求极厚。",
+        "trigger": "建立高股息或其他交易仓位前，以及决定是否等待更低价格、分批买入、使用杠杆或保留后续加仓资金时。",
+        "steps": [
+          "品种上优先检查波动弹性、长期稳定性、分红保障和主营业务稳定性。",
+          "择时上联合检查股息率、估值、行业周期和技术形态，避免把加速上涨脉冲当作低风险买点。",
+          "资金上采用分批操作，使用长钱，保留生活和应急资金，避免借贷及杠杆资金侵蚀安全垫。",
+          "比较继续等待更低价格的风险收益与机会、时间成本，并确保安全垫变薄时仍有可承受的后路。"
+        ],
+        "thresholds": [
+          "入门品种顺序可按红利ETF、高股息央企国企、民营企业逐步增加难度。",
+          "IF 安全垫做薄 THEN 必须能承受更大下行波动，并保留下跌后继续加仓或持有的后路。",
+          "IF 已经梭哈且下跌后无钱或不愿加仓 THEN 当前安全垫厚度与自身情况不适配。",
+          "IF 一味等待历史性大机会 THEN 必须同时接受可能等待数年甚至更久并错过其他机会的成本。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若所谓安全垫依赖短期急钱、杠杆或不稳定分红，则不能认定已形成相应风控保障。",
+          "若继续加厚安全垫并未改善可承受风险，却持续造成个人无法承受的机会或时间成本，则不应继续机械加厚。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261109-016",
+      "decision": "reinforce",
+      "pattern_id": "gator-ch27-longterm-allocation",
+      "rationale": "ch27 已有“看多大级别的周期，就做多大级别的周期、两套周期不混用”及“方法没有对错，只有适配”的规则。raw 第49行是作者将较长配置周期落实到红利ETF周K的具体例证；第50行又允许希望安全垫更薄、逐步配置者看日K，说明它并非新增“红利ETF一律只能看周K”的条件，因此只 reinforce，不 refine。",
+      "evidence_quote": "那比如说这个红利ETF，啊，那之前我给大家聊的就是我基本上不看日K，我看周K，那能够踩着这个周K线就是一下比较好的配置节点。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261111-011",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第34行明确区分单次加息与2022年式连续激进加息周期，并补充当时低利率起点与当前高利率背景的差异，属于可复用的宏观状态分类方法；raw 的少量语气词和“十二次十二月”等属于明显ASR转写差异，不影响该命题。目标 pattern 为 null 且只有一个来源日期，故观察。",
+      "evidence_quote": "首先加息和加息周期是不一样的。什么是加息周期？",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有 2026-11-11 单日期证据；需其他日期独立区分单次利率调整与连续加息周期，并进一步明确可观察的周期判定条件。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "rate-hike-versus-hiking-cycle",
+      "theme_name": "单次加息与加息周期区分",
+      "candidate_pattern": {
+        "slug": "rate-hike-versus-hiking-cycle",
+        "name": "单次加息与加息周期区分",
+        "description": "单次加息不等于进入加息周期。评估金融市场影响时，应区分孤立利率调整与从低利率起点连续、快速、大幅加息的周期状态，并结合当前利率水平，不把二者的流动性影响机械等同。",
+        "trigger": "出现单次加息、加息预期或连续加息担忧，需要判断其对流动性和高弹性资产的影响时。",
+        "steps": [
+          "先确认本次是孤立调整，还是已经连续多次快速上调利率。",
+          "检查加息起点和当前利率所处水平，避免只看单次基点数。",
+          "单次加息按单事件及预期差评估，连续激进加息才按流动性持续收紧的周期逻辑评估。",
+          "再结合市场是否已提前计价，区分预期内加息与超预期持续加息。"
+        ],
+        "thresholds": [
+          "IF 仅为高利率背景下的一次加息 THEN 不直接认定进入新一轮加息周期。",
+          "IF 从低利率水平连续、快速、大幅上调 THEN 按加息周期而非孤立事件分析。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若后续证据显示单次加息实际属于连续激进紧缩序列的一部分，则不得继续按孤立事件处理，应改按加息周期评估。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261111-012",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 第34-35行是在用2022年走势类比本轮B浪反弹，属于特定历史与当前行情评论，未给出可复用的识别或操作规则。并且 raw 同时说明2022年7月、9月继续加息后造成了B浪反弹结束的下跌，不能把所引单句推广成“激进加息周期不影响B浪”的一般规则。",
+      "evidence_quote": "所以说你说这一轮啊会不会对我们B浪反弹造成影响？就强如二二年的那种激进的大规模的加息周期，啊，也没有影响我们B浪的反弹。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "关闭为特定行情复盘证据；不得据此提炼“加息周期不影响B浪”的一般规则。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261111-013",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第35行提出国内货币政策不与海外完全同步、汇率管理会改变海外加息向A股传导这一前提，可用于搭建跨市场流动性分析规则，不只是单个点位点评。但 claim 的“因此不会直接传导”解释比原句更绝对，且原文仍以本轮B浪为应用场景，需保留为单日期观察，不能写成普遍定律。",
+      "evidence_quote": "因为我们的货币政策本身就跟海外不是完全同步的，对吧？啊，你说日韩啊这些的那个货币政策跟着海外同步，我们这个汇率这方面基本上是管制的。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有 2026-11-11 单日期证据，且“并非完全同步”不能扩写为“不会直接传导”；需跨日期证据及外资流动、国内政策响应等传导条件的进一步说明。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "a-share-overseas-policy-decoupling",
+      "theme_name": "海外加息与A股政策传导差异",
+      "candidate_pattern": {
+        "slug": "a-share-overseas-policy-decoupling",
+        "name": "海外加息与A股政策传导差异",
+        "description": "评估海外加息对A股的影响时，不假设国内外货币政策完全同步；应把国内政策独立性、汇率管理和资本流动渠道作为传导条件，区分海外流动性收紧与A股实际受到的影响。",
+        "trigger": "美联储或其他海外央行加息，需要判断其对A股反弹、板块和流动性的影响时。",
+        "steps": [
+          "先检查国内货币政策是否实际跟随海外收紧，而不是由海外加息直接推导国内同向操作。",
+          "检查汇率管理、外资回流和基金赎回等传导渠道是否正在发挥作用。",
+          "区分科技等仍有海外联动的板块与其他联动较弱的板块。",
+          "将海外加息作为外部条件，与国内政策和市场自身资金状态联合判断，不单独据此结束或确认行情。"
+        ],
+        "thresholds": [
+          "IF 国内政策未同步收紧 THEN 不得仅因海外加息就认定A股必然进入同等流动性紧缩。",
+          "IF 海外收紧已引发持续外资回流、基金赎回等传导 THEN 需重新提高其对A股的实际影响权重。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若国内政策与海外持续同步、汇率及资本流动传导显著增强，则不能继续套用政策不同步或板块脱敏判断。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261111-014",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 第35行关于特朗普仍任总统、其不希望利率过高及考虑美债问题的表述，是对当次美联储政策前景的政治动机判断，依附具体人物和时点；未形成资产选择、仓位、风控或可重复验证的一般规则，原 irrelevant 分类可保留。",
+      "evidence_quote": "老美也不是说无限的加息，对吧？懂王还在呢，对吧？哪怕他失权了，他还是总统。啊，他他是不想让那个利率那么高的，因为他考虑美债的问题。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261111-015",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第35行确有“怀疑华尔街，但别跟他作对”，随后以连续利空、连续利好解释市场叙事可能反复，具有潜在操作心态主题；但“怀疑”和“作对”分别对应什么可观察信号、持仓动作及失效条件并未明确，不能仅凭口号形成完整规则，也不能当作纯情绪吐槽直接关闭。",
+      "evidence_quote": "哎，就像那天给大家聊的，大家要怀疑华尔街，啊但别跟他作对。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "只有 2026-11-11 单日期证据；“华尔街”“作对”的操作含义及趋势、仓位或失效条件均不明确，需后续日期给出可执行定义。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "wall-street-skepticism-without-fighting",
+      "theme_name": "怀疑华尔街叙事但不逆向作对",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261111-016",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 第35行虽有“现在要联动也就科技联动、很多板块跟海外脱敏”的原句，但“现在”明确限定的是当前市场状态，落脚点也是本轮B浪不必因当次加息过度担心；未提出识别脱敏、切换联动状态或据此操作的一般条件。claim.evidence_quote 本身更只包含本轮反弹的情绪性结论，因此按当日行情评论关闭，而非新建普遍独立行情规则。",
+      "evidence_quote": "所以说后面这个B浪反弹，大家不必因为这个加息的事情而干嘛呢？而过度担心，是没必要担心的啊。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "关闭的是本条时点行情判断；若后续出现跨日期、可验证的板块联动切换条件，可另行形成主题。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    }
+  ]
+}

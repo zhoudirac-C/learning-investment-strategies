@@ -30,17 +30,17 @@ tags:
 - 老乡别走
 school: gator
 direction:
-  value: bullish
-  basis_kind: index
-  basis_code: sh000300
-  rationale: 政策底兑现+护盘确认，预期市场止跌回升
-  annotated_at: 2026-10-24
-  annotator: m3-direction-v1
+value: bullish
+basis_kind: index
+basis_code: sh000300
+rationale: 政策底兑现+护盘确认，预期市场止跌回升
+annotated_at: 2026-10-24
+annotator: m3-direction-v1
 outcome:
-  result: pending_data
-  reason: 第 5 交易日未到（最新 2026-10-23）
-  evaluated_at: 2026-10-24
-  window_days: 5
-  basis_code: sh000300
-  t0_date: 2026-10-20
-  t0_close: 4152.11
+result: pending_data
+reason: 第 5 交易日未到（最新 2026-10-23）
+evaluated_at: 2026-10-24
+window_days: 5
+basis_code: sh000300
+t0_date: 2026-10-20
+t0_close: 4152.11

@@ -1,0 +1,319 @@
+{
+  "batch_id": "batch-019",
+  "reviews": [
+    {
+      "claim_id": "claim-20261027-017",
+      "decision": "reinforce",
+      "pattern_id": "gator-ch52-risk-appetite-self",
+      "rationale": "raw 明确说操作要看自己的风偏和安全垫、不要一味图弹性，直接支持 ch52 按自身风偏选择适合体系的既有原则；原文还以往期科技反弹经验说明能力匹配，未增加新的量化条件或修改规则。",
+      "evidence_quote": "大家的操作一定要看自己的风偏，啊，一定要看安全垫，不要一味图弹性。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261027-018",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 确有压仓石至少六成、弹性仓约四成的配置表述，具备潜在复用价值；但比例明确限定于‘现在这个环境’，原文没有定义该环境，且本主题只有 2026-10-27 的单日期证据，不能直接固化为永久配比。",
+      "evidence_quote": "之前给大家讲的那个配置的比例，六比四呀，六比四。你的压仓石，啊，至少要六成。就做弹性的有个四成就差不多了，在现在这个环境下。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "缺少不同 source_date 的重复验证，尤其缺少‘现在这个环境’的可识别条件及该配比是否跨环境适用的证据；保留单日期候选，等待聚合。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "core-elastic-six-four-allocation",
+      "theme_name": "压仓石与弹性仓六四配置",
+      "candidate_pattern": {
+        "slug": "core-elastic-six-four-allocation",
+        "name": "压仓石与弹性仓六四配置",
+        "description": "在原文所称‘现在这个环境’下，压仓石至少占六成，弹性仓约占四成。环境边界尚未定义，不能外推为任何市场状态下的永久固定配比。",
+        "trigger": [
+          "在原文所称‘现在这个环境’配置压仓石与弹性仓时；具体市场条件待补充。"
+        ],
+        "steps": [
+          "先保证压仓石至少占六成。",
+          "将弹性仓控制在约四成。"
+        ],
+        "thresholds": [
+          "压仓石至少60%。",
+          "弹性仓约40%，仅适用于原文所称当前环境。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若后续原文将六四配比限定为某一已定义市场状态，或在相同适用条件下给出不同比例，则当前泛化候选被否定或需要修正。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261027-019",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 把割高股息红利等核心资产去追科技列为应避免的错误，含有可复用的风格切换纪律，不只是当日涨跌描述；但该禁令依附于六月错误与本次科技反弹的讨论，适用边界和例外均未说明，只有单日期证据。",
+      "evidence_quote": "少犯一些错误，比如六月份这些少犯一些错误啊，不要去割那些高股、高股息红利这些核心资产去追科技，对吧？",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需补充不同日期的相同原则，以及该禁令是否仅限缩量、反弹或高弹性追涨环境；当前不能升级为无条件的永久风格切换禁令。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "avoid-dividend-to-tech-chasing",
+      "theme_name": "避免割高股息红利追科技",
+      "candidate_pattern": {
+        "slug": "avoid-dividend-to-tech-chasing",
+        "name": "避免割高股息红利追科技",
+        "description": "准备从高股息红利等核心资产切换到科技高弹性品种时，不以卖出核心资产的方式追逐科技弹性；原文将这种操作列为应避免的错误，具体适用行情仍待补证。",
+        "trigger": [
+          "准备卖出高股息红利等核心资产并转而追逐科技股时。"
+        ],
+        "steps": [
+          "识别该操作是否是在割高股息红利等核心资产去追科技。",
+          "若是，按原文纪律不执行这一切换，等待适用范围得到进一步验证。"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若后续原文在相同适用条件下明确允许或要求卖出高股息红利核心资产追科技，则本候选被否定；若原文限定于特定行情，应缩小适用范围。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261027-020",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 明确反对借一波反弹雪耻及把外部观点当救命稻草，属于潜在的交易心理纪律；但它出现于本次科技反弹语境，尚未给出识别雪耻式交易或具体处置的可执行条件，不能仅凭单日心态提醒形成正式规则。",
+      "evidence_quote": "不要想着一波一雪前耻啊，或者说来我们这儿看，觉得像抓住一个救命稻草。就我能帮助大家的，就是讲一些常识，然后大家干嘛嘞？少犯一些错误，比如六月份这些少犯一些错误啊。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有 2026-10-27 一次科技反弹语境下的心态提醒，缺少不同日期的重复表述及可执行的识别、处置条件；先按潜在心理纪律观察，不生成候选规则。",
+      "source_verified": true,
+      "source_issue": "raw 对应引文末尾为逗号并紧接后文，claim 改为句号；仅末尾标点差异，不影响原意。",
+      "review_confidence": "medium",
+      "theme_key": "avoid-revenge-trading-mindset",
+      "theme_name": "避免雪耻式交易与救命稻草心态",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261027-021",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 直接给出先做好无杠杆交易再尝试杠杆、商品不盲目抄底并控制仓位的操作纪律，具有明确复用性；但只有单日期证据，‘做好’的能力标准和仓位上限均未定义，暂作为候选主题观察。",
+      "evidence_quote": "量力而行，量力而行。带杠杆的东西，大家干嘛呢？先把不带杠杆的做好，然后再去尝试带杠杆的东西。做商品一定干嘛呢？不要盲目抄底。第二个，把仓位控制好。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "缺少不同 source_date 的重复证据，以及无杠杆交易‘做好’的判定标准、商品仓位上限和抄底确认条件；候选仅保留原文原则，不补造量化阈值。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "leverage-readiness-commodity-risk-control",
+      "theme_name": "杠杆前置能力与商品仓位纪律",
+      "candidate_pattern": {
+        "slug": "leverage-readiness-commodity-risk-control",
+        "name": "杠杆前置能力与商品仓位纪律",
+        "description": "尝试带杠杆交易前，先做好不带杠杆的交易；参与商品交易时不要盲目抄底，并控制仓位。‘做好’和仓位上限尚待更多原文定义。",
+        "trigger": [
+          "准备从无杠杆交易转向带杠杆交易时。",
+          "准备参与商品交易或抄底时。"
+        ],
+        "steps": [
+          "先把不带杠杆的交易做好，再尝试带杠杆交易。",
+          "做商品不要盲目抄底。",
+          "控制商品交易仓位。"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若后续原文在无杠杆交易尚未做好时仍明确建议直接使用杠杆，或否定商品交易需要避免盲目抄底、控制仓位，则本候选被否定。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261027-022",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 不只是生猪当日点评，还给出恐慌杀跌后抄底的确认方式：空头迅速平仓、收盘至少上涨两个点，或结合现货止跌观察横盘；同时提到01合约过年行情。季节性与盘面信号有可复用潜力，但仅有一次当前生猪案例，跨品种、跨时期适用性不足。",
+      "evidence_quote": "这个呢，大家参考四月吧，啊，四月就是一波恐慌杀跌，一级跳、二级跳。跟这这次来看是不是非常像？……一定要有那种标志性的，对吧？盘面的异动。第一种就是空平，就空头迅速平仓啊，这是一种。第二种就是什么呢？大涨，大涨什么？就至少收盘你能看到两个点。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "只有 2026-10-27 的单个生猪案例，尚缺其他日期对01合约季节性、四月类比及空平/收盘两点确认信号的复现；也需确认横盘信号必须与现货止跌配合的具体条件。",
+      "source_verified": true,
+      "source_issue": "claim 完整引文以‘……’省略关于加权、现货渠道等中间内容；所保留各段已分别在 raw 第42、44、45行找到，本次选用的连续引文也与 raw 省略标记所连接的原句一致，省略未改变信号含义。",
+      "review_confidence": "medium",
+      "theme_key": "hog-seasonal-bottom-confirmation",
+      "theme_name": "生猪过年行情与恐慌底部确认",
+      "candidate_pattern": {
+        "slug": "hog-seasonal-bottom-confirmation",
+        "name": "生猪过年行情与恐慌底部确认",
+        "description": "生猪01合约过年行情出现恐慌杀跌时，不仅凭跌幅或形态类比抄底，应等待标志性盘面异动；原文列举空头迅速平仓、收盘至少上涨两个点，以及结合现货止跌观察横盘。",
+        "trigger": [
+          "生猪01合约过年行情出现恐慌杀跌并准备判断抄底时。"
+        ],
+        "steps": [
+          "可参考四月恐慌杀跌形态，但不能只凭类比直接抄底。",
+          "等待空头迅速平仓，或收盘涨幅至少达到两个点的标志性异动。",
+          "若转为观察横盘，应同时跟踪现货是否止跌，区分不同横盘。"
+        ],
+        "thresholds": [
+          "收盘大涨确认阈值：至少两个点。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "恐慌杀跌后没有空平、收盘至少两个点上涨或现货配合的横盘确认时，不触发原文所述抄底信号；若后续原文表明这些信号不适用于生猪过年行情，则候选被否定。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261027-023",
+      "decision": "reinforce",
+      "pattern_id": "gator-ch52-risk-appetite-self",
+      "rationale": "raw 以电信的低弹性持有体验与机器人、宇树等高弹性品种作对照，并明确‘你玩得转你可以继续玩’，直接支持 ch52 按自身风偏与能力选择适合方式，而不是盲目提升风偏；未提出新阈值或规则修正。",
+      "evidence_quote": "你说高弹性品种，啊，那机器人也是高弹性品种呀，啊，玩得转吗？比如宇树这些你玩得转吗？",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "claim 完整引文为省略拼接，首句‘比方说电信’与 raw‘啊，比如说电信’有轻微转写措辞差异；各实质事例均在 raw，本次所选 evidence_quote 在 raw 中逐字连续存在。",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261028-001",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 原文就是当日盘面很明了、机构游资‘诚心献图’和‘发起总攻’的比喻性行情评论，没有可识别的触发条件、操作步骤或失效条件，不能提炼为可复用规则。",
+      "evidence_quote": "今天的盘面很明了，机构游资可谓是诚心献图，让主公发起总攻。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261028-002",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "‘优柔寡断……张松就要掉血’紧承当日‘盘面很明了’的三国比喻，是对当天是否行动的警示；raw 未给出可跨场景识别的明确信号或果断决策流程，单独抽取为一般果断规则会过度解释。",
+      "evidence_quote": "如果还是优柔寡断，踌躇不前，张松就要掉血了。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261028-003",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 的‘不悲观，先让自己活下去’包含生存优先于进攻的原则性内容，可与后续同主题表述聚合；但单独看仍是当日动态中的简短原则，没有定义生存对应的仓位、回撤或离场条件，不能据此直接形成可执行规则。",
+      "evidence_quote": "不悲观，先让自己活下去。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "原文未定义‘活下去’的可执行标准；以稳定主题 survival-first 留待与其他日期的同主题证据聚合，本单条不直接新增规则。",
+      "source_verified": true,
+      "source_issue": "raw 句末没有句号，claim 补了句号；仅标点差异。",
+      "review_confidence": "medium",
+      "theme_key": "survival-first",
+      "theme_name": "生存优先原则",
+      "candidate_pattern": {
+        "slug": "survival-first",
+        "name": "生存优先原则",
+        "description": "在市场波动与出清阶段，先保留继续参与市场的生存能力，再等待后续机会；不悲观不等于可以忽视生存。具体仓位、回撤和离场标准尚未给出。",
+        "trigger": [
+          "市场波动或出清阶段，需要在进攻与保存交易生存能力之间取舍时。"
+        ],
+        "steps": [
+          "先确保自己能够继续留在市场中。",
+          "再等待和评估后续机会。"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若后续原文在相同波动或出清环境下明确主张优先进攻而非保存生存能力，则构成反证；若始终无法补充执行条件，则继续仅作原则观察。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261029-027",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 仅说‘今天又献祭了一批凤雏……戏码就又近了’，是当日市场的讽刺性比喻；没有定义凤雏、散户出清的度量或反转确认条件。claim 所称‘散户持续出清越多，反转越近’是扩写出的线性因果，不能当作原文已提出的一般规则。",
+      "evidence_quote": "今天又献祭了一批凤雏，那么救股民于水火之中的戏码就又近了，至于水火怎么来的你别问。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261029-028",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 明确提出‘活下去，才能看到最后的胜利’，与生存优先原则直接相关，不只是方向预测；但‘波动期’和避免清出场外来自上下文解释，原文没有给出具体生存标准，仍需按主题聚合而非单条固化。",
+      "evidence_quote": "活下去，才能看到最后的胜利。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "使用与 2026-10-28 同类表述一致的 survival-first 主题，便于按不同 source_date 聚合；当前仍缺仓位、回撤、杠杆或离场等可执行条件，本单条不直接新增规则。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "survival-first",
+      "theme_name": "生存优先原则",
+      "candidate_pattern": {
+        "slug": "survival-first",
+        "name": "生存优先原则",
+        "description": "在市场波动与出清阶段，先保留继续参与市场的生存能力，再等待后续机会；不悲观不等于可以忽视生存。具体仓位、回撤和离场标准尚未给出。",
+        "trigger": [
+          "市场波动或出清阶段，需要在进攻与保存交易生存能力之间取舍时。"
+        ],
+        "steps": [
+          "先确保自己能够继续留在市场中。",
+          "再等待和评估后续机会。"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若后续原文在相同波动或出清环境下明确主张优先进攻而非保存生存能力，则构成反证；若始终无法补充执行条件，则继续仅作原则观察。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    }
+  ]
+}

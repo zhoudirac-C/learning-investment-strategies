@@ -1,44 +1,44 @@
 claims:
 - id: claim-20261017-008
-  source_path: sources/original/bilibili/2026-10-17-2202-视频-Ai叙事亮起黄灯（周复盘） 感谢观看，一键三连。.md
-  source_date: '2026-10-17'
-  source_type: 视频
-  up_id: '1420210197'
-  up_name: 青枫浦上Q
-  extracted_at: '2026-10-24T13:09:19+08:00'
-  claim_type: operation
-  subject: 小周期做T方法
-  timeframe: short-term
-  statement: 近期重点讲做T，日内T可对照30分钟和15分钟周期；KDJ低位20以下才严格要求买入，高位死叉或相对高档即可卖出，弱市不要求一定要到80。通过小周期做T逐步降低成本，UP以恩捷股份(002812)一路下跌中的做T机会为例。
-  evidence_quote: 一般来讲做日内T你三十分钟或十五分钟都可以……你在买的时候一定要，一定要它低于二十你再买。但是你卖的时候无所谓的，七十几、八十几，它只要是在高档，都是你减仓的时候……低位二十以下，金叉买，高，死叉卖……你通过做T就一步一步的去把你的整个做下来
-  interpretation: 下跌趋势中通过小周期做T降低持仓成本，不等于趋势已经反转；买卖阈值不对称，弱市处于相对高档即可减仓，不机械等待80以上。
-  confidence: high
-  status: active
-  intensity: medium
-  supersedes: ["claim-20260522-001-e"]
-  contradicts: []
-  supplements: ["claim-20260803-016", "claim-20260804-011"]
-  last_discovered: 2026-10-24
-  links:
-    wiki_pages: []
-    methodology_pages: []
-    cases: []
-  topic: trading-method
-  stance: view
-  related_stocks:
+source_path: sources/original/bilibili/2026-10-17-2202-视频-Ai叙事亮起黄灯（周复盘） 感谢观看，一键三连。.md
+source_date: '2026-10-17'
+source_type: 视频
+up_id: '1420210197'
+up_name: 青枫浦上Q
+extracted_at: '2026-10-24T13:09:19+08:00'
+claim_type: operation
+subject: 小周期做T方法
+timeframe: short-term
+statement: 近期重点讲做T，日内T可对照30分钟和15分钟周期；KDJ低位20以下才严格要求买入，高位死叉或相对高档即可卖出，弱市不要求一定要到80。通过小周期做T逐步降低成本，UP以恩捷股份(002812)一路下跌中的做T机会为例。
+evidence_quote: 一般来讲做日内T你三十分钟或十五分钟都可以……你在买的时候一定要，一定要它低于二十你再买。但是你卖的时候无所谓的，七十几、八十几，它只要是在高档，都是你减仓的时候……低位二十以下，金叉买，高，死叉卖……你通过做T就一步一步的去把你的整个做下来
+interpretation: 下跌趋势中通过小周期做T降低持仓成本，不等于趋势已经反转；买卖阈值不对称，弱市处于相对高档即可减仓，不机械等待80以上。
+confidence: high
+status: active
+intensity: medium
+supersedes: ["claim-20260522-001-e"]
+contradicts: []
+supplements: ["claim-20260803-016", "claim-20260804-011"]
+last_discovered: 2026-10-24
+links:
+wiki_pages: []
+methodology_pages: []
+cases: []
+topic: trading-method
+stance: view
+related_stocks:
   - code: '002812'
-    name: 恩捷股份
-    role: 锂电隔膜-主板可交易
-  tags:
+name: 恩捷股份
+role: 锂电隔膜-主板可交易
+tags:
   - 做T
   - KDJ
   - 小周期
   - 金叉死叉
 
-  direction:
-    value: neutral
-    basis_kind: stock
-    basis_code: 002812.SZ
-    rationale: 做T方法论科普，非方向判断，仅以恩捷股份(002812)举例
-    annotated_at: 2026-10-24
-    annotator: m3-direction-v1
+direction:
+value: neutral
+basis_kind: stock
+basis_code: 002812.SZ
+rationale: 做T方法论科普，非方向判断，仅以恩捷股份(002812)举例
+annotated_at: 2026-10-24
+annotator: m3-direction-v1

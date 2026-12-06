@@ -1,0 +1,718 @@
+[version] 1.5-draft
+[applied] 32
+[skipped] 0
+--- /home/ubuntu/learning-investment-strategies/framework/reasoning-patterns-gator.yaml (before)
++++ /home/ubuntu/learning-investment-strategies/framework/reasoning-patterns-gator.yaml (after)
+@@ -1,4 +1,4 @@
+-version: 1.4-draft
++version: 1.5-draft
+ school: gator
+ generated_by: scripts/build_gator_patterns.py
+ generated_at: '2026-10-22'
+@@ -447,6 +447,172 @@
+       - IF 跌的全是蓝筹白马（移动/腾讯/福耀/格力/宁德） THEN 是外资争夺核心资产定价权，护盘主战场必为上证50ETF（护定价权非护点位）
+       table_rules: []
+       falsification: []
++- version: 1.5-draft
++  date: '2026-11-16'
++  proposal_id: 20261116-gator-241-review-evidence
++  approved_by: user
++  applied_at: '2026-11-16T10:56:51+08:00'
++  changes:
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261020-005-i"], "pattern_id": "gator-ch56-2026-10-16-10-22", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch56-2026-10-16-10-22
++    claim_ids:
++    - claim-20261020-005-i
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261109-016"], "pattern_id": "gator-ch27-longterm-allocation", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch27-longterm-allocation
++    claim_ids:
++    - claim-20261109-016
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261015-002-a"], "pattern_id": "gator-ch49-bottom-structure-2-types", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch49-bottom-structure-2-types
++    claim_ids:
++    - claim-20261015-002-a
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261015-002-h"], "pattern_id": "gator-ch29-shortterm-cash-defense", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch29-shortterm-cash-defense
++    claim_ids:
++    - claim-20261015-002-h
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261015-002-i"], "pattern_id": "gator-ch47-longge-3-axes", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch47-longge-3-axes
++    claim_ids:
++    - claim-20261015-002-i
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261016-004-b"], "pattern_id": "gator-ch23-liquidity-fund-behavior", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch23-liquidity-fund-behavior
++    claim_ids:
++    - claim-20261016-004-b
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261019-003-a"], "pattern_id": "gator-ch56-2026-10-16-10-22", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch56-2026-10-16-10-22
++    claim_ids:
++    - claim-20261019-003-a
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261019-003-b"], "pattern_id": "gator-ch56-2026-10-16-10-22", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch56-2026-10-16-10-22
++    claim_ids:
++    - claim-20261019-003-b
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261019-003-c"], "pattern_id": "gator-ch56-2026-10-16-10-22", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch56-2026-10-16-10-22
++    claim_ids:
++    - claim-20261019-003-c
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261019-003-f"], "pattern_id": "gator-ch56-2026-10-16-10-22", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch56-2026-10-16-10-22
++    claim_ids:
++    - claim-20261019-003-f
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261019-003-i"], "pattern_id": "gator-ch56-2026-10-16-10-22", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch56-2026-10-16-10-22
++    claim_ids:
++    - claim-20261019-003-i
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261019-003-j"], "pattern_id": "gator-ch56-2026-10-16-10-22", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch56-2026-10-16-10-22
++    claim_ids:
++    - claim-20261019-003-j
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261020-007-c"], "pattern_id": "gator-ch56-2026-10-16-10-22", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch56-2026-10-16-10-22
++    claim_ids:
++    - claim-20261020-007-c
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261020-006-a"], "pattern_id": "gator-ch47-longge-3-axes", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch47-longge-3-axes
++    claim_ids:
++    - claim-20261020-006-a
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261020-006-d"], "pattern_id": "gator-ch47-longge-3-axes", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch47-longge-3-axes
++    claim_ids:
++    - claim-20261020-006-d
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261020-006-e"], "pattern_id": "gator-ch49-bottom-structure-2-types", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch49-bottom-structure-2-types
++    claim_ids:
++    - claim-20261020-006-e
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261022-005-a"], "pattern_id": "gator-ch56-2026-10-16-10-22", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch56-2026-10-16-10-22
++    claim_ids:
++    - claim-20261022-005-a
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261022-005-b"], "pattern_id": "gator-ch56-2026-10-16-10-22", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch56-2026-10-16-10-22
++    claim_ids:
++    - claim-20261022-005-b
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261106-011"], "pattern_id": "gator-ch10-bull-4-taboos", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch10-bull-4-taboos
++    claim_ids:
++    - claim-20261106-011
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261109-003"], "pattern_id": "gator-ch09-offense-defense-sectors", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch09-offense-defense-sectors
++    claim_ids:
++    - claim-20261109-003
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261110-005"], "pattern_id": "gator-ch06-long-short-response", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch06-long-short-response
++    claim_ids:
++    - claim-20261110-005
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261111-006"], "pattern_id": "gator-ch45-index-sector-mismatch", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch45-index-sector-mismatch
++    claim_ids:
++    - claim-20261111-006
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261111-007"], "pattern_id": "gator-ch14-decline-depth-left-buy", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch14-decline-depth-left-buy
++    claim_ids:
++    - claim-20261111-007
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261112-005"], "pattern_id": "gator-ch10-bull-4-taboos", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch10-bull-4-taboos
++    claim_ids:
++    - claim-20261112-005
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261020-003"], "pattern_id": "gator-ch47-longge-3-axes", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch47-longge-3-axes
++    claim_ids:
++    - claim-20261020-003
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261020-010"], "pattern_id": "gator-ch39-herd-collapse-bull-end", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch39-herd-collapse-bull-end
++    claim_ids:
++    - claim-20261020-010
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261022-014"], "pattern_id": "gator-ch07-defense-vs-offense", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch07-defense-vs-offense
++    claim_ids:
++    - claim-20261022-014
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261027-027"], "pattern_id": "gator-ch26-ta-core-thresholds", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch26-ta-core-thresholds
++    claim_ids:
++    - claim-20261027-027
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261027-017"], "pattern_id": "gator-ch52-risk-appetite-self", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch52-risk-appetite-self
++    claim_ids:
++    - claim-20261027-017
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261027-023"], "pattern_id": "gator-ch52-risk-appetite-self", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch52-risk-appetite-self
++    claim_ids:
++    - claim-20261027-023
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261102-005"], "pattern_id": "gator-ch47-longge-3-axes", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch47-longge-3-axes
++    claim_ids:
++    - claim-20261102-005
++  - decision_key: '{"action": "reinforce", "claim_ids": ["claim-20261103-002"], "pattern_id": "gator-ch45-index-sector-mismatch", "slug": null}'
++    action: reinforce
++    pattern_id: gator-ch45-index-sector-mismatch
++    claim_ids:
++    - claim-20261103-002
+ patterns:
+ - pattern_id: gator-ch01-stop-falling-5-signals
+   school: gator
+@@ -602,15 +768,18 @@
+   core: true
+   source_ref: ''
+   source_dates:
++  - '2026-11-10'
+   - '2026-11-13'
+   source_path: sources/third_party/gator-method/03-规则体系/六、长短线的不同应对.md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
+   source_claims:
++  - claim-20261110-005
+   - claim-20261113-003
+   source_raw:
++  - sources/original/wechat/2026-11-10-股市：坐轿子，起起伏伏（2026.11.10）.md
+   - sources/original/wechat/2026-11-13-股市：同样的套路，但管用（2026.11.13）.md
+-  local_evidence_count: 1
++  local_evidence_count: 2
+ - pattern_id: gator-ch07-defense-vs-offense
+   school: gator
+   name: 防御 vs 进攻
+@@ -629,10 +798,16 @@
+   computable: false
+   core: true
+   source_ref: ''
+-  source_dates: []
++  source_dates:
++  - '2026-10-22'
+   source_path: sources/third_party/gator-method/03-规则体系/七、防御 vs 进攻.md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
++  source_claims:
++  - claim-20261022-014
++  source_raw:
++  - sources/raw/财经/2026-10-22-鳄鱼派-视频-急跌后见底信号.md
++  local_evidence_count: 1
+ - pattern_id: gator-ch08-scissors-divergence
+   school: gator
+   name: 剪刀差：机构 vs 游资分歧
+@@ -684,10 +859,16 @@
+   computable: false
+   core: true
+   source_ref: 复盘底部的板块属性注释（每篇都有）。
+-  source_dates: []
++  source_dates:
++  - '2026-11-09'
+   source_path: sources/third_party/gator-method/03-规则体系/九、进攻板块 vs 防御板块.md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
++  source_claims:
++  - claim-20261109-003
++  source_raw:
++  - sources/original/wechat/2026-11-09-股市：少看分时，先填坑（2026.11.9）.md
++  local_evidence_count: 1
+ - pattern_id: gator-ch10-bull-4-taboos
+   school: gator
+   name: 牛市四大忌
+@@ -705,15 +886,21 @@
+   source_ref: 2026-01-28《牛市四大忌》
+   source_dates:
+   - '2026-01-28'
++  - '2026-11-06'
++  - '2026-11-12'
+   - '2026-11-13'
+   source_path: sources/third_party/gator-method/03-规则体系/十、牛市四大忌.md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
+   source_claims:
++  - claim-20261106-011
++  - claim-20261112-005
+   - claim-20261113-001
+   source_raw:
++  - sources/original/wechat/2026-11-06-股市：美股大跌，别自己吓自己（2026.11.6）.md
++  - sources/original/wechat/2026-11-12-股市：网上又不笑了，好事（2026.11.12）.md
+   - sources/original/wechat/2026-11-13-股市：同样的套路，但管用（2026.11.13）.md
+-  local_evidence_count: 1
++  local_evidence_count: 3
+ - pattern_id: gator-ch11-secondary-pullback-6-steps
+   school: gator
+   name: 次级回调的 6 步流程
+@@ -826,9 +1013,15 @@
+   source_ref: 2025-11-21《不恐慌，怎么捡便宜》
+   source_dates:
+   - '2025-11-21'
++  - '2026-11-11'
+   source_path: sources/third_party/gator-method/03-规则体系/十四、下跌幅度与左侧买入.md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
++  source_claims:
++  - claim-20261111-007
++  source_raw:
++  - sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md
++  local_evidence_count: 1
+ - pattern_id: gator-ch15-false-bottom-rules
+   school: gator
+   name: 反例规则：什么"看起来像见底"但不是
+@@ -1145,9 +1338,15 @@
+   - '2026-05-24'
+   - '2026-06-23'
+   - '2026-07-15'
++  - '2026-10-16'
+   source_path: sources/third_party/gator-method/03-规则体系/二十三、流动性底层逻辑与资金行为.md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
++  source_claims:
++  - claim-20261016-004-b
++  source_raw:
++  - sources/original/wechat/2026-10-16-股市：按照流程上涨（2026.10.16）.md
++  local_evidence_count: 1
+ - pattern_id: gator-ch24-blackswan-response
+   school: gator
+   name: 突发事件应对体系
+@@ -1251,15 +1450,18 @@
+   - '2024-09-22'
+   - '2025-05-19'
+   - '2026-04-15'
++  - '2026-10-27'
+   - '2026-11-13'
+   source_path: sources/third_party/gator-method/03-规则体系/二十六、技术分析核心与关键阈值.md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
+   source_claims:
++  - claim-20261027-027
+   - claim-20261113-006
+   source_raw:
+   - sources/original/wechat/2026-11-13-股市：同样的套路，但管用（2026.11.13）.md
+-  local_evidence_count: 1
++  - sources/raw/财经/2026-10-27-公众号-葫芦里卖的两种药.md
++  local_evidence_count: 2
+ - pattern_id: gator-ch27-longterm-allocation
+   school: gator
+   name: 长线配置与"小马过河"
+@@ -1295,9 +1497,15 @@
+   - '2026-05-24'
+   - '2026-07-15'
+   - '2026-08-31'
++  - '2026-11-09'
+   source_path: sources/third_party/gator-method/03-规则体系/二十七、长线配置与-小马过河-.md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
++  source_claims:
++  - claim-20261109-016
++  source_raw:
++  - sources/original/bilibili/2026-11-09-1957-视频-【高股息的安全垫】 -.md
++  local_evidence_count: 1
+ - pattern_id: gator-ch28-five-system-articles
+   school: gator
+   name: 5 篇体系文章精读（2026-09-26 已读完正文）
+@@ -1337,10 +1545,16 @@
+   computable: false
+   core: true
+   source_ref: ''
+-  source_dates: []
++  source_dates:
++  - '2026-10-15'
+   source_path: sources/third_party/gator-method/03-规则体系/二十九、短线顶级防御：空仓与现金为王(20260910).md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
++  source_claims:
++  - claim-20261015-002-h
++  source_raw:
++  - sources/original/wechat/2026-10-15-股市：放粮了，三日内涨（2026.10.15）.md
++  local_evidence_count: 1
+ - pattern_id: gator-ch30-shortterm-stock-picking
+   school: gator
+   name: 短线选股两种姿势：强者恒强 & 蓄势待发
+@@ -1518,10 +1732,16 @@
+   computable: false
+   core: true
+   source_ref: ''
+-  source_dates: []
++  source_dates:
++  - '2026-10-20'
+   source_path: sources/third_party/gator-method/03-规则体系/三十九、抱团瓦解与牛市终结(20250904-0911-1105-1123).md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
++  source_claims:
++  - claim-20261020-010
++  source_raw:
++  - sources/raw/财经/2026-10-20-鳄鱼派-转发-如果大家还是没看懂.md
++  local_evidence_count: 1
+ - pattern_id: gator-ch40-market-echelon-decline-4types
+   school: gator
+   name: 行情梯队与下跌分类四型
+@@ -1768,15 +1988,21 @@
+   core: true
+   source_ref: ''
+   source_dates:
++  - '2026-11-03'
++  - '2026-11-11'
+   - '2026-11-13'
+   source_path: sources/third_party/gator-method/03-规则体系/四十五、指数与板块的错位(20260928).md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
+   source_claims:
++  - claim-20261103-002
++  - claim-20261111-006
+   - claim-20261113-004
+   source_raw:
++  - sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md
+   - sources/original/wechat/2026-11-13-股市：同样的套路，但管用（2026.11.13）.md
+-  local_evidence_count: 1
++  - sources/raw/财经/2026-11-03-公众号-救市不救赌徒.md
++  local_evidence_count: 3
+ - pattern_id: gator-ch46-signal-two-faces
+   school: gator
+   name: 信号的两副面孔：趋势指标 vs 震荡指标
+@@ -1830,10 +2056,25 @@
+   computable: false
+   core: true
+   source_ref: ''
+-  source_dates: []
++  source_dates:
++  - '2026-10-15'
++  - '2026-10-20'
++  - '2026-11-02'
+   source_path: sources/third_party/gator-method/03-规则体系/四十七、龙哥三板斧细化与控跌速(20260928，强化 12.2-四十一章).md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
++  source_claims:
++  - claim-20261015-002-i
++  - claim-20261020-003
++  - claim-20261020-006-a
++  - claim-20261020-006-d
++  - claim-20261102-005
++  source_raw:
++  - sources/original/wechat/2026-10-15-股市：放粮了，三日内涨（2026.10.15）.md
++  - sources/original/wechat/2026-10-20-股市：还悲观的可考虑销户（2026.10.20）.md
++  - sources/raw/财经/2026-10-20-鳄鱼派-视频-右侧行情要看融资余额.md
++  - sources/raw/财经/2026-11-02-公众号-耐心等连阳.md
++  local_evidence_count: 5
+ - pattern_id: gator-ch48-pig-cycle-3-signals
+   school: gator
+   name: 猪周期：量效背离与拐点三信号（2026-09-30，团队产出）
+@@ -1904,10 +2145,19 @@
+   computable: false
+   core: true
+   source_ref: ''
+-  source_dates: []
++  source_dates:
++  - '2026-10-15'
++  - '2026-10-20'
+   source_path: sources/third_party/gator-method/03-规则体系/四十九、底部结构：护盘底与市场底(2026-10-09).md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
++  source_claims:
++  - claim-20261015-002-a
++  - claim-20261020-006-e
++  source_raw:
++  - sources/original/wechat/2026-10-15-股市：放粮了，三日内涨（2026.10.15）.md
++  - sources/original/wechat/2026-10-20-股市：还悲观的可考虑销户（2026.10.20）.md
++  local_evidence_count: 2
+ - pattern_id: gator-ch50-mainline-replacement
+   school: gator
+   name: 主线更替：换则生、量能约束与候补清单（2026-09/10）
+@@ -1985,10 +2235,17 @@
+   computable: false
+   core: true
+   source_ref: ''
+-  source_dates: []
++  source_dates:
++  - '2026-10-27'
+   source_path: sources/third_party/gator-method/03-规则体系/五十二、风偏与自我认知：找到适合自己的方式(2026-10-09).md
+   provenance: third_party/gator-method（非UP原文，待原文校验）
+   validation: {}
++  source_claims:
++  - claim-20261027-017
++  - claim-20261027-023
++  source_raw:
++  - sources/raw/财经/2026-10-27-视频-做反弹需量力而行.md
++  local_evidence_count: 2
+ - pattern_id: gator-ch53-ai-market-reading-module
+   school: gator
+   name: AI 看盘模块：读数构成、算法与判读纪律（2026-09-29 ~ 10-09）
+@@ -2072,9 +2329,17 @@
+   source_claims:
+   - claim-20261016-004-d
+   - claim-20261016-004-h
++  - claim-20261019-003-a
++  - claim-20261019-003-b
++  - claim-20261019-003-c
++  - claim-20261019-003-f
++  - claim-20261019-003-i
++  - claim-20261019-003-j
+   - claim-20261019-003-k
++  - claim-20261020-005-i
+   - claim-20261020-006
+   - claim-20261020-007
++  - claim-20261020-007-c
+   - claim-20261021-008-a
+   - claim-20261021-008-c
+   - claim-20261021-008-d
+@@ -2084,16 +2349,21 @@
+   - claim-20261021-008-h
+   - claim-20261021-009-d
+   - claim-20261022-005
++  - claim-20261022-005-a
++  - claim-20261022-005-b
+   - claim-20261026-019
+   - claim-20261113-005
+   source_raw:
++  - sources/original/bilibili/2026-10-20-2326-视频-【右侧行情要看融资余额】 -.md
+   - sources/original/wechat/2026-10-16-股市：按照流程上涨（2026.10.16）.md
+   - sources/original/wechat/2026-10-19-股市：右侧信号有哪些？（2026.10.19）.md
++  - sources/original/wechat/2026-10-20-10.20利好如大雨般落下.md
+   - sources/original/wechat/2026-10-21-10.21最有希望的一天。.md
+   - sources/original/wechat/2026-10-21-股市：一收一放，滴灌（2026.10.21）.md
++  - sources/original/wechat/2026-10-22-10.22空头藏不住了！.md
+   - sources/original/wechat/2026-11-13-股市：同样的套路，但管用（2026.11.13）.md
+   - sources/raw/财经/2026-10-20-鳄鱼派-视频-右侧行情要看融资余额.md
+   - sources/raw/财经/2026-10-22-鳄鱼派-视频-基金赎回杀恐慌.md
+   - sources/raw/财经/2026-10-26-视频-大涨后的分歧-不用怕.md
+-  local_evidence_count: 16
+-updated_at: '2026-11-15T16:57:23+08:00'
++  local_evidence_count: 26
++updated_at: '2026-11-16T10:56:51+08:00'
+--- /home/ubuntu/learning-investment-strategies/infra/data/gator_pattern_evolution/state.json (before)
++++ /home/ubuntu/learning-investment-strategies/infra/data/gator_pattern_evolution/state.json (after)
+@@ -2263,6 +2263,198 @@
+       "proposal_id": "20261115-gator-right-side-scope",
+       "updated_at": "2026-11-15T16:57:23+08:00",
+       "note": ""
++    },
++    "claim-20261020-005-i": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261109-016": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261015-002-a": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261015-002-h": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261015-002-i": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261016-004-b": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261019-003-a": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261019-003-b": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261019-003-c": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261019-003-f": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261019-003-i": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261019-003-j": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261020-007-c": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261020-006-a": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261020-006-d": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261020-006-e": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261022-005-a": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261022-005-b": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261106-011": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261109-003": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261110-005": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261111-006": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261111-007": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261112-005": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261020-003": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261020-010": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261022-014": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261027-027": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261027-017": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261027-023": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261102-005": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
++    },
++    "claim-20261103-002": {
++      "status": "applied",
++      "proposal_id": "20261116-gator-241-review-evidence",
++      "updated_at": "2026-11-16T10:56:51+08:00",
++      "note": ""
+     }
+   }
+ }
+--- framework/proposals/20261116-gator-241-review-evidence.yaml (before)
++++ framework/proposals/20261116-gator-241-review-evidence.yaml (after)
+@@ -1,6 +1,6 @@
+ proposal_id: 20261116-gator-241-review-evidence
+ school: gator
+-status: approved
++status: applied
+ source_report: reports/gator-pattern-evolution-20261115.md
+ generated_at: '2026-11-16T00:06:23+08:00'
+ approved_by: user
+@@ -166,3 +166,5 @@
+   pattern_id: gator-ch45-index-sector-mismatch
+   rationale: raw 在早上普涨、下午普跌及指数大跌背景下，明确称上证50愈发稳健且ETF放量增加，直接对应 ch45 的“50/300守住”及指数与板块错位场景，只新增证据，不改变规则条件。
+   evidence_quote: 定海神针上证50，愈发稳健，ETF放量明显增加。
++applied_at: '2026-11-16T10:56:51+08:00'
++applied_pattern_version: 1.5-draft
+
+[dry-run] 未落盘

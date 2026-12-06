@@ -1,49 +1,49 @@
 claims:
 - id: claim-20261017-005
-  source_path: sources/original/bilibili/2026-10-17-2202-视频-Ai叙事亮起黄灯（周复盘） 感谢观看，一键三连。.md
-  source_date: '2026-10-17'
-  source_type: 视频
-  up_id: '1420210197'
-  up_name: 青枫浦上Q
-  extracted_at: '2026-10-24T13:09:19+08:00'
-  claim_type: macro
-  subject: 政策预期（层层加码而非大招）
-  timeframe: short-term
-  statement: 下周开始政策层层加码、不停加码，而非突然放大招；本月大概率不加息，美联储既无法开新一轮加息也无法降息（居民扛不住），政策加码需美联储不再加息；五中全会/12月底有政策会议；周一开会议程在盘后，若周一低开，UP认为可做正T。
-  evidence_quote: 从我们下周开始，应该整个政策是层层层层加码的，不停的加码上去，而不是说突然间给你放一个大招……这个月大概率是加不了息的……如果周一低开的，那么肯定你是能做正T的了
-  interpretation: 短期市场取决于政策节奏，预期层层加码而非一次性大刺激；交易层仅关注周一低开后的正T条件，不能扩写为低开即普遍做多。
-  confidence: high
-  status: active
-  intensity: medium
-  supersedes: ["claim-20260914-001-004"]
-  contradicts: []
-  supplements: ["claim-20260812-037", "claim-20260921-002-u"]
-  last_discovered: 2026-10-24
-  links:
-    wiki_pages: []
-    methodology_pages: []
-    cases: []
-  topic: policy
-  stance: market-regime
-  related_stocks: []
-  tags:
+source_path: sources/original/bilibili/2026-10-17-2202-视频-Ai叙事亮起黄灯（周复盘） 感谢观看，一键三连。.md
+source_date: '2026-10-17'
+source_type: 视频
+up_id: '1420210197'
+up_name: 青枫浦上Q
+extracted_at: '2026-10-24T13:09:19+08:00'
+claim_type: macro
+subject: 政策预期（层层加码而非大招）
+timeframe: short-term
+statement: 下周开始政策层层加码、不停加码，而非突然放大招；本月大概率不加息，美联储既无法开新一轮加息也无法降息（居民扛不住），政策加码需美联储不再加息；五中全会/12月底有政策会议；周一开会议程在盘后，若周一低开，UP认为可做正T。
+evidence_quote: 从我们下周开始，应该整个政策是层层层层加码的，不停的加码上去，而不是说突然间给你放一个大招……这个月大概率是加不了息的……如果周一低开的，那么肯定你是能做正T的了
+interpretation: 短期市场取决于政策节奏，预期层层加码而非一次性大刺激；交易层仅关注周一低开后的正T条件，不能扩写为低开即普遍做多。
+confidence: high
+status: active
+intensity: medium
+supersedes: ["claim-20260914-001-004"]
+contradicts: []
+supplements: ["claim-20260812-037", "claim-20260921-002-u"]
+last_discovered: 2026-10-24
+links:
+wiki_pages: []
+methodology_pages: []
+cases: []
+topic: policy
+stance: market-regime
+related_stocks: []
+tags:
   - 政策
   - 加码
   - 美联储
   - 五中全会
 
-  direction:
-    value: bullish
-    basis_kind: index
-    basis_code: sh000300
-    rationale: 政策加码预期提供偏多背景；交易层仅为周一若低开可做正T，不等于低开即普遍做多
-    annotated_at: 2026-10-24
-    annotator: m3-direction-v1
-  outcome:
-    result: pending_data
-    reason: 第 5 交易日未到（最新 2026-10-23）
-    evaluated_at: 2026-10-24
-    window_days: 5
-    basis_code: sh000300
-    t0_date: 2026-10-19
-    t0_close: 4174.53
+direction:
+value: bullish
+basis_kind: index
+basis_code: sh000300
+rationale: 政策加码预期提供偏多背景；交易层仅为周一若低开可做正T，不等于低开即普遍做多
+annotated_at: 2026-10-24
+annotator: m3-direction-v1
+outcome:
+result: pending_data
+reason: 第 5 交易日未到（最新 2026-10-23）
+evaluated_at: 2026-10-24
+window_days: 5
+basis_code: sh000300
+t0_date: 2026-10-19
+t0_close: 4174.53

@@ -1,0 +1,731 @@
+{
+  "batch_id": "batch-013",
+  "output_file": "temp/gator-review-20261115T165443/results/batch-013.json",
+  "items": [
+    {
+      "claim": {
+        "id": "claim-20261111-002",
+        "source_path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "source_date": "2026-11-11",
+        "source_type": "公众号文章",
+        "up_id": "gator-ecyu-0001",
+        "up_name": "像鳄鱼一样思考",
+        "extracted_at": "2026-11-12T23:11:03+08:00",
+        "claim_type": "market-cycle",
+        "subject": "市场止跌后，科技非科技都看多",
+        "timeframe": "short-term",
+        "statement": "市场止跌之后，咱是科技、非科技都一视同仁，都看多。",
+        "evidence_quote": "市场止跌之后，咱是科技、非科技都一视同仁，都看多，关于国产替代，今天最后列一个表。",
+        "interpretation": "UP 判断市场止跌后，科技与非科技板块都值得看多，无需区分对待。",
+        "confidence": "high",
+        "status": "active",
+        "intensity": "high",
+        "supersedes": [
+          "claim-20261026-023"
+        ],
+        "contradicts": [],
+        "disagrees_with": [
+          "claim-20260901-044-a",
+          "claim-20260826-034-a"
+        ],
+        "supplements": [],
+        "last_discovered": "2026-11-14",
+        "links": [],
+        "topic": "止跌后/ 科技非科技",
+        "stance": "market-regime",
+        "related_stocks": [],
+        "tags": [
+          "止跌后",
+          "科技非科技",
+          "科技"
+        ],
+        "_claim_file": "claim-20261111-002.yaml"
+      },
+      "classification": {
+        "claim_id": "claim-20261111-002",
+        "source_date": "2026-11-11",
+        "topic": "止跌后/ 科技非科技",
+        "review_status": "pending-review",
+        "category": "new_theme",
+        "pattern_id": null,
+        "rationale": "claim主张止跌后科技非科技一视同仁看多，三候选均未覆盖行业风格一视同仁主题；弱匹配不足认定强化、修正或矛盾，属新方法论主题。",
+        "conflict_quote": "",
+        "classified_at": "2026-11-14T14:22:44"
+      },
+      "target_pattern": null,
+      "raw_source": {
+        "path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "exact_quote_match": true,
+        "normalized_quote_match": true,
+        "context": "---\nsource: \"wechat_mp\"\nup_id: \"gator-ecyu-0001\"\nup_name: \"像鳄鱼一样思考\"\narticle_id: \"3922514597-3922514597_WaO~9WWjqJLZrpeETgOhZQ\"\npub_time: \"2026-11-11 18:00\"\nfetch_time: \"2026-11-11T18:00:19.952770\"\nurl: \"https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ\"\nunprocessed: true\n---\n\n> 来源：公众号 [像鳄鱼一样思考](https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ)\n\n昨晚老美加息预期升温，国内很多人又上了华尔街的当，四处传播恐慌。我盘前又录了个视频，详细讲了加息的影响，讲哪怕强如2022年的加息周期，也不影响我们市场的B浪反弹，不用怕。\n\n之前讲的阳谋，散户越怕，大资金拉起来越容易，也跟大家强调了三点。\n\n市场止跌之后，咱是科技、非科技都一视同仁，都看多，关于国产替代，今天最后列一个表。\n\n上面的公司，有估值高的，有估值低的；有市值小的，有市值大的；有出口多的，也有出口少的，应该能满足大家的喜好。量力而行，仅作为产业链科普，不作为任何推荐。为什么里面有个昇腾关联度？因为国产里出货量断层第一，国内大型智算中心、千卡级训练集群，昇腾占大头，也是唯一成熟稳定交付万卡级训练集群的国产方案。\n\n人是种复杂的动物，躲过了腰斩再腰斩，但又会看到一天涨十多个点而心痒痒，这是交易没成系统的体现，啥都想要。开开心心，赚自己交易体系内的利润就行了。\n\n至于科技领涨会不会走老路吸血，之前聊的，先让市场活过来，再考虑疯不疯的问题，坑都还没有填呢。\n\n多复盘看看，这波科技上涨，并没有像之前6月那样吸血，很多板块都在填坑的路上，甚至早已填坑。\n\n一周前，市场哀鸿遍野，我们这里坚持看反弹，告诉大家散户绝望行情起，当时几乎是全网看空，谁看多谁挨骂。现在，网上谈论的已经不是市场会不会反弹的事情，而是开香槟，炫耀自己买的东西涨的多。再涨涨，很多股民又会恢复桀骜不驯的模样，这是好事情，积极情绪的传播，会让更多踏空资金进场为我们抬轿。\n\n反弹归反弹，再强的反弹也有中间休息的时候，所以廉价筹码拿好，避免追高，一追高，再被鬼故事吓唬一下，就容易反复追高反复割肉。\n\n今天的上涨定价了晚上美股的反弹，因为白天纳指期货在涨，所以明天开盘情况，还是得看美股的收盘情况。\n\n今日市场信号如下\n\n交易路漫漫，诸君共勉励~\n\n文章内容仅为个人观点，不作为投资建议！\n\n投资有风险，入市需谨慎！\n"
+      }
+    },
+    {
+      "claim": {
+        "id": "claim-20261111-003",
+        "source_path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "source_date": "2026-11-11",
+        "source_type": "公众号文章",
+        "up_id": "gator-ecyu-0001",
+        "up_name": "像鳄鱼一样思考",
+        "extracted_at": "2026-11-12T23:11:03+08:00",
+        "claim_type": "operation",
+        "subject": "国产替代产业链表，量力而行，不作为推荐",
+        "timeframe": "short-term",
+        "statement": "关于国产替代，今天最后列一个表。上面的公司，有估值高的，有估值低的；有市值小的，有市值大的；有出口多的，也有出口少的，应该能满足大家的喜好。量力而行，仅作为产业链科普，不作为任何推荐。",
+        "evidence_quote": "关于国产替代，今天最后列一个表。上面的公司，有估值高的，有估值低的；有市值小的，有市值大的；有出口多的，也有出口少的，应该能满足大家的喜好。量力而行，仅作为产业链科普，不作为任何推荐。",
+        "interpretation": "UP 列出国产替代产业链表供科普，强调量力而行，不作为投资推荐。",
+        "confidence": "high",
+        "status": "active",
+        "intensity": "medium",
+        "supersedes": [],
+        "contradicts": [],
+        "supplements": [
+          "claim-20260911-001-012"
+        ],
+        "last_discovered": "2026-11-14",
+        "links": [],
+        "topic": "国产替代/ 产业链科普",
+        "stance": "view",
+        "related_stocks": [],
+        "tags": [
+          "国产替代",
+          "产业链科普"
+        ],
+        "_claim_file": "claim-20261111-003.yaml"
+      },
+      "classification": {
+        "claim_id": "claim-20261111-003",
+        "source_date": "2026-11-11",
+        "topic": "国产替代/ 产业链科普",
+        "review_status": "pending-review",
+        "category": "irrelevant",
+        "pattern_id": null,
+        "rationale": "claim 仅为个股列表前言与免责声明，不涉及鳄鱼派进攻防御、长短线应对或基本面定价等规则层内容，与候选 pattern 实质无关。",
+        "conflict_quote": "",
+        "classified_at": "2026-11-14T14:22:54"
+      },
+      "target_pattern": null,
+      "raw_source": {
+        "path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "exact_quote_match": false,
+        "normalized_quote_match": true,
+        "context": "---\nsource: \"wechat_mp\"\nup_id: \"gator-ecyu-0001\"\nup_name: \"像鳄鱼一样思考\"\narticle_id: \"3922514597-3922514597_WaO~9WWjqJLZrpeETgOhZQ\"\npub_time: \"2026-11-11 18:00\"\nfetch_time: \"2026-11-11T18:00:19.952770\"\nurl: \"https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ\"\nunprocessed: true\n---\n\n> 来源：公众号 [像鳄鱼一样思考](https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ)\n\n昨晚老美加息预期升温，国内很多人又上了华尔街的当，四处传播恐慌。我盘前又录了个视频，详细讲了加息的影响，讲哪怕强如2022年的加息周期，也不影响我们市场的B浪反弹，不用怕。\n\n之前讲的阳谋，散户越怕，大资金拉起来越容易，也跟大家强调了三点。\n\n市场止跌之后，咱是科技、非科技都一视同仁，都看多，关于国产替代，今天最后列一个表。\n\n上面的公司，有估值高的，有估值低的；有市值小的，有市值大的；有出口多的，也有出口少的，应该能满足大家的喜好。量力而行，仅作为产业链科普，不作为任何推荐。为什么里面有个昇腾关联度？因为国产里出货量断层第一，国内大型智算中心、千卡级训练集群，昇腾占大头，也是唯一成熟稳定交付万卡级训练集群的国产方案。\n\n人是种复杂的动物，躲过了腰斩再腰斩，但又会看到一天涨十多个点而心痒痒，这是交易没成系统的体现，啥都想要。开开心心，赚自己交易体系内的利润就行了。\n\n至于科技领涨会不会走老路吸血，之前聊的，先让市场活过来，再考虑疯不疯的问题，坑都还没有填呢。\n\n多复盘看看，这波科技上涨，并没有像之前6月那样吸血，很多板块都在填坑的路上，甚至早已填坑。\n\n一周前，市场哀鸿遍野，我们这里坚持看反弹，告诉大家散户绝望行情起，当时几乎是全网看空，谁看多谁挨骂。现在，网上谈论的已经不是市场会不会反弹的事情，而是开香槟，炫耀自己买的东西涨的多。再涨涨，很多股民又会恢复桀骜不驯的模样，这是好事情，积极情绪的传播，会让更多踏空资金进场为我们抬轿。\n\n反弹归反弹，再强的反弹也有中间休息的时候，所以廉价筹码拿好，避免追高，一追高，再被鬼故事吓唬一下，就容易反复追高反复割肉。\n\n今天的上涨定价了晚上美股的反弹，因为白天纳指期货在涨，所以明天开盘情况，还是得看美股的收盘情况。\n\n今日市场信号如下\n\n交易路漫漫，诸君共勉励~\n\n文章内容仅为个人观点，不作为投资建议！\n\n投资有风险，入市需谨慎！\n"
+      }
+    },
+    {
+      "claim": {
+        "id": "claim-20261111-004",
+        "source_path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "source_date": "2026-11-11",
+        "source_type": "公众号文章",
+        "up_id": "gator-ecyu-0001",
+        "up_name": "像鳄鱼一样思考",
+        "extracted_at": "2026-11-12T23:11:03+08:00",
+        "claim_type": "methodology",
+        "subject": "赚自己交易体系内的利润就行",
+        "timeframe": "permanent",
+        "statement": "开开心心，赚自己交易体系内的利润就行了。",
+        "evidence_quote": "人是种复杂的动物，躲过了腰斩再腰斩，但又会看到一天涨十多个点而心痒痒，这是交易没成系统的体现，啥都想要。开开心心，赚自己交易体系内的利润就行了。",
+        "interpretation": "UP 强调交易要成系统，不贪多，开开心心赚自己体系内的利润即可。",
+        "confidence": "high",
+        "status": "active",
+        "intensity": "medium",
+        "supersedes": [
+          "claim-20261022-006-c"
+        ],
+        "contradicts": [],
+        "supplements": [],
+        "last_discovered": "2026-11-14",
+        "links": [],
+        "topic": "交易心态/ 方法论",
+        "stance": "view",
+        "related_stocks": [],
+        "tags": [
+          "交易心态",
+          "方法论"
+        ],
+        "_claim_file": "claim-20261111-004.yaml"
+      },
+      "classification": {
+        "claim_id": "claim-20261111-004",
+        "source_date": "2026-11-11",
+        "topic": "交易心态/ 方法论",
+        "review_status": "pending-review",
+        "category": "new_theme",
+        "pattern_id": null,
+        "rationale": "claim 聚焦交易心态与体系内获利满足，候选分别涉及主要矛盾/AI泡沫、基本面顶底、体系结构与资金比例，均未覆盖心态内容，属新主题。",
+        "conflict_quote": "",
+        "classified_at": "2026-11-14T14:23:02"
+      },
+      "target_pattern": null,
+      "raw_source": {
+        "path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "exact_quote_match": true,
+        "normalized_quote_match": true,
+        "context": "---\nsource: \"wechat_mp\"\nup_id: \"gator-ecyu-0001\"\nup_name: \"像鳄鱼一样思考\"\narticle_id: \"3922514597-3922514597_WaO~9WWjqJLZrpeETgOhZQ\"\npub_time: \"2026-11-11 18:00\"\nfetch_time: \"2026-11-11T18:00:19.952770\"\nurl: \"https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ\"\nunprocessed: true\n---\n\n> 来源：公众号 [像鳄鱼一样思考](https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ)\n\n昨晚老美加息预期升温，国内很多人又上了华尔街的当，四处传播恐慌。我盘前又录了个视频，详细讲了加息的影响，讲哪怕强如2022年的加息周期，也不影响我们市场的B浪反弹，不用怕。\n\n之前讲的阳谋，散户越怕，大资金拉起来越容易，也跟大家强调了三点。\n\n市场止跌之后，咱是科技、非科技都一视同仁，都看多，关于国产替代，今天最后列一个表。\n\n上面的公司，有估值高的，有估值低的；有市值小的，有市值大的；有出口多的，也有出口少的，应该能满足大家的喜好。量力而行，仅作为产业链科普，不作为任何推荐。为什么里面有个昇腾关联度？因为国产里出货量断层第一，国内大型智算中心、千卡级训练集群，昇腾占大头，也是唯一成熟稳定交付万卡级训练集群的国产方案。\n\n人是种复杂的动物，躲过了腰斩再腰斩，但又会看到一天涨十多个点而心痒痒，这是交易没成系统的体现，啥都想要。开开心心，赚自己交易体系内的利润就行了。\n\n至于科技领涨会不会走老路吸血，之前聊的，先让市场活过来，再考虑疯不疯的问题，坑都还没有填呢。\n\n多复盘看看，这波科技上涨，并没有像之前6月那样吸血，很多板块都在填坑的路上，甚至早已填坑。\n\n一周前，市场哀鸿遍野，我们这里坚持看反弹，告诉大家散户绝望行情起，当时几乎是全网看空，谁看多谁挨骂。现在，网上谈论的已经不是市场会不会反弹的事情，而是开香槟，炫耀自己买的东西涨的多。再涨涨，很多股民又会恢复桀骜不驯的模样，这是好事情，积极情绪的传播，会让更多踏空资金进场为我们抬轿。\n\n反弹归反弹，再强的反弹也有中间休息的时候，所以廉价筹码拿好，避免追高，一追高，再被鬼故事吓唬一下，就容易反复追高反复割肉。\n\n今天的上涨定价了晚上美股的反弹，因为白天纳指期货在涨，所以明天开盘情况，还是得看美股的收盘情况。\n\n今日市场信号如下\n\n交易路漫漫，诸君共勉励~\n\n文章内容仅为个人观点，不作为投资建议！\n\n投资有风险，入市需谨慎！\n"
+      }
+    },
+    {
+      "claim": {
+        "id": "claim-20261111-005",
+        "source_path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "source_date": "2026-11-11",
+        "source_type": "公众号文章",
+        "up_id": "gator-ecyu-0001",
+        "up_name": "像鳄鱼一样思考",
+        "extracted_at": "2026-11-12T23:11:03+08:00",
+        "claim_type": "market-cycle",
+        "subject": "先让市场活过来，再考虑疯不疯",
+        "timeframe": "short-term",
+        "statement": "至于科技领涨会不会走老路吸血，之前聊的，先让市场活过来，再考虑疯不疯的问题，坑都还没有填呢。",
+        "evidence_quote": "至于科技领涨会不会走老路吸血，之前聊的，先让市场活过来，再考虑疯不疯的问题，坑都还没有填呢。",
+        "interpretation": "UP 判断市场当前优先任务是反弹修复（填坑），暂不考虑行情是否过热。",
+        "confidence": "high",
+        "status": "active",
+        "intensity": "high",
+        "supersedes": [],
+        "contradicts": [],
+        "supplements": [],
+        "last_discovered": "2026-11-14",
+        "links": [],
+        "topic": "市场阶段/ 节奏",
+        "stance": "market-regime",
+        "related_stocks": [],
+        "tags": [
+          "市场阶段",
+          "节奏",
+          "反弹",
+          "科技",
+          "填坑"
+        ],
+        "_claim_file": "claim-20261111-005.yaml"
+      },
+      "classification": {
+        "claim_id": "claim-20261111-005",
+        "source_date": "2026-11-11",
+        "topic": "市场阶段/ 节奏",
+        "review_status": "pending-review",
+        "category": "new_theme",
+        "pattern_id": null,
+        "rationale": "claim 关注市场修复阶段（“先让市场活过来”、“坑都还没有填”），候选三章分别论波浪节奏、灵魂板块容量、抱团瓦解，均未覆盖该市场活过来的节奏判断，仅弱匹配，故属新主题。",
+        "conflict_quote": "",
+        "classified_at": "2026-11-14T14:23:17"
+      },
+      "target_pattern": null,
+      "raw_source": {
+        "path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "exact_quote_match": true,
+        "normalized_quote_match": true,
+        "context": "---\nsource: \"wechat_mp\"\nup_id: \"gator-ecyu-0001\"\nup_name: \"像鳄鱼一样思考\"\narticle_id: \"3922514597-3922514597_WaO~9WWjqJLZrpeETgOhZQ\"\npub_time: \"2026-11-11 18:00\"\nfetch_time: \"2026-11-11T18:00:19.952770\"\nurl: \"https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ\"\nunprocessed: true\n---\n\n> 来源：公众号 [像鳄鱼一样思考](https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ)\n\n昨晚老美加息预期升温，国内很多人又上了华尔街的当，四处传播恐慌。我盘前又录了个视频，详细讲了加息的影响，讲哪怕强如2022年的加息周期，也不影响我们市场的B浪反弹，不用怕。\n\n之前讲的阳谋，散户越怕，大资金拉起来越容易，也跟大家强调了三点。\n\n市场止跌之后，咱是科技、非科技都一视同仁，都看多，关于国产替代，今天最后列一个表。\n\n上面的公司，有估值高的，有估值低的；有市值小的，有市值大的；有出口多的，也有出口少的，应该能满足大家的喜好。量力而行，仅作为产业链科普，不作为任何推荐。为什么里面有个昇腾关联度？因为国产里出货量断层第一，国内大型智算中心、千卡级训练集群，昇腾占大头，也是唯一成熟稳定交付万卡级训练集群的国产方案。\n\n人是种复杂的动物，躲过了腰斩再腰斩，但又会看到一天涨十多个点而心痒痒，这是交易没成系统的体现，啥都想要。开开心心，赚自己交易体系内的利润就行了。\n\n至于科技领涨会不会走老路吸血，之前聊的，先让市场活过来，再考虑疯不疯的问题，坑都还没有填呢。\n\n多复盘看看，这波科技上涨，并没有像之前6月那样吸血，很多板块都在填坑的路上，甚至早已填坑。\n\n一周前，市场哀鸿遍野，我们这里坚持看反弹，告诉大家散户绝望行情起，当时几乎是全网看空，谁看多谁挨骂。现在，网上谈论的已经不是市场会不会反弹的事情，而是开香槟，炫耀自己买的东西涨的多。再涨涨，很多股民又会恢复桀骜不驯的模样，这是好事情，积极情绪的传播，会让更多踏空资金进场为我们抬轿。\n\n反弹归反弹，再强的反弹也有中间休息的时候，所以廉价筹码拿好，避免追高，一追高，再被鬼故事吓唬一下，就容易反复追高反复割肉。\n\n今天的上涨定价了晚上美股的反弹，因为白天纳指期货在涨，所以明天开盘情况，还是得看美股的收盘情况。\n\n今日市场信号如下\n\n交易路漫漫，诸君共勉励~\n\n文章内容仅为个人观点，不作为投资建议！\n\n投资有风险，入市需谨慎！\n"
+      }
+    },
+    {
+      "claim": {
+        "id": "claim-20261111-006",
+        "source_path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "source_date": "2026-11-11",
+        "source_type": "公众号文章",
+        "up_id": "gator-ecyu-0001",
+        "up_name": "像鳄鱼一样思考",
+        "extracted_at": "2026-11-12T23:11:03+08:00",
+        "claim_type": "market-cycle",
+        "subject": "本轮科技上涨未像6月那样吸血，多板块填坑",
+        "timeframe": "short-term",
+        "statement": "多复盘看看，这波科技上涨，并没有像之前6月那样吸血，很多板块都在填坑的路上，甚至早已填坑。",
+        "evidence_quote": "多复盘看看，这波科技上涨，并没有像之前6月那样吸血，很多板块都在填坑的路上，甚至早已填坑。",
+        "interpretation": "UP 判断本轮科技上涨未出现6月那样的吸血现象，多个板块正在填坑修复。",
+        "confidence": "medium",
+        "status": "active",
+        "intensity": "medium",
+        "supersedes": [
+          "claim-20261019-003-a"
+        ],
+        "contradicts": [],
+        "supplements": [
+          "claim-20260917-001-k"
+        ],
+        "last_discovered": "2026-11-14",
+        "links": [],
+        "topic": "科技板块/ 填坑",
+        "stance": "market-regime",
+        "related_stocks": [],
+        "tags": [
+          "科技板块",
+          "填坑",
+          "科技"
+        ],
+        "_claim_file": "claim-20261111-006.yaml"
+      },
+      "classification": {
+        "claim_id": "claim-20261111-006",
+        "source_date": "2026-11-11",
+        "topic": "科技板块/ 填坑",
+        "review_status": "pending-review",
+        "category": "reinforce",
+        "pattern_id": "gator-ch45-index-sector-mismatch",
+        "rationale": "claim 指出当前科技上涨未像6月那样“吸血”，其他板块填坑，与第45章“个别指数独亮、其他全跌则极危险”形成新例证，印证指数板块错位判断，未改动规则内容。",
+        "conflict_quote": "",
+        "classified_at": "2026-11-14T14:23:26"
+      },
+      "target_pattern": {
+        "pattern_id": "gator-ch45-index-sector-mismatch",
+        "school": "gator",
+        "name": "指数与板块的错位",
+        "chapter": 45,
+        "description": "鳄鱼派（gator school）第45章：指数与板块的错位。 典型场景：沪深300 跌穿阶段新低，但微盘股、上证50（中字头/三桶油）已止跌反弹 = 错位 IF 短期错位 THEN 中期（周K/月K 拉出来）大多会共振（补跌/补涨，只是先后错开） IF 长期不共振 THEN 只出现在牛熊转换/风格切换（2021→2022 杀权重：沪深300 哗哗跌、中证2000 震荡， 因为主导资金从机构交棒给游资） 用于鳄鱼派资金生态位与规则体系的判断。",
+        "trigger": [
+          "IF 短期错位 THEN 中期（周K/月K 拉出来）大多会共振（补跌/补涨，只是先后错开）",
+          "IF 长期不共振 THEN 只出现在牛熊转换/风格切换（2021→2022 杀权重：沪深300 哗哗跌、中证2000 震荡，",
+          "IF 只有个别指数独亮、其他全跌（如 2026年6月只有科创/创业板打新高） THEN 极危险",
+          "IF 你产生\"只有科创最亮、其他都得让路\"的想法 THEN 这个想法本身就很危险",
+          "IF 50/300 守住了 THEN 去做有弹性的（中证500 / 1000 / 2000）",
+          "IF 50 守住 + 龙哥态度明确 THEN 再去市场里找被挖掘的新板块"
+        ],
+        "steps": [
+          "指数与板块的错位"
+        ],
+        "thresholds": [
+          "IF 短期错位 THEN 中期（周K/月K 拉出来）大多会共振（补跌/补涨，只是先后错开）",
+          "IF 长期不共振 THEN 只出现在牛熊转换/风格切换（2021→2022 杀权重：沪深300 哗哗跌、中证2000 震荡，",
+          "IF 只有个别指数独亮、其他全跌（如 2026年6月只有科创/创业板打新高） THEN 极危险",
+          "IF 你产生\"只有科创最亮、其他都得让路\"的想法 THEN 这个想法本身就很危险",
+          "IF 50/300 守住了 THEN 去做有弹性的（中证500 / 1000 / 2000）",
+          "IF 50 守住 + 龙哥态度明确 THEN 再去市场里找被挖掘的新板块",
+          "IF 增量行情（2万亿~3万亿） THEN 干最热的（还是科技）",
+          "IF 存量/缩量行情（现在没钱） THEN 只能借着偏锋：找**筹码少、机构少**的板块点火",
+          "IF 很看好但一直跌、且没有高标、没有游资点火 THEN 短线不做",
+          "IF 左侧做板块指数 THEN 必须控仓：\"不是所有指数都是红利，也不是所有股市都是美股\"",
+          "IF 做板块指数 THEN 最好等右侧走出来再做（他等港股做双底：\"宝贵的仓位要花在刀尖上\"）"
+        ],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": true,
+        "source_ref": "",
+        "source_dates": [
+          "2026-11-13"
+        ],
+        "source_path": "sources/third_party/gator-method/03-规则体系/四十五、指数与板块的错位(20260928).md",
+        "provenance": "third_party/gator-method（非UP原文，待原文校验）",
+        "validation": {},
+        "source_claims": [
+          "claim-20261113-004"
+        ],
+        "source_raw": [
+          "sources/original/wechat/2026-11-13-股市：同样的套路，但管用（2026.11.13）.md"
+        ],
+        "local_evidence_count": 1
+      },
+      "raw_source": {
+        "path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "exact_quote_match": true,
+        "normalized_quote_match": true,
+        "context": "---\nsource: \"wechat_mp\"\nup_id: \"gator-ecyu-0001\"\nup_name: \"像鳄鱼一样思考\"\narticle_id: \"3922514597-3922514597_WaO~9WWjqJLZrpeETgOhZQ\"\npub_time: \"2026-11-11 18:00\"\nfetch_time: \"2026-11-11T18:00:19.952770\"\nurl: \"https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ\"\nunprocessed: true\n---\n\n> 来源：公众号 [像鳄鱼一样思考](https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ)\n\n昨晚老美加息预期升温，国内很多人又上了华尔街的当，四处传播恐慌。我盘前又录了个视频，详细讲了加息的影响，讲哪怕强如2022年的加息周期，也不影响我们市场的B浪反弹，不用怕。\n\n之前讲的阳谋，散户越怕，大资金拉起来越容易，也跟大家强调了三点。\n\n市场止跌之后，咱是科技、非科技都一视同仁，都看多，关于国产替代，今天最后列一个表。\n\n上面的公司，有估值高的，有估值低的；有市值小的，有市值大的；有出口多的，也有出口少的，应该能满足大家的喜好。量力而行，仅作为产业链科普，不作为任何推荐。为什么里面有个昇腾关联度？因为国产里出货量断层第一，国内大型智算中心、千卡级训练集群，昇腾占大头，也是唯一成熟稳定交付万卡级训练集群的国产方案。\n\n人是种复杂的动物，躲过了腰斩再腰斩，但又会看到一天涨十多个点而心痒痒，这是交易没成系统的体现，啥都想要。开开心心，赚自己交易体系内的利润就行了。\n\n至于科技领涨会不会走老路吸血，之前聊的，先让市场活过来，再考虑疯不疯的问题，坑都还没有填呢。\n\n多复盘看看，这波科技上涨，并没有像之前6月那样吸血，很多板块都在填坑的路上，甚至早已填坑。\n\n一周前，市场哀鸿遍野，我们这里坚持看反弹，告诉大家散户绝望行情起，当时几乎是全网看空，谁看多谁挨骂。现在，网上谈论的已经不是市场会不会反弹的事情，而是开香槟，炫耀自己买的东西涨的多。再涨涨，很多股民又会恢复桀骜不驯的模样，这是好事情，积极情绪的传播，会让更多踏空资金进场为我们抬轿。\n\n反弹归反弹，再强的反弹也有中间休息的时候，所以廉价筹码拿好，避免追高，一追高，再被鬼故事吓唬一下，就容易反复追高反复割肉。\n\n今天的上涨定价了晚上美股的反弹，因为白天纳指期货在涨，所以明天开盘情况，还是得看美股的收盘情况。\n\n今日市场信号如下\n\n交易路漫漫，诸君共勉励~\n\n文章内容仅为个人观点，不作为投资建议！\n\n投资有风险，入市需谨慎！\n"
+      }
+    },
+    {
+      "claim": {
+        "id": "claim-20261111-007",
+        "source_path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "source_date": "2026-11-11",
+        "source_type": "公众号文章",
+        "up_id": "gator-ecyu-0001",
+        "up_name": "像鳄鱼一样思考",
+        "extracted_at": "2026-11-12T23:11:03+08:00",
+        "claim_type": "market-cycle",
+        "subject": "一周前坚持看反弹，散户绝望行情起",
+        "timeframe": "short-term",
+        "statement": "一周前，市场哀鸿遍野，我们这里坚持看反弹，告诉大家散户绝望行情起。",
+        "evidence_quote": "一周前，市场哀鸿遍野，我们这里坚持看反弹，告诉大家散户绝望行情起，当时几乎是全网看空，谁看多谁挨骂。",
+        "interpretation": "UP 回顾一周前市场极度悲观时坚持看反弹的判断，认为散户绝望时往往是行情起点。",
+        "confidence": "high",
+        "status": "active",
+        "intensity": "high",
+        "supersedes": [],
+        "contradicts": [],
+        "supplements": [],
+        "last_discovered": "2026-11-14",
+        "links": [],
+        "topic": "绝望行情起/ 反弹判断",
+        "stance": "market-regime",
+        "related_stocks": [],
+        "tags": [
+          "绝望行情起",
+          "反弹判断",
+          "反弹",
+          "绝望行情"
+        ],
+        "_claim_file": "claim-20261111-007.yaml"
+      },
+      "classification": {
+        "claim_id": "claim-20261111-007",
+        "source_date": "2026-11-11",
+        "topic": "绝望行情起/ 反弹判断",
+        "review_status": "pending-review",
+        "category": "reinforce",
+        "pattern_id": "gator-ch14-decline-depth-left-buy",
+        "rationale": "claim在全网看空、市场哀鸿遍野时坚持看反弹，对应ch14“情绪已杀到冰点 THEN 机会大于风险”的新例证，规则本身未变，属于新日期确认。",
+        "conflict_quote": "",
+        "classified_at": "2026-11-14T14:23:36"
+      },
+      "target_pattern": {
+        "pattern_id": "gator-ch14-decline-depth-left-buy",
+        "school": "gator",
+        "name": "下跌幅度与左侧买入",
+        "chapter": 14,
+        "description": "鳄鱼派（gator school）第14章：下跌幅度与左侧买入。 第一轮下跌：质量好的公司跌 20%–30%；纯炒作没质量的跌 30%–50% 第二轮下跌：漫漫阴跌，腰斩再腰斩，少数走震荡 （若在新一轮行情中被资金重新选中，则可整体反弹，少数还能新高） 1. **分批、做间隔、做分散，不单押** 涉及：高位抱团的杀跌幅度；长线左侧操作三点。 用于鳄鱼派资金生态位与规则体系的判断。",
+        "trigger": [
+          "IF 情绪已杀到冰点 THEN 机会大于风险（但他仍要求\"仓位别上太急\"）",
+          "IF 被错杀、估值杀到地板价的板块 THEN 是长期资金的首选方向"
+        ],
+        "steps": [
+          "高位抱团的杀跌幅度",
+          "长线左侧操作三点"
+        ],
+        "thresholds": [
+          "IF 情绪已杀到冰点 THEN 机会大于风险（但他仍要求\"仓位别上太急\"）",
+          "IF 被错杀、估值杀到地板价的板块 THEN 是长期资金的首选方向"
+        ],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": true,
+        "source_ref": "2025-11-21《不恐慌，怎么捡便宜》",
+        "source_dates": [
+          "2025-11-21"
+        ],
+        "source_path": "sources/third_party/gator-method/03-规则体系/十四、下跌幅度与左侧买入.md",
+        "provenance": "third_party/gator-method（非UP原文，待原文校验）",
+        "validation": {}
+      },
+      "raw_source": {
+        "path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "exact_quote_match": true,
+        "normalized_quote_match": true,
+        "context": "---\nsource: \"wechat_mp\"\nup_id: \"gator-ecyu-0001\"\nup_name: \"像鳄鱼一样思考\"\narticle_id: \"3922514597-3922514597_WaO~9WWjqJLZrpeETgOhZQ\"\npub_time: \"2026-11-11 18:00\"\nfetch_time: \"2026-11-11T18:00:19.952770\"\nurl: \"https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ\"\nunprocessed: true\n---\n\n> 来源：公众号 [像鳄鱼一样思考](https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ)\n\n昨晚老美加息预期升温，国内很多人又上了华尔街的当，四处传播恐慌。我盘前又录了个视频，详细讲了加息的影响，讲哪怕强如2022年的加息周期，也不影响我们市场的B浪反弹，不用怕。\n\n之前讲的阳谋，散户越怕，大资金拉起来越容易，也跟大家强调了三点。\n\n市场止跌之后，咱是科技、非科技都一视同仁，都看多，关于国产替代，今天最后列一个表。\n\n上面的公司，有估值高的，有估值低的；有市值小的，有市值大的；有出口多的，也有出口少的，应该能满足大家的喜好。量力而行，仅作为产业链科普，不作为任何推荐。为什么里面有个昇腾关联度？因为国产里出货量断层第一，国内大型智算中心、千卡级训练集群，昇腾占大头，也是唯一成熟稳定交付万卡级训练集群的国产方案。\n\n人是种复杂的动物，躲过了腰斩再腰斩，但又会看到一天涨十多个点而心痒痒，这是交易没成系统的体现，啥都想要。开开心心，赚自己交易体系内的利润就行了。\n\n至于科技领涨会不会走老路吸血，之前聊的，先让市场活过来，再考虑疯不疯的问题，坑都还没有填呢。\n\n多复盘看看，这波科技上涨，并没有像之前6月那样吸血，很多板块都在填坑的路上，甚至早已填坑。\n\n一周前，市场哀鸿遍野，我们这里坚持看反弹，告诉大家散户绝望行情起，当时几乎是全网看空，谁看多谁挨骂。现在，网上谈论的已经不是市场会不会反弹的事情，而是开香槟，炫耀自己买的东西涨的多。再涨涨，很多股民又会恢复桀骜不驯的模样，这是好事情，积极情绪的传播，会让更多踏空资金进场为我们抬轿。\n\n反弹归反弹，再强的反弹也有中间休息的时候，所以廉价筹码拿好，避免追高，一追高，再被鬼故事吓唬一下，就容易反复追高反复割肉。\n\n今天的上涨定价了晚上美股的反弹，因为白天纳指期货在涨，所以明天开盘情况，还是得看美股的收盘情况。\n\n今日市场信号如下\n\n交易路漫漫，诸君共勉励~\n\n文章内容仅为个人观点，不作为投资建议！\n\n投资有风险，入市需谨慎！\n"
+      }
+    },
+    {
+      "claim": {
+        "id": "claim-20261111-008",
+        "source_path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "source_date": "2026-11-11",
+        "source_type": "公众号文章",
+        "up_id": "gator-ecyu-0001",
+        "up_name": "像鳄鱼一样思考",
+        "extracted_at": "2026-11-12T23:11:03+08:00",
+        "claim_type": "market-cycle",
+        "subject": "市场情绪从讨论反弹转为开香槟炫耀",
+        "timeframe": "short-term",
+        "statement": "现在，网上谈论的已经不是市场会不会反弹的事情，而是开香槟，炫耀自己买的东西涨的多。",
+        "evidence_quote": "现在，网上谈论的已经不是市场会不会反弹的事情，而是开香槟，炫耀自己买的东西涨的多。再涨涨，很多股民又会恢复桀骜不驯的模样，这是好事情，积极情绪的传播，会让更多踏空资金进场为我们抬轿。",
+        "interpretation": "UP 判断市场情绪已从“会不会反弹”转向“开香槟炫耀”，积极情绪传播会吸引更多踏空资金进场。",
+        "confidence": "high",
+        "status": "active",
+        "intensity": "high",
+        "supersedes": [],
+        "contradicts": [],
+        "disagrees_with": [
+          "claim-20260916-003-j"
+        ],
+        "supplements": [],
+        "last_discovered": "2026-11-14",
+        "links": [],
+        "topic": "市场情绪/ 踏空资金",
+        "stance": "market-regime",
+        "related_stocks": [],
+        "tags": [
+          "市场情绪",
+          "踏空资金",
+          "反弹"
+        ],
+        "_claim_file": "claim-20261111-008.yaml"
+      },
+      "classification": {
+        "claim_id": "claim-20261111-008",
+        "source_date": "2026-11-11",
+        "topic": "市场情绪/ 踏空资金",
+        "review_status": "pending-review",
+        "category": "new_theme",
+        "pattern_id": null,
+        "rationale": "claim 讨论情绪从反弹预期转向晒单炫耀及踏空资金入场，属市场情绪阶段观察，三候选分别为空仓防御、波浪节奏、灵魂板块，均未覆盖该主题，故为新主题。",
+        "conflict_quote": "",
+        "classified_at": "2026-11-14T14:23:44"
+      },
+      "target_pattern": null,
+      "raw_source": {
+        "path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "exact_quote_match": true,
+        "normalized_quote_match": true,
+        "context": "---\nsource: \"wechat_mp\"\nup_id: \"gator-ecyu-0001\"\nup_name: \"像鳄鱼一样思考\"\narticle_id: \"3922514597-3922514597_WaO~9WWjqJLZrpeETgOhZQ\"\npub_time: \"2026-11-11 18:00\"\nfetch_time: \"2026-11-11T18:00:19.952770\"\nurl: \"https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ\"\nunprocessed: true\n---\n\n> 来源：公众号 [像鳄鱼一样思考](https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ)\n\n昨晚老美加息预期升温，国内很多人又上了华尔街的当，四处传播恐慌。我盘前又录了个视频，详细讲了加息的影响，讲哪怕强如2022年的加息周期，也不影响我们市场的B浪反弹，不用怕。\n\n之前讲的阳谋，散户越怕，大资金拉起来越容易，也跟大家强调了三点。\n\n市场止跌之后，咱是科技、非科技都一视同仁，都看多，关于国产替代，今天最后列一个表。\n\n上面的公司，有估值高的，有估值低的；有市值小的，有市值大的；有出口多的，也有出口少的，应该能满足大家的喜好。量力而行，仅作为产业链科普，不作为任何推荐。为什么里面有个昇腾关联度？因为国产里出货量断层第一，国内大型智算中心、千卡级训练集群，昇腾占大头，也是唯一成熟稳定交付万卡级训练集群的国产方案。\n\n人是种复杂的动物，躲过了腰斩再腰斩，但又会看到一天涨十多个点而心痒痒，这是交易没成系统的体现，啥都想要。开开心心，赚自己交易体系内的利润就行了。\n\n至于科技领涨会不会走老路吸血，之前聊的，先让市场活过来，再考虑疯不疯的问题，坑都还没有填呢。\n\n多复盘看看，这波科技上涨，并没有像之前6月那样吸血，很多板块都在填坑的路上，甚至早已填坑。\n\n一周前，市场哀鸿遍野，我们这里坚持看反弹，告诉大家散户绝望行情起，当时几乎是全网看空，谁看多谁挨骂。现在，网上谈论的已经不是市场会不会反弹的事情，而是开香槟，炫耀自己买的东西涨的多。再涨涨，很多股民又会恢复桀骜不驯的模样，这是好事情，积极情绪的传播，会让更多踏空资金进场为我们抬轿。\n\n反弹归反弹，再强的反弹也有中间休息的时候，所以廉价筹码拿好，避免追高，一追高，再被鬼故事吓唬一下，就容易反复追高反复割肉。\n\n今天的上涨定价了晚上美股的反弹，因为白天纳指期货在涨，所以明天开盘情况，还是得看美股的收盘情况。\n\n今日市场信号如下\n\n交易路漫漫，诸君共勉励~\n\n文章内容仅为个人观点，不作为投资建议！\n\n投资有风险，入市需谨慎！\n"
+      }
+    },
+    {
+      "claim": {
+        "id": "claim-20261111-009",
+        "source_path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "source_date": "2026-11-11",
+        "source_type": "公众号文章",
+        "up_id": "gator-ecyu-0001",
+        "up_name": "像鳄鱼一样思考",
+        "extracted_at": "2026-11-12T23:11:03+08:00",
+        "claim_type": "operation",
+        "subject": "反弹有中间休息，廉价筹码拿好，避免追高",
+        "timeframe": "short-term",
+        "statement": "反弹归反弹，再强的反弹也有中间休息的时候，所以廉价筹码拿好，避免追高。",
+        "evidence_quote": "反弹归反弹，再强的反弹也有中间休息的时候，所以廉价筹码拿好，避免追高，一追高，再被鬼故事吓唬一下，就容易反复追高反复割肉。",
+        "interpretation": "UP 建议反弹过程中持有廉价筹码，避免追高，防止被鬼故事吓唬导致反复追高割肉。",
+        "confidence": "high",
+        "status": "active",
+        "intensity": "high",
+        "supersedes": [],
+        "contradicts": [],
+        "supplements": [
+          "claim-20261019-001-l"
+        ],
+        "last_discovered": "2026-11-14",
+        "links": [],
+        "topic": "操作建议/ 避免追高",
+        "stance": "view",
+        "related_stocks": [],
+        "tags": [
+          "操作建议",
+          "避免追高",
+          "反弹"
+        ],
+        "_claim_file": "claim-20261111-009.yaml"
+      },
+      "classification": {
+        "claim_id": "claim-20261111-009",
+        "source_date": "2026-11-11",
+        "topic": "操作建议/ 避免追高",
+        "review_status": "pending-review",
+        "category": "new_theme",
+        "pattern_id": null,
+        "rationale": "claim 主张反弹会休息、持廉价筹码、避免追高，既非例证确认，亦未修改阈值或矛盾；候选仅有涨幅超5%放弃等邻近条款，未完整覆盖该主题，属新方法论主题。",
+        "conflict_quote": "",
+        "classified_at": "2026-11-14T14:24:06"
+      },
+      "target_pattern": null,
+      "raw_source": {
+        "path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "exact_quote_match": true,
+        "normalized_quote_match": true,
+        "context": "---\nsource: \"wechat_mp\"\nup_id: \"gator-ecyu-0001\"\nup_name: \"像鳄鱼一样思考\"\narticle_id: \"3922514597-3922514597_WaO~9WWjqJLZrpeETgOhZQ\"\npub_time: \"2026-11-11 18:00\"\nfetch_time: \"2026-11-11T18:00:19.952770\"\nurl: \"https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ\"\nunprocessed: true\n---\n\n> 来源：公众号 [像鳄鱼一样思考](https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ)\n\n昨晚老美加息预期升温，国内很多人又上了华尔街的当，四处传播恐慌。我盘前又录了个视频，详细讲了加息的影响，讲哪怕强如2022年的加息周期，也不影响我们市场的B浪反弹，不用怕。\n\n之前讲的阳谋，散户越怕，大资金拉起来越容易，也跟大家强调了三点。\n\n市场止跌之后，咱是科技、非科技都一视同仁，都看多，关于国产替代，今天最后列一个表。\n\n上面的公司，有估值高的，有估值低的；有市值小的，有市值大的；有出口多的，也有出口少的，应该能满足大家的喜好。量力而行，仅作为产业链科普，不作为任何推荐。为什么里面有个昇腾关联度？因为国产里出货量断层第一，国内大型智算中心、千卡级训练集群，昇腾占大头，也是唯一成熟稳定交付万卡级训练集群的国产方案。\n\n人是种复杂的动物，躲过了腰斩再腰斩，但又会看到一天涨十多个点而心痒痒，这是交易没成系统的体现，啥都想要。开开心心，赚自己交易体系内的利润就行了。\n\n至于科技领涨会不会走老路吸血，之前聊的，先让市场活过来，再考虑疯不疯的问题，坑都还没有填呢。\n\n多复盘看看，这波科技上涨，并没有像之前6月那样吸血，很多板块都在填坑的路上，甚至早已填坑。\n\n一周前，市场哀鸿遍野，我们这里坚持看反弹，告诉大家散户绝望行情起，当时几乎是全网看空，谁看多谁挨骂。现在，网上谈论的已经不是市场会不会反弹的事情，而是开香槟，炫耀自己买的东西涨的多。再涨涨，很多股民又会恢复桀骜不驯的模样，这是好事情，积极情绪的传播，会让更多踏空资金进场为我们抬轿。\n\n反弹归反弹，再强的反弹也有中间休息的时候，所以廉价筹码拿好，避免追高，一追高，再被鬼故事吓唬一下，就容易反复追高反复割肉。\n\n今天的上涨定价了晚上美股的反弹，因为白天纳指期货在涨，所以明天开盘情况，还是得看美股的收盘情况。\n\n今日市场信号如下\n\n交易路漫漫，诸君共勉励~\n\n文章内容仅为个人观点，不作为投资建议！\n\n投资有风险，入市需谨慎！\n"
+      }
+    },
+    {
+      "claim": {
+        "id": "claim-20261111-010",
+        "source_path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "source_date": "2026-11-11",
+        "source_type": "公众号文章",
+        "up_id": "gator-ecyu-0001",
+        "up_name": "像鳄鱼一样思考",
+        "extracted_at": "2026-11-12T23:11:03+08:00",
+        "claim_type": "stock-view",
+        "subject": "明天开盘看美股收盘情况",
+        "timeframe": "intraday",
+        "statement": "今天的上涨定价了晚上美股的反弹，因为白天纳指期货在涨，所以明天开盘情况，还是得看美股的收盘情况。",
+        "evidence_quote": "今天的上涨定价了晚上美股的反弹，因为白天纳指期货在涨，所以明天开盘情况，还是得看美股的收盘情况。",
+        "interpretation": "UP 判断明天开盘行情取决于晚上美股收盘情况，今日上涨已定价美股反弹。",
+        "confidence": "medium",
+        "status": "active",
+        "intensity": "medium",
+        "supersedes": [],
+        "contradicts": [],
+        "disagrees_with": [
+          "claim-20260929-001-f"
+        ],
+        "supplements": [],
+        "last_discovered": "2026-11-14",
+        "links": [],
+        "topic": "美股联动/ 短期预判",
+        "stance": "view",
+        "related_stocks": [],
+        "tags": [
+          "美股联动",
+          "短期预判",
+          "反弹",
+          "美股"
+        ],
+        "_claim_file": "claim-20261111-010.yaml"
+      },
+      "classification": {
+        "claim_id": "claim-20261111-010",
+        "source_date": "2026-11-11",
+        "topic": "美股联动/ 短期预判",
+        "review_status": "pending-review",
+        "category": "irrelevant",
+        "pattern_id": null,
+        "rationale": "三候选分别涉及指数板块错位、个股龙头分类、防御空仓，均未覆盖美股期货联动；claim为具体行情预判/口语描述，非可普适的鳄鱼派方法论规则，故判无关。",
+        "conflict_quote": "",
+        "classified_at": "2026-11-14T14:24:18"
+      },
+      "target_pattern": null,
+      "raw_source": {
+        "path": "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "exact_quote_match": true,
+        "normalized_quote_match": true,
+        "context": "---\nsource: \"wechat_mp\"\nup_id: \"gator-ecyu-0001\"\nup_name: \"像鳄鱼一样思考\"\narticle_id: \"3922514597-3922514597_WaO~9WWjqJLZrpeETgOhZQ\"\npub_time: \"2026-11-11 18:00\"\nfetch_time: \"2026-11-11T18:00:19.952770\"\nurl: \"https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ\"\nunprocessed: true\n---\n\n> 来源：公众号 [像鳄鱼一样思考](https://mp.weixin.qq.com/s/WaO~9WWjqJLZrpeETgOhZQ)\n\n昨晚老美加息预期升温，国内很多人又上了华尔街的当，四处传播恐慌。我盘前又录了个视频，详细讲了加息的影响，讲哪怕强如2022年的加息周期，也不影响我们市场的B浪反弹，不用怕。\n\n之前讲的阳谋，散户越怕，大资金拉起来越容易，也跟大家强调了三点。\n\n市场止跌之后，咱是科技、非科技都一视同仁，都看多，关于国产替代，今天最后列一个表。\n\n上面的公司，有估值高的，有估值低的；有市值小的，有市值大的；有出口多的，也有出口少的，应该能满足大家的喜好。量力而行，仅作为产业链科普，不作为任何推荐。为什么里面有个昇腾关联度？因为国产里出货量断层第一，国内大型智算中心、千卡级训练集群，昇腾占大头，也是唯一成熟稳定交付万卡级训练集群的国产方案。\n\n人是种复杂的动物，躲过了腰斩再腰斩，但又会看到一天涨十多个点而心痒痒，这是交易没成系统的体现，啥都想要。开开心心，赚自己交易体系内的利润就行了。\n\n至于科技领涨会不会走老路吸血，之前聊的，先让市场活过来，再考虑疯不疯的问题，坑都还没有填呢。\n\n多复盘看看，这波科技上涨，并没有像之前6月那样吸血，很多板块都在填坑的路上，甚至早已填坑。\n\n一周前，市场哀鸿遍野，我们这里坚持看反弹，告诉大家散户绝望行情起，当时几乎是全网看空，谁看多谁挨骂。现在，网上谈论的已经不是市场会不会反弹的事情，而是开香槟，炫耀自己买的东西涨的多。再涨涨，很多股民又会恢复桀骜不驯的模样，这是好事情，积极情绪的传播，会让更多踏空资金进场为我们抬轿。\n\n反弹归反弹，再强的反弹也有中间休息的时候，所以廉价筹码拿好，避免追高，一追高，再被鬼故事吓唬一下，就容易反复追高反复割肉。\n\n今天的上涨定价了晚上美股的反弹，因为白天纳指期货在涨，所以明天开盘情况，还是得看美股的收盘情况。\n\n今日市场信号如下\n\n交易路漫漫，诸君共勉励~\n\n文章内容仅为个人观点，不作为投资建议！\n\n投资有风险，入市需谨慎！\n"
+      }
+    },
+    {
+      "claim": {
+        "id": "claim-20261112-001",
+        "source_path": "sources/original/wechat/2026-11-12-股市：网上又不笑了，好事（2026.11.12）.md",
+        "source_date": "2026-11-12",
+        "source_type": "公众号文章",
+        "up_id": "gator-ecyu-0001",
+        "up_name": "像鳄鱼一样思考",
+        "extracted_at": "2026-11-12T23:17:18+08:00",
+        "claim_type": "market-cycle",
+        "subject": "反弹连一半都没走到，不能说结束",
+        "timeframe": "short-term",
+        "statement": "这波反弹行情，连一半都没走到，怎能说结束。",
+        "evidence_quote": "这波反弹行情，连一半都没走到，怎能说结束。但如果继续被市场的噪音给干扰，反弹再高，可能也一无所获。",
+        "interpretation": "UP 判断当前反弹行情处于早期阶段，远未到结束时点，不能因短期回调就宣判反弹结束。",
+        "confidence": "high",
+        "status": "active",
+        "intensity": "high",
+        "supersedes": [],
+        "contradicts": [],
+        "supplements": [],
+        "last_discovered": "2026-11-14",
+        "links": [],
+        "topic": "反弹阶段/ 判断",
+        "stance": "market-regime",
+        "related_stocks": [],
+        "tags": [
+          "反弹阶段",
+          "判断",
+          "反弹"
+        ],
+        "_claim_file": "claim-20261112-001.yaml"
+      },
+      "classification": {
+        "claim_id": "claim-20261112-001",
+        "source_date": "2026-11-12",
+        "topic": "反弹阶段/ 判断",
+        "review_status": "pending-review",
+        "category": "new_theme",
+        "pattern_id": null,
+        "rationale": "三候选分别涉及下跌左侧买入、指数板块错位、见底反例，均未覆盖“反弹阶段是否结束/反弹幅度判断”主题，属新方法论主题。",
+        "conflict_quote": "",
+        "classified_at": "2026-11-14T14:26:18"
+      },
+      "target_pattern": null,
+      "raw_source": {
+        "path": "sources/original/wechat/2026-11-12-股市：网上又不笑了，好事（2026.11.12）.md",
+        "exact_quote_match": true,
+        "normalized_quote_match": true,
+        "context": "---\nsource: \"wechat_mp\"\nup_id: \"gator-ecyu-0001\"\nup_name: \"像鳄鱼一样思考\"\narticle_id: \"3922514597-3922514597_POJEeRYWNtSSzRvnk6Av4A\"\npub_time: \"2026-11-12 18:00\"\nfetch_time: \"2026-11-12T18:00:22.737300\"\nurl: \"https://mp.weixin.qq.com/s/POJEeRYWNtSSzRvnk6Av4A\"\nunprocessed: true\n---\n\n> 来源：公众号 [像鳄鱼一样思考](https://mp.weixin.qq.com/s/POJEeRYWNtSSzRvnk6Av4A)\n\n反弹还没几天，网上就有很多人开始大喊“哥哥我顺极了”，还顺带忽悠了很多人冲进来追高。机构游资都看笑了，“割割”自然拿着镰刀进来收割流动性。昨天已经给大家打了预防针，再强的反弹，中间都有休息的时候。\n\n第三个悲剧还在继续上演，低位不买，大涨追高，下跌割肉，如此反复。\n\n今天网上又不笑了，可能又要开始传播恐慌了，就跟今天早上大喊追光一样荒诞。咱的观点从不变来变去，继续看反弹，先填坑，主要指数，都会慢慢填坑。\n\n今天这种冲高回落，在上周的阳谋里就有提到，散户不买，就涨得快一些。散户一窝蜂冲进来，就震荡砸一下。今天放量两千多亿，跟5号早上的放量一个逻辑，短期获利盘先砸为敬，砸完之后，后面再继续涨。\n\n现在网上的“天才交易员”是这样看待反弹的：大涨就是牛回速归，跌一下，就是反弹结束。以这种心态做反弹，很难不亏钱。\n\n既然这个市场，大多数人都是赔钱的，你为什么还要做着和大多数人一样的事情，却奢望自己能有不一样的结果呢？\n\n聊这些，目的是告诉大家，屏蔽噪音，专注对市场的观察，专注自己的交易。这波反弹行情，连一半都没走到，怎能说结束。但如果继续被市场的噪音给干扰，反弹再高，可能也一无所获。\n\n如果依然觉得又没希望了，就再把下面两张图翻出看看，当年身处反弹行情中的股民，有着和你一样的想法。\n\n今日市场信号如下\n\n交易路漫漫，诸君共勉励~\n\n文章内容仅为个人观点，不作为投资建议！\n\n投资有风险，入市需谨慎！\n"
+      }
+    },
+    {
+      "claim": {
+        "id": "claim-20261112-002",
+        "source_path": "sources/original/wechat/2026-11-12-股市：网上又不笑了，好事（2026.11.12）.md",
+        "source_date": "2026-11-12",
+        "source_type": "公众号文章",
+        "up_id": "gator-ecyu-0001",
+        "up_name": "像鳄鱼一样思考",
+        "extracted_at": "2026-11-12T23:17:18+08:00",
+        "claim_type": "market-cycle",
+        "subject": "继续看反弹，先填坑，主要指数都会慢慢填坑",
+        "timeframe": "short-term",
+        "statement": "咱的观点从不变来变去，继续看反弹，先填坑，主要指数，都会慢慢填坑。",
+        "evidence_quote": "今天网上又不笑了，可能又要开始传播恐慌了，就跟今天早上大喊追光一样荒诞。咱的观点从不变来变去，继续看反弹，先填坑，主要指数，都会慢慢填坑。",
+        "interpretation": "UP 重申观点不变，继续看多反弹，优先任务是填坑，主要指数都会逐步修复。",
+        "confidence": "high",
+        "status": "active",
+        "intensity": "high",
+        "supersedes": [],
+        "contradicts": [],
+        "supplements": [
+          "claim-20261011-002-j"
+        ],
+        "last_discovered": "2026-11-14",
+        "links": [],
+        "topic": "反弹/ 填坑",
+        "stance": "market-regime",
+        "related_stocks": [],
+        "tags": [
+          "反弹",
+          "填坑"
+        ],
+        "_claim_file": "claim-20261112-002.yaml"
+      },
+      "classification": {
+        "claim_id": "claim-20261112-002",
+        "source_date": "2026-11-12",
+        "topic": "反弹/ 填坑",
+        "review_status": "pending-review",
+        "category": "new_theme",
+        "pattern_id": null,
+        "rationale": "主张“继续看反弹，先填坑”属新主题，候选章节分别论假见底、指数板块错位、基本面定价，均未覆盖反弹填坑方法论，且相似度均弱，故归 new_theme。",
+        "conflict_quote": "",
+        "classified_at": "2026-11-14T14:26:36"
+      },
+      "target_pattern": null,
+      "raw_source": {
+        "path": "sources/original/wechat/2026-11-12-股市：网上又不笑了，好事（2026.11.12）.md",
+        "exact_quote_match": true,
+        "normalized_quote_match": true,
+        "context": "---\nsource: \"wechat_mp\"\nup_id: \"gator-ecyu-0001\"\nup_name: \"像鳄鱼一样思考\"\narticle_id: \"3922514597-3922514597_POJEeRYWNtSSzRvnk6Av4A\"\npub_time: \"2026-11-12 18:00\"\nfetch_time: \"2026-11-12T18:00:22.737300\"\nurl: \"https://mp.weixin.qq.com/s/POJEeRYWNtSSzRvnk6Av4A\"\nunprocessed: true\n---\n\n> 来源：公众号 [像鳄鱼一样思考](https://mp.weixin.qq.com/s/POJEeRYWNtSSzRvnk6Av4A)\n\n反弹还没几天，网上就有很多人开始大喊“哥哥我顺极了”，还顺带忽悠了很多人冲进来追高。机构游资都看笑了，“割割”自然拿着镰刀进来收割流动性。昨天已经给大家打了预防针，再强的反弹，中间都有休息的时候。\n\n第三个悲剧还在继续上演，低位不买，大涨追高，下跌割肉，如此反复。\n\n今天网上又不笑了，可能又要开始传播恐慌了，就跟今天早上大喊追光一样荒诞。咱的观点从不变来变去，继续看反弹，先填坑，主要指数，都会慢慢填坑。\n\n今天这种冲高回落，在上周的阳谋里就有提到，散户不买，就涨得快一些。散户一窝蜂冲进来，就震荡砸一下。今天放量两千多亿，跟5号早上的放量一个逻辑，短期获利盘先砸为敬，砸完之后，后面再继续涨。\n\n现在网上的“天才交易员”是这样看待反弹的：大涨就是牛回速归，跌一下，就是反弹结束。以这种心态做反弹，很难不亏钱。\n\n既然这个市场，大多数人都是赔钱的，你为什么还要做着和大多数人一样的事情，却奢望自己能有不一样的结果呢？\n\n聊这些，目的是告诉大家，屏蔽噪音，专注对市场的观察，专注自己的交易。这波反弹行情，连一半都没走到，怎能说结束。但如果继续被市场的噪音给干扰，反弹再高，可能也一无所获。\n\n如果依然觉得又没希望了，就再把下面两张图翻出看看，当年身处反弹行情中的股民，有着和你一样的想法。\n\n今日市场信号如下\n\n交易路漫漫，诸君共勉励~\n\n文章内容仅为个人观点，不作为投资建议！\n\n投资有风险，入市需谨慎！\n"
+      }
+    },
+    {
+      "claim": {
+        "id": "claim-20261112-003",
+        "source_path": "sources/original/wechat/2026-11-12-股市：网上又不笑了，好事（2026.11.12）.md",
+        "source_date": "2026-11-12",
+        "source_type": "公众号文章",
+        "up_id": "gator-ecyu-0001",
+        "up_name": "像鳄鱼一样思考",
+        "extracted_at": "2026-11-12T23:17:18+08:00",
+        "claim_type": "operation",
+        "subject": "屏蔽噪音，专注观察，专注自己的交易",
+        "timeframe": "permanent",
+        "statement": "聊这些，目的是告诉大家，屏蔽噪音，专注对市场的观察，专注自己的交易。",
+        "evidence_quote": "聊这些，目的是告诉大家，屏蔽噪音，专注对市场的观察，专注自己的交易。这波反弹行情，连一半都没走到，怎能说结束。",
+        "interpretation": "UP 建议投资者屏蔽市场噪音，专注市场观察和自身交易，不被情绪带跑。",
+        "confidence": "high",
+        "status": "active",
+        "intensity": "medium",
+        "supersedes": [],
+        "contradicts": [],
+        "supplements": [],
+        "last_discovered": "2026-11-14",
+        "links": [],
+        "topic": "操作纪律/ 屏蔽噪音",
+        "stance": "view",
+        "related_stocks": [],
+        "tags": [
+          "操作纪律",
+          "屏蔽噪音"
+        ],
+        "_claim_file": "claim-20261112-003.yaml"
+      },
+      "classification": {
+        "claim_id": "claim-20261112-003",
+        "source_date": "2026-11-12",
+        "topic": "操作纪律/ 屏蔽噪音",
+        "review_status": "pending-review",
+        "category": "new_theme",
+        "pattern_id": null,
+        "rationale": "claim 主张屏蔽噪音、专注观察与交易，属操作纪律方法论；三候选 pattern 分别聚焦技术/规则杀、长短线执行差异、突发事件应对，未直接覆盖“噪音屏蔽”主题，故归为新主题。",
+        "conflict_quote": "",
+        "classified_at": "2026-11-14T14:26:56"
+      },
+      "target_pattern": null,
+      "raw_source": {
+        "path": "sources/original/wechat/2026-11-12-股市：网上又不笑了，好事（2026.11.12）.md",
+        "exact_quote_match": true,
+        "normalized_quote_match": true,
+        "context": "---\nsource: \"wechat_mp\"\nup_id: \"gator-ecyu-0001\"\nup_name: \"像鳄鱼一样思考\"\narticle_id: \"3922514597-3922514597_POJEeRYWNtSSzRvnk6Av4A\"\npub_time: \"2026-11-12 18:00\"\nfetch_time: \"2026-11-12T18:00:22.737300\"\nurl: \"https://mp.weixin.qq.com/s/POJEeRYWNtSSzRvnk6Av4A\"\nunprocessed: true\n---\n\n> 来源：公众号 [像鳄鱼一样思考](https://mp.weixin.qq.com/s/POJEeRYWNtSSzRvnk6Av4A)\n\n反弹还没几天，网上就有很多人开始大喊“哥哥我顺极了”，还顺带忽悠了很多人冲进来追高。机构游资都看笑了，“割割”自然拿着镰刀进来收割流动性。昨天已经给大家打了预防针，再强的反弹，中间都有休息的时候。\n\n第三个悲剧还在继续上演，低位不买，大涨追高，下跌割肉，如此反复。\n\n今天网上又不笑了，可能又要开始传播恐慌了，就跟今天早上大喊追光一样荒诞。咱的观点从不变来变去，继续看反弹，先填坑，主要指数，都会慢慢填坑。\n\n今天这种冲高回落，在上周的阳谋里就有提到，散户不买，就涨得快一些。散户一窝蜂冲进来，就震荡砸一下。今天放量两千多亿，跟5号早上的放量一个逻辑，短期获利盘先砸为敬，砸完之后，后面再继续涨。\n\n现在网上的“天才交易员”是这样看待反弹的：大涨就是牛回速归，跌一下，就是反弹结束。以这种心态做反弹，很难不亏钱。\n\n既然这个市场，大多数人都是赔钱的，你为什么还要做着和大多数人一样的事情，却奢望自己能有不一样的结果呢？\n\n聊这些，目的是告诉大家，屏蔽噪音，专注对市场的观察，专注自己的交易。这波反弹行情，连一半都没走到，怎能说结束。但如果继续被市场的噪音给干扰，反弹再高，可能也一无所获。\n\n如果依然觉得又没希望了，就再把下面两张图翻出看看，当年身处反弹行情中的股民，有着和你一样的想法。\n\n今日市场信号如下\n\n交易路漫漫，诸君共勉励~\n\n文章内容仅为个人观点，不作为投资建议！\n\n投资有风险，入市需谨慎！\n"
+      }
+    }
+  ]
+}

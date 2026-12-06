@@ -1,0 +1,255 @@
+{
+  "batch_id": "batch-009",
+  "reviews": [
+    {
+      "claim_id": "claim-20261021-009-b",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 仅记录科创50ETF份额增加、净值下降及‘不是做慈善’的博弈叙述；ch56 捡便宜窗口要求优质资产到前期平台位且上证50ETF（510050）放量，本条既未给平台位也不是510050，不能直接强化。暂作为ETF逆势吸筹候选单例观察。",
+      "evidence_quote": "拿最近放量最多的科创50ETF来看，份额越买越多，净值越来越低，这些钱进来不是做慈善的",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-21单一来源、单一ETF的现象与类比，缺少可复用触发条件、失效条件及跨日期证据；需后续同类原文确认‘份额增+净值跌’是否被作者稳定用作吸筹信号。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "etf-share-price-divergence-accumulation",
+      "theme_name": "ETF份额与净值背离的逆势吸筹",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261021-009-c",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 是韩日涨幅与科创50抹平年内涨幅的当日国际对比，并以‘说不过去’表达判断；没有提出可跨场景复用的触发条件、操作步骤或失效条件。",
+      "evidence_quote": "但是科创50来说，完全抹平今年全部涨幅，确实是说不过去的啊。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261021-008-b",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 明确将宁德大跌定性为预期内下滑后的抄底资金抛售，并指出锂电基本面拐点早在5月，包含‘区分预期内下滑与新增暴雷、核对基本面拐点与资金时滞’的可复用方法；但目前只有单一宁德案例，不足以直接形成新规则。",
+      "evidence_quote": "业绩本身不算暴雷，是预期内的下滑，大跌主要来自前期赌业绩抄底资金的抛售。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅2026-10-21一个来源日期；需其他日期或行业案例验证该区分不是对宁德单次行情的解释，并补充‘预期内下滑’与‘新增暴雷’的可核验边界。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "fundamental-inflection-flow-lag",
+      "theme_name": "基本面拐点与资金抛售时滞",
+      "candidate_pattern": {
+        "slug": "fundamental-inflection-flow-lag",
+        "name": "基本面拐点与资金抛售时滞",
+        "description": "业绩披露后的下跌，应先区分预期内下滑与新增基本面暴雷；若行业基本面拐点早已出现，后续大跌可能主要是前期赌业绩抄底资金退出，不应自动解释为披露当日才出现新的基本面恶化。",
+        "trigger": [
+          "IF 行业基本面拐点先于业绩披露出现 AND 业绩下滑属于既有预期 AND 大跌主要来自前期赌业绩抄底资金抛售 THEN 优先按资金出清解释，不认定为新增暴雷"
+        ],
+        "steps": [
+          "回溯行业基本面拐点首次出现的时间",
+          "核对本次业绩下滑是否已在既有预期内",
+          "区分前期抄底资金退出与新增基本面恶化，再作后续判断"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若出现此前未被预期覆盖的新增基本面恶化证据，则不能继续仅按预期内下滑或资金抛售解释。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261022-005-a",
+      "decision": "reinforce",
+      "pattern_id": "gator-ch56-2026-10-16-10-22",
+      "rationale": "raw 对先买再卖、把旧仓交给市场、尾盘低成交量时通吃扫货并进几十亿的描述，逐项命中 ch56 既有护盘日内路径条款，没有增加新的触发或操作条件。",
+      "evidence_quote": "不难看出今天的走法是先买再卖，把昨天甚至前几天进的货又给交给市场，尾盘最后几分钟，市场没啥成交量的时候直接通吃扫货，又进了几十亿",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261022-005-b",
+      "decision": "reinforce",
+      "pattern_id": "gator-ch56-2026-10-16-10-22",
+      "rationale": "raw 将蓝筹白马被卖、外资争夺核心资产定价权和上证50ETF放量连成同一解释，直接命中 ch56 已有的‘蓝筹白马下跌→定价权争夺→上证50ETF护盘’条款，不新增条件；ch47 的三板斧完整顺序并未被原文验证，故将关联纠正为 ch56。",
+      "evidence_quote": "不管是移动、腾讯，甚至福耀玻璃和格力这种，全都是爆杀，宁王今天一口气跌十几个点，拖累创业板指数41个点，这分明是有外资趁宁王业绩不佳顺势杀盘来的。不知道各位伙计有没有发现，跌都是蓝筹白马，这一定程度上代表了中国核心资产的定价权，这就不难看出为什么近期放量的ETF几乎上证50占大头了。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261022-005-c",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 在确认算力订单与行业景气的同时，明确提出连续亏损或估值超高者不要参与，并给出重资产及模型、算法迭代导致项目清算的风险理由，具备选股纪律雏形；但只有一个日期的算力行业论述，估值边界也未量化。",
+      "evidence_quote": "那些连续亏损，或者估值超高的，就不要去凑热闹了，搞算力生意可是重资产，很多公司奔着一年回本的口号冲进云计算，随着现在大模型的迭代和算法的升级，很有可能还没开始运营就要清算了。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅2026-10-22一个来源日期，且‘估值超高’没有数值或可复核口径；需跨日期同类表述及其他案例验证后，再决定是否聚合为独立规则。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "computing-boom-valuation-discipline",
+      "theme_name": "算力景气与盈利估值筛选",
+      "candidate_pattern": {
+        "slug": "computing-boom-valuation-discipline",
+        "name": "算力景气与盈利估值筛选",
+        "description": "算力行业订单与产业事件可以确认行业景气，但行业景气不等于所有标的都可参与；连续亏损或估值超高的公司应回避，重资产投入与模型、算法快速迭代可能使项目尚未运营即清算。",
+        "trigger": [
+          "IF 算力行业出现大额订单等景气确认 AND 标的公司连续亏损或估值超高 THEN 不凑热闹、不参与该标的"
+        ],
+        "steps": [
+          "先用真实订单与产业事件核实行业景气",
+          "再单独检查标的盈利状况与估值",
+          "结合重资产属性及模型、算法迭代风险评估持续经营能力"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若后续证据表明标的具备持续盈利能力且估值风险已消化，则不再适用连续亏损或超高估值的排除条件。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261022-005-d",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 只给出近20日ETF净流入近1000亿元的当日资金点评和‘希望’表述，没有展示 ch17 的增量资金传导链，也未提出增量资金判断规则，不能仅因都谈资金而强化 ch17。",
+      "evidence_quote": "近20日净流入都快1000亿了，就这么多钱，潘长江也垫成姚明了吧。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261022-005-e",
+      "decision": "rejected",
+      "pattern_id": null,
+      "rationale": "raw 虽能支持外部撤资与内部机构对冲的当日归因，但 claim.status 为 superseded，按复核契约必须作为被取代历史版本关闭，不作独立规则证据。",
+      "evidence_quote": "内部的问题其实更大，从股指期货的仓单来说，你往前翻100天也找不到多头强势的时候",
+      "conflict_quote": "",
+      "set": {},
+      "note": "被取代历史版本，不作为独立规则证据",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261022-005-f",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 仅描述极度悲观和三倍做多做不动，未出现 ch43 的三波结构、三而竭未创新高或末日轮条件，也未明确给出‘悲观极点→反转’规则；claim 解释中的空头衰竭不能替代原文证据。",
+      "evidence_quote": "现在市场情绪极度悲观，没有不骂的了，三倍做多家务已经做不动的时候，那就只有退出江湖了。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261022-006-a",
+      "decision": "rejected",
+      "pattern_id": null,
+      "rationale": "raw 确有‘市场底正在形成、拐点渐显、可以试多、右侧未现’的原文，但 claim.status 为 superseded，不能再作为 ch49 的独立 reinforce 证据。",
+      "evidence_quote": "总结：市场底正在形成，拐点渐显，可以开始试多，右侧信号尚未出现。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "被取代历史版本，不作为独立规则证据",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261022-006-b",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 明确提出要么继续信护盘、要么不信并空仓，且认可空仓作为右侧策略，包含信念、仓位与情绪表达一致的交易纪律雏形；但措辞带有特定护盘阶段和‘销户’情绪表达，需更多原文确认其一般适用性。",
+      "evidence_quote": "要嘛继续信龙哥护得住，要嘛一开始就不信，空仓看戏。空仓没任何毛病，有些选手就是只做右侧的。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅2026-10-22单一来源，且‘销户’带情绪表达；需跨日期重复表述确认其为稳定纪律，并厘清适用的护盘假设与持仓边界后再聚合。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "conviction-position-consistency",
+      "theme_name": "信念与仓位一致性纪律",
+      "candidate_pattern": {
+        "slug": "conviction-position-consistency",
+        "name": "信念与仓位一致性纪律",
+        "description": "以护盘假设为决策依据时，应明确选择继续信任该假设，或一开始就不信并空仓看戏；空仓本身可以是合法的右侧策略，避免仓位仍暴露于该假设、言论和情绪却持续否定它。",
+        "trigger": [
+          "IF 交易决策依赖护盘假设 THEN 在继续信任并执行与不信且空仓之间保持一致，不处于持仓又持续恐慌的矛盾状态"
+        ],
+        "steps": [
+          "先明确是否信任护盘假设",
+          "信任则按既有观点执行，不信任则空仓或等待右侧",
+          "避免在继续承担仓位风险的同时传播恐慌"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261022-006-c",
+      "decision": "rejected",
+      "pattern_id": null,
+      "rationale": "raw 能核实‘不美化没走过的路、只赚体系内利润’的表述，但 claim.status 为 superseded，必须关闭为历史版本，不得作为独立新主题证据。",
+      "evidence_quote": "不要去美化自己没有走过的路，把自己交易体系内的利润赚到，就足够了。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "被取代历史版本，不作为独立规则证据",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    }
+  ]
+}

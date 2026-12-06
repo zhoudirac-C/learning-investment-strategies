@@ -1,0 +1,279 @@
+{
+  "batch_id": "batch-018",
+  "reviews": [
+    {
+      "claim_id": "claim-20261027-024",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 在当时反弹语境下提出降低科技高弹性预期，并以至少六成低弹性品种帮助度过波动，含有可复用的配置思想；但它是单日、特定市场环境下的建议，不能直接当作已验证的通用规则。",
+      "evidence_quote": "中午依然是录了个小视频，主要讲了两点，一个是降低预期，不要去一味图弹性，赌科技的大涨， 6：4的持仓分布，至少6层要放在低弹性品种，做反弹的关键就是先让自己度过这段难熬的时光。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有 2026-10-27 单日证据，且“降低预期”和6:4配置均针对当时反弹环境；需其他日期确认其是否作为稳定规则反复使用。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "rebound-low-elasticity-allocation",
+      "theme_name": "反弹期低弹性压舱配置",
+      "candidate_pattern": {
+        "slug": "rebound-low-elasticity-allocation",
+        "name": "反弹期低弹性压舱配置",
+        "description": "在反弹且不宜单纯追逐科技等高弹性品种的环境中，以低弹性品种作压舱石，目标首先是度过波动，而非博取最大涨幅。",
+        "trigger": [
+          "IF 参与反弹且高弹性品种预期不宜过高 THEN 不一味图弹性，采用低弹性压舱配置。"
+        ],
+        "steps": [
+          "将至少六成仓位放在低弹性品种，弹性品种约四成。",
+          "先以保证能够度过难熬波动阶段为持仓目标。"
+        ],
+        "thresholds": [
+          "低弹性品种至少六成；弹性品种约四成（6:4）。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若在相似反弹环境中，该配置仍不能降低组合波动或提高可持有性，则修正比例或适用条件。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261027-025",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 的6:4是低弹性品种与弹性品种的配置，视频同段还限定“在现在这个环境下”；ch04 的7:2则是个人长线底仓与波段仓结构，并明确不等于通用建议。两者分类维度和适用范围不同，不能据此直接 refine ch04。",
+      "evidence_quote": "6：4的持仓分布，至少6层要放在低弹性品种，做反弹的关键就是先让自己度过这段难熬的时光。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "只有 2026-10-27 当日证据，需其他日期确认6:4是否脱离当时环境仍可复用；当前不应替换 ch04 的个人7:2底仓/波段仓口径。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "rebound-low-elasticity-allocation",
+      "theme_name": "反弹期低弹性压舱配置",
+      "candidate_pattern": {
+        "slug": "rebound-low-elasticity-allocation",
+        "name": "反弹期低弹性压舱配置",
+        "description": "在反弹且不宜单纯追逐科技等高弹性品种的环境中，以低弹性品种作压舱石，目标首先是度过波动，而非博取最大涨幅。",
+        "trigger": [
+          "IF 参与反弹且高弹性品种预期不宜过高 THEN 不一味图弹性，采用低弹性压舱配置。"
+        ],
+        "steps": [
+          "将至少六成仓位放在低弹性品种，弹性品种约四成。",
+          "先以保证能够度过难熬波动阶段为持仓目标。"
+        ],
+        "thresholds": [
+          "低弹性品种至少六成；弹性品种约四成（6:4）。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若在相似反弹环境中，该配置仍不能降低组合波动或提高可持有性，则修正比例或适用条件。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261027-026",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 是通过6:4低弹性配置先度过反弹难熬阶段，未提及 ch07 既有的“信号不满足则防御/观望”或“信号满足则进攻”条件，因而不能直接 reinforce 该规则；它更适合作为低弹性配置主题的防守目的证据。",
+      "evidence_quote": "6：4的持仓分布，至少6层要放在低弹性品种，做反弹的关键就是先让自己度过这段难熬的时光。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "缺少 ch07 所需的信号条件，且配置主题仅有 2026-10-27 单日来源；需补充其他日期或更明确的防御/进攻切换表述。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "rebound-low-elasticity-allocation",
+      "theme_name": "反弹期低弹性压舱配置",
+      "candidate_pattern": {
+        "slug": "rebound-low-elasticity-allocation",
+        "name": "反弹期低弹性压舱配置",
+        "description": "在反弹且不宜单纯追逐科技等高弹性品种的环境中，以低弹性品种作压舱石，目标首先是度过波动，而非博取最大涨幅。",
+        "trigger": [
+          "IF 参与反弹且高弹性品种预期不宜过高 THEN 不一味图弹性，采用低弹性压舱配置。"
+        ],
+        "steps": [
+          "将至少六成仓位放在低弹性品种，弹性品种约四成。",
+          "先以保证能够度过难熬波动阶段为持仓目标。"
+        ],
+        "thresholds": [
+          "低弹性品种至少六成；弹性品种约四成（6:4）。"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "若在相似反弹环境中，该配置仍不能降低组合波动或提高可持有性，则修正比例或适用条件。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261027-027",
+      "decision": "reinforce",
+      "pattern_id": "gator-ch26-ta-core-thresholds",
+      "rationale": "raw 同时给出“权重稳住则资金回小票”和“上证50晃动则大小票同跌”，直接支持 ch26 已有的“权重稳住，题材可继续炒；大跌则题材炒作难以为继”规则。这里只是当日实例，没有提出新的1.5%以外阈值或附加条件。",
+      "evidence_quote": "另一点，就是讲权重稳住的情况下，下午油资还是会回来继续玩儿小票。这是没有预料到的一点，下午上证50这个定海神针也开始产生了晃动，然后就是大票小票一起加速下跌到收盘。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261027-028",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 明确把不查杠杆与资金单向集中科技并列为风险成因，属于可复用风险提示，而非单纯当日涨跌描述；但原文没有展开杠杆核查对象、集中度判据或相应操作。",
+      "evidence_quote": "去年俺就直言不讳的聊过，讲印度有奸佞谗言，不查杠杆、一味把资金往科技赶，早晚得出事情。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有 2026-10-27 单日回顾，且“印度”的具体指代、适用市场及杠杆/资金集中度的识别条件不清；需后续原文明确后再形成规则。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "leverage-tech-concentration-risk",
+      "theme_name": "杠杆核查与科技资金集中风险",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261027-029",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 提出“逆情绪打压”以及“莫名大跌后又莫名涨回”为解药，是对大跌隐性成因的事后分类假设，不只是当日行情记录；但它没有提供事前识别条件或独立验证方法。",
+      "evidence_quote": "逆情绪打压，是龙哥葫芦里卖的一种药。之前也出现过，“莫名其妙”的大跌，又“莫名其妙”的涨了回来，这种是解药。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅见 2026-10-27 单日来源，作者还表示当晚要回顾历史案例；目前缺少区分逆情绪打压与真实利空的证据标准及跨日期案例。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "abrupt-drop-hidden-cause-classification",
+      "theme_name": "大跌隐性成因的解药与毒药分类",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261027-030",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 把少数人先知的大利空、市场提前反映列为“毒药”，同时明确说当前未发现潜在大利空。因此它只能作为待验证的成因分类，不能当成当日已确认的利空规则或交易信号。",
+      "evidence_quote": "第二种，就是存在少数人才知道的大利空，市场提前反映，之前也出现过，这种是毒药。可能是我消息不够灵通，目前我没发现什么潜在的大利空。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "只有 2026-10-27 单日的假设性表述，且当日并无大利空证据；需后续案例说明如何验证隐性利空、如何与“解药”分支区分。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "abrupt-drop-hidden-cause-classification",
+      "theme_name": "大跌隐性成因的解药与毒药分类",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261027-031",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 仅维持当日反弹判断并指向未附的两张历史走势图，没有图形选择条件、相似性判据或操作阈值，不能从该 claim 独立抽象出可复用规则。",
+      "evidence_quote": "目前依然是看反弹继续，继续参考之前的两个过往走势图。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261027-032",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 只有当日“拐点出现、右侧信号正在形成”的结论，没有 ch26 规则所需的大跌后连阳放量、指数涨跌阈值等触发证据，反而记录了当日高开低走和加速下跌，故不能 reinforce 既有技术规则。",
+      "evidence_quote": "总结：市场拐点出现，看多做多，右侧信号正在形成。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261027-014",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 明确提出海外市场会影响A股但不能简单跟随，核心仍是内部因素，并以内部博弈、承接和权重/小票结构作解释，具有可复用的市场分析原则；claim 开头少一个“是”属于轻微 ASR 差异。",
+      "evidence_quote": "就我们的市场大家不要简单的认为跟着海外走，啊，就像之前说的，真跟海外走，那早就一万多点了，对吧？主要还是内因，就海外会影响我们，但是核心还是内因。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有 2026-10-27 单日证据；原文虽以内部博弈、承接等作语境说明，但尚未给出内因与海外因子的可操作权重，需跨日期验证。",
+      "source_verified": true,
+      "source_issue": "claim.evidence_quote 开头为“就说还是那句话”，raw 为“就是说还是那句话”；仅多一个“是”的轻微 ASR 差异，输出引文已取共同连续部分。",
+      "review_confidence": "high",
+      "theme_key": "a-share-internal-driver-priority",
+      "theme_name": "A股内因优先原则",
+      "candidate_pattern": {
+        "slug": "a-share-internal-driver-priority",
+        "name": "A股内因优先原则",
+        "description": "A股受海外市场影响，但核心驱动仍是内部资金、承接与博弈，不能简单按海外涨跌外推A股同向跟随。",
+        "trigger": [
+          "IF 海外涨跌影响A股竞价或情绪 THEN 不简单外推A股跟随，优先检查内部承接与博弈。"
+        ],
+        "steps": [
+          "区分海外因子引发的竞价交易与内部承接。",
+          "结合权重、小票和游资活跃度等内部结构判断后续走势。"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [
+          "若剔除内部资金、承接和博弈因素后，海外涨跌仍稳定决定A股方向，则修正内因优先原则。"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261027-015",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 只是把本次反弹力度与八月比较的行情预期；参与门槛和风险预算由其他语句承担，该 claim 本身没有独立的可复用条件或操作规则。",
+      "evidence_quote": "就给大家说了，这次的反弹力度不见得有八月份那么强。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261027-016",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 确实表达了以八月科技反弹经历和盈利作为本次参与门槛的思想，但 claim.evidence_quote 把两段不相邻的原文直接拼接，中间漏掉一句完整表述，不能按连续原文核验通过，也不能据此直接形成新规则。",
+      "evidence_quote": "那一个很简单的衡量标准，你八月份这波反弹做没做？啊，赚没赚？啊，科技的。如果没做，如果没有赚，后面这波也不要做。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需先把证据修正为 raw 中连续的引文，再复核该参与门槛；此外该主题目前仅见 2026-10-27 单日来源，仍需其他日期确认是否为稳定规则。",
+      "source_verified": false,
+      "source_issue": "claim.evidence_quote 将“不见得有这波强”与“你可以做”直接相连；raw 两句之间还有“对吧？这么讲大家就很明白了。”，不属于空白、标点或单纯 ASR 格式差异。",
+      "review_confidence": "high",
+      "theme_key": "rebound-participation-track-record",
+      "theme_name": "基于既往反弹实战记录的参与门槛",
+      "candidate_pattern": null
+    }
+  ]
+}

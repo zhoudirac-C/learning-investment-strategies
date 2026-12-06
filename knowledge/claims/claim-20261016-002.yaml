@@ -1,48 +1,48 @@
 - id: claim-20261016-002-a
-  source_path: sources/raw/财经/2026-10-16-0950-图片-成交量不足就容易冲高回落，已经到现在了这个局面了，要么睡觉玩.md
-  source_date: '2026-10-16'
-  source_type: 动态
-  up_id: '1420210197'
-  up_name: 青枫浦上Q
-  extracted_at: '2026-10-16T15:26:35'
-  claim_type: market-cycle
-  subject: 成交量与冲高回落
-  timeframe: intraday
-  statement: 成交量不足就容易冲高回落，当前量能环境下追高性价比低。
-  evidence_quote: 成交量不足就容易冲高回落，已经到现在了这个局面了，要么睡觉玩游戏，要么去找共振。
-  interpretation: UP把当日缩量格局定性为『冲高必回落』，给出两种应对取向：不参与（睡觉玩游戏）或寻找共振方向。属于对当日量能环境的操作定性。
-  confidence: medium
-  status: active
-  intensity: medium
-  supersedes: []
-  contradicts: []
-  supplements: ["claim-20261009-001-g"]
-  last_discovered: 2026-10-16
-  links: []
-  topic: 缩量环境下的操作取向
-  stance: market-regime
-  related_stocks: []
-  tags:
+source_path: sources/raw/财经/2026-10-16-0950-图片-成交量不足就容易冲高回落，已经到现在了这个局面了，要么睡觉玩.md
+source_date: '2026-10-16'
+source_type: 动态
+up_id: '1420210197'
+up_name: 青枫浦上Q
+extracted_at: '2026-10-16T15:26:35'
+claim_type: market-cycle
+subject: 成交量与冲高回落
+timeframe: intraday
+statement: 成交量不足就容易冲高回落，当前量能环境下追高性价比低。
+evidence_quote: 成交量不足就容易冲高回落，已经到现在了这个局面了，要么睡觉玩游戏，要么去找共振。
+interpretation: UP把当日缩量格局定性为『冲高必回落』，给出两种应对取向：不参与（睡觉玩游戏）或寻找共振方向。属于对当日量能环境的操作定性。
+confidence: medium
+status: active
+intensity: medium
+supersedes: []
+contradicts: []
+supplements: ["claim-20261009-001-g"]
+last_discovered: 2026-10-16
+links: []
+topic: 缩量环境下的操作取向
+stance: market-regime
+related_stocks: []
+tags:
   - 成交量
   - 冲高回落
   - 共振
   - 操作取向
-  school: qing
+school: qing
 
-  direction:
-    value: bearish
-    basis_kind: index
-    basis_code: sh000300
-    rationale: 量能不足预期冲高回落，建议不参与追高，偏空
-    annotated_at: 2026-10-24
-    annotator: m3-direction-v1
-  outcome:
-    result: hit
-    evaluated_at: 2026-10-24
-    window_days: 5
-    basis_code: sh000300
-    t0_date: 2026-10-16
-    t5_date: 2026-10-23
-    t0_close: 4170.61
-    t5_close: 4105.33
-    fwd_return_pct: -1.57
+direction:
+value: bearish
+basis_kind: index
+basis_code: sh000300
+rationale: 量能不足预期冲高回落，建议不参与追高，偏空
+annotated_at: 2026-10-24
+annotator: m3-direction-v1
+outcome:
+result: hit
+evaluated_at: 2026-10-24
+window_days: 5
+basis_code: sh000300
+t0_date: 2026-10-16
+t5_date: 2026-10-23
+t0_close: 4170.61
+t5_close: 4105.33
+fwd_return_pct: -1.57

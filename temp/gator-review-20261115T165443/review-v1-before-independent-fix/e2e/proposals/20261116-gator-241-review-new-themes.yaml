@@ -1,0 +1,32 @@
+proposal_id: 20261116-gator-241-review-new-themes
+school: gator
+status: applied
+source_report: reports/gator-pattern-evolution-20261115.md
+generated_at: '2026-11-16T00:06:23+08:00'
+approved_by: test-only
+approved_at: '2026-11-16T00:08:02+08:00'
+decisions:
+- action: new_theme
+  claim_ids:
+  - claim-20261106-011
+  - claim-20261109-001
+  rationale: 跨日期汇总后仅保留分时与更高周期确认边界；ch10已覆盖泛化追涨杀跌，本主题不扩展为机械反向交易。
+  candidate_pattern:
+    slug: rebound-intraday-trend-confirmation
+    name: 反弹期分时强势与趋势确认边界
+    description: 反弹行情中，仅因分时走强而追涨，容易在随后回落中受损；分时强势不单独构成趋势持续确认。应独立复盘、减少外部噪音，避免大涨追高、大跌割肉的反复循环。
+    trigger: 普涨反弹或分时快速走强，但反弹持续性尚未得到更高周期确认时
+    steps:
+    - 独立复盘并核对市场实际表现，不只凭外部评论或分时一时走强追涨
+    - 结合更高周期与既定趋势规则评估反弹持续性；日K、缺口收复等具体确认条件仍待验证
+    - 避免在大涨后追高、回落后恐慌割肉的反复循环
+    thresholds:
+    - 分时走强本身不构成趋势确认或追涨阈值；原文未量化大涨、大跌、反弹阶段及日K/缺口确认条件
+    table_rules: []
+    falsification:
+    - 若跨日期证据显示分时走强可独立稳定确认反弹持续，或该纪律不能减少追涨杀跌的反复损失，则限定或重估本规则
+    computable: false
+    core: false
+    validation: {}
+applied_at: '2026-11-16T00:10:22+08:00'
+applied_pattern_version: 1.7-draft

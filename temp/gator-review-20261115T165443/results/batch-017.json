@@ -1,0 +1,346 @@
+{
+  "batch_id": "batch-017",
+  "reviews": [
+    {
+      "claim_id": "claim-20261023-007-a",
+      "decision": "observing",
+      "pattern_id": "gator-ch56-2026-10-16-10-22",
+      "rationale": "完整 pattern 已包含上证50ETF护盘主战场及捡便宜窗口，原文也确有护盘、安全垫和杠杆仓位内容；但 claim.evidence_quote 把两处非连续原文拼接并省略实质内容，未通过引文核验，不能按原建议直接 reinforce。",
+      "evidence_quote": "本轮看多做多的主要逻辑是护盘，那么安全垫最高的指数是上证50。不能一味图弹性，要考虑安全垫，特别是带杠杆的东西，极端行情下，仓位不能太重。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需先将证据修正为可核验的连续原文，再复核其是否仅强化既有上证50护盘规则；当前不作规则证据写回。",
+      "source_verified": false,
+      "source_issue": "claim.evidence_quote 将 raw 第66—136行中相隔较远的两处文字拼接，并把‘上证50，因为科技最少……’改为‘上证50。’；中间省略了原因、指数比较和股指期货风险等内容，超出空白、标点或格式差异。",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261023-008-a",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第270行逐字支持右侧等待完整信号或先做后撤、左侧坚定而右侧灵活，属于可复用的执行纪律，而非单日行情描述；但只有单一来源日期，且退出条件未具体化，保留新主题观察。",
+      "evidence_quote": "右侧选手，要嘛等信号完整，多看几天，要嘛先做再说，不行就撤。做左侧要坚定，做右侧要灵活，要区分开。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-23单一来源日期；‘不行就撤’尚未给出可复核的失效或退出条件，需要跨日期同主题证据补充。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "left-right-execution-discipline",
+      "theme_name": "左右侧交易执行纪律",
+      "candidate_pattern": {
+        "slug": "left-right-execution-discipline",
+        "name": "左右侧交易执行纪律",
+        "description": "区分左侧已建仓后的持有纪律与右侧信号确认后的灵活执行：右侧可等待信号完整，也可先执行并在走势不成立时退出；左侧要坚定、右侧要灵活，二者不可混用。",
+        "trigger": [
+          "IF 采用右侧交易 THEN 等信号完整、多观察几天，或先执行并在走势不成立时退出",
+          "IF 采用左侧交易且已经建仓 THEN 保持左侧交易的坚定纪律，不与右侧灵活退出混用"
+        ],
+        "steps": [
+          "先区分当前仓位属于左侧还是右侧",
+          "右侧在等待完整信号与先做后撤之间选择",
+          "左侧保持坚定，右侧保持灵活"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261023-009-a",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 第295行只是对2026-10-23市场拐点、做多方向和右侧信号形成状态的总结，没有给出可跨日复用的触发条件、执行步骤或失效条件，维持 irrelevant。",
+      "evidence_quote": "总结：市场拐点出现，看多做多，右侧信号正在形成。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261023-010-a",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第283行不仅支持美债收益率下行与内资机构风险偏好回升的传导关系，还明确不能只看美股涨跌判断A股联动，具备一般观察规则雏形；但当前只有单日单句证据，指标口径不足。",
+      "evidence_quote": "重点是看美债收益率，继续下行，内资机构的风险偏好就越容易回升。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-23单一来源日期；未定义美债期限、‘继续下行’的观察窗口及内资风险偏好的度量指标，需要跨日期证据验证该传导关系。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "us-treasury-yield-domestic-risk-appetite",
+      "theme_name": "美债收益率与内资风险偏好传导",
+      "candidate_pattern": {
+        "slug": "us-treasury-yield-domestic-risk-appetite",
+        "name": "美债收益率与内资风险偏好传导",
+        "description": "观察海外约束时，不只根据美股涨跌推断A股联动，而关注美债收益率方向与内资机构风险偏好的传导。",
+        "trigger": [
+          "IF 美债收益率继续下行 THEN 内资机构风险偏好更容易回升"
+        ],
+        "steps": [
+          "区分美股下跌与美债收益率变化两类海外信号",
+          "持续跟踪美债收益率方向",
+          "再观察内资机构风险偏好是否回升"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261026-016",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第34行确有上涨后开盘下挫与基民继续赎回的机制判断，claim 仅省去一次重复的 ASR 问句，核心引文可核；该机制有复用价值，但单日案例不能证明所有类似下挫均由赎回造成，故保留观察而非直接新增规则。",
+      "evidence_quote": "开盘就瀑布，是什么？是基民赎回。也就是说周五的上涨，你看创业板涨了四个点，依然没有，对吧？啊，让他们停止割肉，啊，还是想割，对吧？啊，还是要赎回。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-26单一来源日期；缺少独立赎回数据及对其他开盘下挫原因的排除，需要跨日期案例确认适用边界，不能把‘开盘瀑布’无条件等同于基民赎回。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "fund-redemption-opening-selloff",
+      "theme_name": "基民赎回与开盘下挫识别",
+      "candidate_pattern": {
+        "slug": "fund-redemption-opening-selloff",
+        "name": "基民赎回与开盘下挫识别",
+        "description": "上涨后开盘快速下挫可能来自基民继续赎回，需先识别赎回压力，不能仅凭开盘下挫判定指数或行情转弱。",
+        "trigger": [
+          "IF 上涨后开盘快速下挫 THEN 检查基民是否仍在割肉赎回，再判断下挫性质"
+        ],
+        "steps": [
+          "观察开盘下挫与基民赎回是否同时出现",
+          "区分赎回造成的开盘抛压与市场自身弱势",
+          "不因单日下挫直接推断行情结束"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261026-017",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第34行完整支持用微盘股观察剔除基民扰动后的市场情绪，并把约一个点的上下震荡作为大涨后正常分歧示例；这是指标与经验阈值的新主题，但口径尚需验证。",
+      "evidence_quote": "那怎么看市场的真实情绪呢？啊，难道又是KTV到ICU吗？去看没有基民的那些东西，啊，比如说衡量市场情绪的一个东西就是微盘股。啊，这个才是一个正常的大涨后的一个分歧的幅度，啊，就一一个点左右这样，对吧？啊，上上下下来回震荡。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-26单一来源日期；‘一个点左右’未明确是涨跌幅还是振幅，‘没有基民’的可复制标的范围也未界定，需要跨日期同主题证据。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "microcap-sentiment-divergence",
+      "theme_name": "微盘股真实情绪与分歧幅度",
+      "candidate_pattern": {
+        "slug": "microcap-sentiment-divergence",
+        "name": "微盘股真实情绪与分歧幅度",
+        "description": "大涨后判断市场真实情绪时，可观察受基民赎回扰动较小的微盘股，避免把赎回造成的下挫直接等同于全市场情绪恶化。",
+        "trigger": [
+          "IF 大涨后需要排除基民赎回扰动并判断真实情绪 THEN 观察微盘股的分歧表现"
+        ],
+        "steps": [
+          "先识别基民赎回对相关指数的扰动",
+          "转而观察微盘股的上下震荡幅度",
+          "把约一个点的当日经验表现与异常分歧区分"
+        ],
+        "thresholds": [
+          "大涨后微盘股上下震荡约1个点，被原文作为正常分歧的当日经验参考，尚非通用阈值"
+        ],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261026-018",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 第34行对应内容只解释周五两融减少的当日原因：上午杀跌清出融资客，下午买入不足以抵消割出数量；没有提出独立、可复用的两融确认规则，维持 irrelevant。",
+      "evidence_quote": "另外一个就是融，两融，啊，大家看到周五的话是在减少的。因为周五上午那个大幅杀跌是杀了很多融资客、杠杆哥出去的。啊，然后下午又回升了，也就是说周五买的数量并没有上午割的数量那么多，啊，所以大家看这个两融还是没有回升。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261026-020",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第34行完整支持右侧交易牺牲前段空间以换取较高确定性，以及反弹行情可能使可交易时段较短的权衡，属于一般方法论；但确定性和短暂程度均只有单日讲解，保留新主题观察。",
+      "evidence_quote": "你说做右侧的难点在于什么呢？哎，你要牺牲一部分的空间，对吧？从这儿涨到这儿，如果你做右侧你基本上就不进了。啊，等到这个两融持续回升了，哎，你才回来，这是做右侧。右侧的好处就是什么嘞？确定性高，对吧？啊，干进去基本上容易吃单边上涨，啊，比如八月初，啊，干进去容易吃个单边上涨。不好的点在于就可能比较短暂，对吧？",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-26单一来源日期；历史例子仍属于同一来源，‘确定性高’缺统计验证，‘短暂’也没有时间阈值，需跨日期证据并避免把两融回升误作所有右侧交易的必要信号。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "right-side-certainty-space-tradeoff",
+      "theme_name": "右侧交易确定性与涨幅空间权衡",
+      "candidate_pattern": {
+        "slug": "right-side-certainty-space-tradeoff",
+        "name": "右侧交易确定性与涨幅空间权衡",
+        "description": "右侧确认后入场以牺牲底部至确认段的前段涨幅换取较高趋势确定性；若行情仅为反弹，确认后的可交易时段可能较短。",
+        "trigger": [
+          "IF 采用右侧确认后入场 THEN 接受牺牲前段涨幅空间以换取较高确定性",
+          "IF 行情仅为反弹 THEN 右侧确认后的可交易时段可能较短"
+        ],
+        "steps": [
+          "区分底部左侧与右侧确认后的入场位置",
+          "评估放弃前段空间所能换取的趋势确定性",
+          "对反弹行情预设持续时间可能较短的预期"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261026-021",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "原文主体是对2026-10-26当前反弹的定性及2022年、2015年历史类比，不构成独立通用规则，原 new_theme 建议不成立；同时 claim 引文存在非格式性缺字，按要求不能直接关闭，转为 observing。",
+      "evidence_quote": "这个可能就针于。杠杆多的品种，哎，说白了就是科技。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需先将引文更正并核验为 raw 的‘这个可能就针对于’，再重新判断；当前内容主要是单日反弹定性和历史类比，不应直接生成新主题。",
+      "source_verified": false,
+      "source_issue": "claim.evidence_quote 写作‘这个可能就针于’，raw 第34行实际为‘这个可能就针对于’；缺少‘对’字，不属于空白、标点或明显 ASR 格式差异。",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261026-022",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第35行完整支持基民割仓由其他资金承接、放量以及高低点筹码交换的解释，能形成底部资金面观察规则；但‘放量就是好事情’必须受底部与承接语境约束，单日证据不足以直接入库。",
+      "evidence_quote": "你说基民割了需要慌吗？也不需要慌呀。割出来的资金有其他资金来承接，对吧？有放量就是好事情。底部底部就是把筹码完成充分交换，对吧？高点的时候基民冲进来，接走了大资金的筹码。低点的时候，对吧？就是基民把筹码交出来，然后大资金进来收基民的筹码。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-26单一来源日期；底部区域、放量和资金承接均缺少可复核口径，需要跨日期证据，且不得把‘放量就是好事’脱离底部承接语境普遍化。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "bottom-chip-exchange-volume",
+      "theme_name": "底部放量与筹码交换",
+      "candidate_pattern": {
+        "slug": "bottom-chip-exchange-volume",
+        "name": "底部放量与筹码交换",
+        "description": "在底部语境中，基民赎回若有其他资金承接并伴随放量，可理解为筹码充分交换，而非单独作为恐慌卖出信号。",
+        "trigger": [
+          "IF 底部区域基民割肉且有其他资金承接并放量 THEN 按筹码交换观察，不仅因赎回而恐慌"
+        ],
+        "steps": [
+          "区分高点基民接走大资金筹码与低点大资金承接基民筹码",
+          "结合放量和承接判断底部筹码交换",
+          "不把脱离底部与承接语境的放量一律视为利好"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261026-023",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第35行支持不要二极管式只看科技、应扩展复盘非科技方向的一般纪律；白酒和近一个月体验只是当日举例，尚不足以形成板块选择或轮动规则，故只保留观察主题。",
+      "evidence_quote": "市场就是说，市场不一定对科技去魅，但是大家要对科技去魅。就是说不要二极管，觉得除了科技就没有看的。能看的东西太多了太多了，大家挨着去看。你是不是觉得白酒都眉清目秀的，对吧？啊，多复盘多复盘，对吧？你说这一个月你在白酒里面玩着，啊，其实也挺happy的。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-26单一来源日期；除避免单一科技视角外，没有给出非科技方向的可复用筛选条件，白酒例子不能上升为固定推荐，需要跨日期证据。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "avoid-tech-binary-review",
+      "theme_name": "避免科技二极管与扩展复盘范围",
+      "candidate_pattern": {
+        "slug": "avoid-tech-binary-review",
+        "name": "避免科技二极管与扩展复盘范围",
+        "description": "复盘范围不应二极管式局限于科技；即使科技仍可能反弹，也应扩展查看非科技方向，白酒仅为原文的当日举例。",
+        "trigger": [
+          "IF 复盘范围只剩科技或认为除科技外无可看标的 THEN 扩展复盘到其他非科技方向"
+        ],
+        "steps": [
+          "检查是否对科技形成二极管依赖",
+          "逐一复盘非科技方向",
+          "把白酒等当日例子与可复用筛选规则区分"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261026-024",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第35行提出情绪加速阶段可跟随多数人做趋势、非该阶段不因众人死磕科技而跟风，并区分科技反弹与领涨主力；完整 ch09 pattern 仅规定进攻或防御板块领涨与资金情绪的关系，未覆盖从众边界，不能据‘反弹非主力’直接 refine 其领涨触发器。",
+      "evidence_quote": "就是大家不要怎么呢？就是说在那种无脑狂欢的时候呀，啊，扶摇直上的时候呀，我们可以跟大多数人站在一起，做趋势嘛，做情绪趋势的力量。但是现在不是那个阶段的时候，就不要和大多数人站在一起，对吧？现在大多数人还在死磕科技。就是我们要看科技，科技后面也确实会有反弹，但是不见得是主力军的。这个大家要分清楚，啊，分清楚。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "原 ch09 关联不足以支持 refine，应先按独立主题观察；仅有2026-10-26单一来源日期，‘无脑狂欢、扶摇直上’的识别指标及‘主力军’判定标准均未量化，需要跨日期证据。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "crowd-following-trend-phase",
+      "theme_name": "情绪趋势阶段与从众边界",
+      "candidate_pattern": {
+        "slug": "crowd-following-trend-phase",
+        "name": "情绪趋势阶段与从众边界",
+        "description": "是否在趋势中跟随多数人取决于情绪阶段：无脑狂欢、扶摇直上时可顺势；非该阶段不能把多数人集中科技或科技反弹直接视为主线确认。",
+        "trigger": [
+          "IF 无脑狂欢且扶摇直上 THEN 可跟随多数人做情绪趋势",
+          "IF 当前不属于无脑狂欢、扶摇直上阶段 THEN 不仅因多数人集中科技或科技反弹而跟风"
+        ],
+        "steps": [
+          "先判定是否处于情绪趋势加速阶段",
+          "再决定跟随多数人还是保持独立观察",
+          "区分科技反弹与科技成为领涨主力"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    }
+  ]
+}

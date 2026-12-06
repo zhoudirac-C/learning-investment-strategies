@@ -1,0 +1,485 @@
+{
+  "frozen_snapshot": "temp/gator-review-20261115T165443/pending-snapshot.json",
+  "original_pending": 241,
+  "already_applied": [
+    "claim-20261026-019",
+    "claim-20261113-005"
+  ],
+  "to_review": 239,
+  "pattern_version": "1.4-draft",
+  "batches": [
+    {
+      "batch_id": "batch-001",
+      "input": "temp/gator-review-20261115T165443/batches/batch-001.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-001.json",
+      "claim_ids": [
+        "claim-20261020-004-a",
+        "claim-20261020-005-a",
+        "claim-20261020-005-b",
+        "claim-20261020-005-c",
+        "claim-20261020-005-d",
+        "claim-20261020-005-e",
+        "claim-20261020-005-f",
+        "claim-20261020-005-g",
+        "claim-20261020-005-h",
+        "claim-20261020-005-i",
+        "claim-20261020-005-j",
+        "claim-20261020-005-k"
+      ],
+      "raw_paths": [
+        "sources/original/bilibili/2026-10-20-1441-转发-如果大家还是没看懂，认为护盘护不起来。不明白为什么这儿拉一拉.md",
+        "sources/original/bilibili/2026-10-20-2326-视频-【右侧行情要看融资余额】 -.md"
+      ]
+    },
+    {
+      "batch_id": "batch-002",
+      "input": "temp/gator-review-20261115T165443/batches/batch-002.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-002.json",
+      "claim_ids": [
+        "claim-20261022-004-a",
+        "claim-20261022-004-b",
+        "claim-20261022-004-c",
+        "claim-20261022-004-d",
+        "claim-20261022-004-e",
+        "claim-20261022-004-f",
+        "claim-20261022-004-g",
+        "claim-20261104-007",
+        "claim-20261104-008",
+        "claim-20261104-009",
+        "claim-20261104-010",
+        "claim-20261104-011"
+      ],
+      "raw_paths": [
+        "sources/original/bilibili/2026-10-22-1122-视频-基金赎回杀恐慌，好东西不用怕 -.md",
+        "sources/original/bilibili/2026-11-04-2007-视频-【认识高股息】 -.md",
+        "sources/original/bilibili/2026-11-04-2007-视频-【认识高股息】 -_1.md"
+      ]
+    },
+    {
+      "batch_id": "batch-003",
+      "input": "temp/gator-review-20261115T165443/batches/batch-003.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-003.json",
+      "claim_ids": [
+        "claim-20261104-012",
+        "claim-20261104-013",
+        "claim-20261104-014",
+        "claim-20261104-015",
+        "claim-20261104-016",
+        "claim-20261106-001",
+        "claim-20261106-002",
+        "claim-20261106-003",
+        "claim-20261106-004",
+        "claim-20261109-008",
+        "claim-20261109-009",
+        "claim-20261109-010"
+      ],
+      "raw_paths": [
+        "sources/original/bilibili/2026-11-04-2007-视频-【认识高股息】 -_1.md",
+        "sources/original/bilibili/2026-11-06-0843-视频-美股大跌的危与机 -.md",
+        "sources/original/bilibili/2026-11-09-1957-视频-【高股息的安全垫】 -.md"
+      ]
+    },
+    {
+      "batch_id": "batch-004",
+      "input": "temp/gator-review-20261115T165443/batches/batch-004.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-004.json",
+      "claim_ids": [
+        "claim-20261109-011",
+        "claim-20261109-012",
+        "claim-20261109-013",
+        "claim-20261109-014",
+        "claim-20261109-015",
+        "claim-20261109-016",
+        "claim-20261111-011",
+        "claim-20261111-012",
+        "claim-20261111-013",
+        "claim-20261111-014",
+        "claim-20261111-015",
+        "claim-20261111-016"
+      ],
+      "raw_paths": [
+        "sources/original/bilibili/2026-11-09-1957-视频-【高股息的安全垫】 -.md",
+        "sources/original/bilibili/2026-11-11-0927-视频-美联储加息影响 -.md"
+      ]
+    },
+    {
+      "batch_id": "batch-005",
+      "input": "temp/gator-review-20261115T165443/batches/batch-005.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-005.json",
+      "claim_ids": [
+        "claim-20261111-017",
+        "claim-20261111-018",
+        "claim-20261015-002-a",
+        "claim-20261015-002-b",
+        "claim-20261015-002-c",
+        "claim-20261015-002-d",
+        "claim-20261015-002-e",
+        "claim-20261015-002-f",
+        "claim-20261015-002-g",
+        "claim-20261015-002-h",
+        "claim-20261015-002-i",
+        "claim-20261015-002-j"
+      ],
+      "raw_paths": [
+        "sources/original/bilibili/2026-11-11-0927-视频-美联储加息影响 -.md",
+        "sources/original/wechat/2026-10-15-股市：放粮了，三日内涨（2026.10.15）.md"
+      ]
+    },
+    {
+      "batch_id": "batch-006",
+      "input": "temp/gator-review-20261115T165443/batches/batch-006.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-006.json",
+      "claim_ids": [
+        "claim-20261015-002-k",
+        "claim-20261016-005-a",
+        "claim-20261016-005-b",
+        "claim-20261016-005-c",
+        "claim-20261016-005-d",
+        "claim-20261016-004-a",
+        "claim-20261016-004-b",
+        "claim-20261016-004-c",
+        "claim-20261016-004-e",
+        "claim-20261016-004-f",
+        "claim-20261016-004-g",
+        "claim-20261019-004-a"
+      ],
+      "raw_paths": [
+        "sources/original/wechat/2026-10-15-股市：放粮了，三日内涨（2026.10.15）.md",
+        "sources/original/wechat/2026-10-16-10.16再小利好也是利好！.md",
+        "sources/original/wechat/2026-10-16-股市：按照流程上涨（2026.10.16）.md",
+        "sources/original/wechat/2026-10-19-10.19周末消息汇总.md"
+      ]
+    },
+    {
+      "batch_id": "batch-007",
+      "input": "temp/gator-review-20261115T165443/batches/batch-007.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-007.json",
+      "claim_ids": [
+        "claim-20261019-004-b",
+        "claim-20261019-004-c",
+        "claim-20261019-003-a",
+        "claim-20261019-003-b",
+        "claim-20261019-003-c",
+        "claim-20261019-003-d",
+        "claim-20261019-003-e",
+        "claim-20261019-003-f",
+        "claim-20261019-003-g",
+        "claim-20261019-003-h",
+        "claim-20261019-003-i",
+        "claim-20261019-003-j"
+      ],
+      "raw_paths": [
+        "sources/original/wechat/2026-10-19-10.19周末消息汇总.md",
+        "sources/original/wechat/2026-10-19-股市：右侧信号有哪些？（2026.10.19）.md"
+      ]
+    },
+    {
+      "batch_id": "batch-008",
+      "input": "temp/gator-review-20261115T165443/batches/batch-008.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-008.json",
+      "claim_ids": [
+        "claim-20261020-007-a",
+        "claim-20261020-007-b",
+        "claim-20261020-007-c",
+        "claim-20261020-007-d",
+        "claim-20261020-007-e",
+        "claim-20261020-007-f",
+        "claim-20261020-006-a",
+        "claim-20261020-006-b",
+        "claim-20261020-006-c",
+        "claim-20261020-006-d",
+        "claim-20261020-006-e",
+        "claim-20261021-009-a"
+      ],
+      "raw_paths": [
+        "sources/original/wechat/2026-10-20-10.20利好如大雨般落下.md",
+        "sources/original/wechat/2026-10-20-股市：还悲观的可考虑销户（2026.10.20）.md",
+        "sources/original/wechat/2026-10-21-10.21最有希望的一天。.md"
+      ]
+    },
+    {
+      "batch_id": "batch-009",
+      "input": "temp/gator-review-20261115T165443/batches/batch-009.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-009.json",
+      "claim_ids": [
+        "claim-20261021-009-b",
+        "claim-20261021-009-c",
+        "claim-20261021-008-b",
+        "claim-20261022-005-a",
+        "claim-20261022-005-b",
+        "claim-20261022-005-c",
+        "claim-20261022-005-d",
+        "claim-20261022-005-e",
+        "claim-20261022-005-f",
+        "claim-20261022-006-a",
+        "claim-20261022-006-b",
+        "claim-20261022-006-c"
+      ],
+      "raw_paths": [
+        "sources/original/wechat/2026-10-21-10.21最有希望的一天。.md",
+        "sources/original/wechat/2026-10-21-股市：一收一放，滴灌（2026.10.21）.md",
+        "sources/original/wechat/2026-10-22-10.22空头藏不住了！.md",
+        "sources/original/wechat/2026-10-22-股市：绝望出拐点（2026.10.22）.md"
+      ]
+    },
+    {
+      "batch_id": "batch-010",
+      "input": "temp/gator-review-20261115T165443/batches/batch-010.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-010.json",
+      "claim_ids": [
+        "claim-20261022-006-d",
+        "claim-20261022-006-e",
+        "claim-20261104-001",
+        "claim-20261104-002",
+        "claim-20261104-003",
+        "claim-20261104-004",
+        "claim-20261104-005",
+        "claim-20261104-006",
+        "claim-20261105-001",
+        "claim-20261105-002",
+        "claim-20261105-003",
+        "claim-20261105-004"
+      ],
+      "raw_paths": [
+        "sources/original/wechat/2026-10-22-股市：绝望出拐点（2026.10.22）.md",
+        "sources/original/wechat/2026-11-04-股市：尊重龙哥，尊重市场（2026.11.4）.md",
+        "sources/original/wechat/2026-11-05-股市：放量缩量，走走停停（2026.11.5）.md"
+      ]
+    },
+    {
+      "batch_id": "batch-011",
+      "input": "temp/gator-review-20261115T165443/batches/batch-011.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-011.json",
+      "claim_ids": [
+        "claim-20261105-005",
+        "claim-20261106-005",
+        "claim-20261106-006",
+        "claim-20261106-007",
+        "claim-20261106-008",
+        "claim-20261106-009",
+        "claim-20261106-010",
+        "claim-20261106-011",
+        "claim-20261106-012",
+        "claim-20261109-001",
+        "claim-20261109-002",
+        "claim-20261109-003"
+      ],
+      "raw_paths": [
+        "sources/original/wechat/2026-11-05-股市：放量缩量，走走停停（2026.11.5）.md",
+        "sources/original/wechat/2026-11-06-股市：美股大跌，别自己吓自己（2026.11.6）.md",
+        "sources/original/wechat/2026-11-09-股市：少看分时，先填坑（2026.11.9）.md"
+      ]
+    },
+    {
+      "batch_id": "batch-012",
+      "input": "temp/gator-review-20261115T165443/batches/batch-012.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-012.json",
+      "claim_ids": [
+        "claim-20261109-004",
+        "claim-20261109-005",
+        "claim-20261109-006",
+        "claim-20261109-007",
+        "claim-20261110-001",
+        "claim-20261110-002",
+        "claim-20261110-003",
+        "claim-20261110-004",
+        "claim-20261110-005",
+        "claim-20261110-006",
+        "claim-20261110-007",
+        "claim-20261111-001"
+      ],
+      "raw_paths": [
+        "sources/original/wechat/2026-11-09-股市：少看分时，先填坑（2026.11.9）.md",
+        "sources/original/wechat/2026-11-10-股市：坐轿子，起起伏伏（2026.11.10）.md",
+        "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md"
+      ]
+    },
+    {
+      "batch_id": "batch-013",
+      "input": "temp/gator-review-20261115T165443/batches/batch-013.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-013.json",
+      "claim_ids": [
+        "claim-20261111-002",
+        "claim-20261111-003",
+        "claim-20261111-004",
+        "claim-20261111-005",
+        "claim-20261111-006",
+        "claim-20261111-007",
+        "claim-20261111-008",
+        "claim-20261111-009",
+        "claim-20261111-010",
+        "claim-20261112-001",
+        "claim-20261112-002",
+        "claim-20261112-003"
+      ],
+      "raw_paths": [
+        "sources/original/wechat/2026-11-11-股市：继续坐轿子（2026.11.11）.md",
+        "sources/original/wechat/2026-11-12-股市：网上又不笑了，好事（2026.11.12）.md"
+      ]
+    },
+    {
+      "batch_id": "batch-014",
+      "input": "temp/gator-review-20261115T165443/batches/batch-014.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-014.json",
+      "claim_ids": [
+        "claim-20261112-004",
+        "claim-20261112-005",
+        "claim-20261112-006",
+        "claim-20261112-007",
+        "claim-20261112-008",
+        "claim-20261112-009",
+        "claim-20261113-002",
+        "claim-20261020-001",
+        "claim-20261020-002",
+        "claim-20261020-003",
+        "claim-20261020-004",
+        "claim-20261020-005"
+      ],
+      "raw_paths": [
+        "sources/original/wechat/2026-11-12-股市：网上又不笑了，好事（2026.11.12）.md",
+        "sources/original/wechat/2026-11-13-股市：同样的套路，但管用（2026.11.13）.md",
+        "sources/raw/财经/2026-10-20-鳄鱼派-视频-右侧行情要看融资余额.md"
+      ]
+    },
+    {
+      "batch_id": "batch-015",
+      "input": "temp/gator-review-20261115T165443/batches/batch-015.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-015.json",
+      "claim_ids": [
+        "claim-20261020-008",
+        "claim-20261020-009",
+        "claim-20261020-010",
+        "claim-20261020-011",
+        "claim-20261020-012",
+        "claim-20261020-013",
+        "claim-20261022-001",
+        "claim-20261022-002",
+        "claim-20261022-003",
+        "claim-20261022-004",
+        "claim-20261022-006",
+        "claim-20261022-007"
+      ],
+      "raw_paths": [
+        "sources/raw/财经/2026-10-20-鳄鱼派-视频-右侧行情要看融资余额.md",
+        "sources/raw/财经/2026-10-20-鳄鱼派-转发-如果大家还是没看懂.md",
+        "sources/raw/财经/2026-10-22-鳄鱼派-视频-基金赎回杀恐慌.md"
+      ]
+    },
+    {
+      "batch_id": "batch-016",
+      "input": "temp/gator-review-20261115T165443/batches/batch-016.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-016.json",
+      "claim_ids": [
+        "claim-20261022-008",
+        "claim-20261022-009",
+        "claim-20261022-010",
+        "claim-20261022-011",
+        "claim-20261022-012",
+        "claim-20261022-013",
+        "claim-20261022-014",
+        "claim-20261022-015",
+        "claim-20261022-016",
+        "claim-20261022-017",
+        "claim-20261022-018",
+        "claim-20261023-006-a"
+      ],
+      "raw_paths": [
+        "sources/raw/财经/2026-10-22-鳄鱼派-视频-基金赎回杀恐慌.md",
+        "sources/raw/财经/2026-10-22-鳄鱼派-视频-急跌后见底信号.md",
+        "sources/raw/财经/2026-10-23-公众号-股市-阶段胜利-下一步重点.md"
+      ]
+    },
+    {
+      "batch_id": "batch-017",
+      "input": "temp/gator-review-20261115T165443/batches/batch-017.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-017.json",
+      "claim_ids": [
+        "claim-20261023-007-a",
+        "claim-20261023-008-a",
+        "claim-20261023-009-a",
+        "claim-20261023-010-a",
+        "claim-20261026-016",
+        "claim-20261026-017",
+        "claim-20261026-018",
+        "claim-20261026-020",
+        "claim-20261026-021",
+        "claim-20261026-022",
+        "claim-20261026-023",
+        "claim-20261026-024"
+      ],
+      "raw_paths": [
+        "sources/raw/财经/2026-10-23-公众号-股市-阶段胜利-下一步重点.md",
+        "sources/raw/财经/2026-10-26-视频-大涨后的分歧-不用怕.md"
+      ]
+    },
+    {
+      "batch_id": "batch-018",
+      "input": "temp/gator-review-20261115T165443/batches/batch-018.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-018.json",
+      "claim_ids": [
+        "claim-20261027-024",
+        "claim-20261027-025",
+        "claim-20261027-026",
+        "claim-20261027-027",
+        "claim-20261027-028",
+        "claim-20261027-029",
+        "claim-20261027-030",
+        "claim-20261027-031",
+        "claim-20261027-032",
+        "claim-20261027-014",
+        "claim-20261027-015",
+        "claim-20261027-016"
+      ],
+      "raw_paths": [
+        "sources/raw/财经/2026-10-27-公众号-葫芦里卖的两种药.md",
+        "sources/raw/财经/2026-10-27-视频-做反弹需量力而行.md"
+      ]
+    },
+    {
+      "batch_id": "batch-019",
+      "input": "temp/gator-review-20261115T165443/batches/batch-019.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-019.json",
+      "claim_ids": [
+        "claim-20261027-017",
+        "claim-20261027-018",
+        "claim-20261027-019",
+        "claim-20261027-020",
+        "claim-20261027-021",
+        "claim-20261027-022",
+        "claim-20261027-023",
+        "claim-20261028-001",
+        "claim-20261028-002",
+        "claim-20261028-003",
+        "claim-20261029-027",
+        "claim-20261029-028"
+      ],
+      "raw_paths": [
+        "sources/raw/财经/2026-10-27-视频-做反弹需量力而行.md",
+        "sources/raw/财经/2026-10-28-鳄鱼派-图片-盘面很明了.md",
+        "sources/raw/财经/2026-10-29-1016-转发-鳄鱼派-献祭凤雏与水火戏码.md"
+      ]
+    },
+    {
+      "batch_id": "batch-020",
+      "input": "temp/gator-review-20261115T165443/batches/batch-020.json",
+      "output": "temp/gator-review-20261115T165443/results/batch-020.json",
+      "claim_ids": [
+        "claim-20261102-001",
+        "claim-20261102-002",
+        "claim-20261102-003",
+        "claim-20261102-004",
+        "claim-20261102-005",
+        "claim-20261102-006",
+        "claim-20261103-001",
+        "claim-20261103-002",
+        "claim-20261103-003",
+        "claim-20261103-004",
+        "claim-20261103-005"
+      ],
+      "raw_paths": [
+        "sources/raw/财经/2026-11-02-公众号-耐心等连阳.md",
+        "sources/raw/财经/2026-11-03-公众号-救市不救赌徒.md"
+      ]
+    }
+  ]
+}

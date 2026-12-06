@@ -1,0 +1,295 @@
+{
+  "batch_id": "batch-015",
+  "reviews": [
+    {
+      "claim_id": "claim-20261020-008",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 第41行“目前来看”明确是对当时护盘能否持续的即时判断，未给出可跨行情复用的触发条件、操作步骤或失效条件；句末句号与 raw 逗号仅为标点差异。",
+      "evidence_quote": "护不护得住啊？目前来看是能护住的啊",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261020-009",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第24行以“一直指东→大家都知道要拉什么→924后没得走”解释单向一致预期的风险，并要求接受偶尔反向轮动；这是可复用的护盘机制而非单纯当日涨跌，但本批仅有2026-10-20一个来源日期，不能直接新增主题。",
+      "evidence_quote": "如果一直指东，人们都知道要拿拉某个东西了，那还得了",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-20单日期证据；需其他日期确认“偶尔往西”适用的护盘阶段、轮动识别信号及失效条件。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "support-rotation-crowding",
+      "theme_name": "护盘方向轮动与单向拥挤",
+      "candidate_pattern": {
+        "slug": "support-rotation-crowding",
+        "name": "护盘方向轮动与单向拥挤",
+        "description": "护盘资金在权重、小票等方向之间轮动，以避免市场形成单向一致预期和拥挤；单一方向拉升或回调本身不等于护盘失效。",
+        "trigger": [
+          "护盘资金在权重、小票等方向之间切换",
+          "市场把某一方向的拉升或回调解读为护盘将沿单一路径持续或已经失效"
+        ],
+        "steps": [
+          "识别护盘资金是否在权重、小票等方向之间轮动",
+          "只拉权重而小票未跟随时，区分指数表现与市场情绪",
+          "拉小票伴随权重回调时，不据此单独判定护盘失败",
+          "避免将持续单向拉升视为可无限延续的路径"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261020-010",
+      "decision": "reinforce",
+      "pattern_id": "gator-ch39-herd-collapse-bull-end",
+      "rationale": "raw 第24行将924后“没得走了”归因于“人们都朝东走”，直接对应 target_pattern 既有“板块抱团到独食→增量枯竭”规则，仅提供同机制的历史例证，没有增加新的期限、阈值或退出条件。",
+      "evidence_quote": "924怎么来的？就是人们都朝东走了，然后就没得走了",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261020-011",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第24行先给出一般情形“拉权重而不拉小票，情绪不好起来”，说明护盘方向与市场情绪的联动，不是单报当日情绪；但它只描述现象，尚缺情绪量化指标和跨日期验证，原 irrelevant 应纠正为 observing。",
+      "evidence_quote": "拉权重的时候，人们觉得不拉小票，情绪不好起来",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-20单日期证据；“情绪不好起来”未给出可观测指标，需后续日期确认该联动是否稳定及其与护盘轮动的关系。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "support-rotation-crowding",
+      "theme_name": "护盘方向轮动与单向拥挤",
+      "candidate_pattern": {
+        "slug": "support-rotation-crowding",
+        "name": "护盘方向轮动与单向拥挤",
+        "description": "护盘资金在权重、小票等方向之间轮动，以避免市场形成单向一致预期和拥挤；单一方向拉升或回调本身不等于护盘失效。",
+        "trigger": [
+          "护盘资金在权重、小票等方向之间切换",
+          "市场把某一方向的拉升或回调解读为护盘将沿单一路径持续或已经失效"
+        ],
+        "steps": [
+          "识别护盘资金是否在权重、小票等方向之间轮动",
+          "只拉权重而小票未跟随时，区分指数表现与市场情绪",
+          "拉小票伴随权重回调时，不据此单独判定护盘失败",
+          "避免将持续单向拉升视为可无限延续的路径"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261020-012",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第24行把“拉小票、权重回调”与“护盘不行”的主观误判并置，指向可复用的护盘轮动识别规则，而非仅点评当天权重下跌；但目前只有同一日期的单段表述，不能直接新增规则。",
+      "evidence_quote": "今天拉小票了，权重砸一砸，又觉得权重砸了，护盘不行了。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-20单日期证据；需其他日期确认权重回调与拉小票的轮动关系，以及排除护盘失效所需的独立信号。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "support-rotation-crowding",
+      "theme_name": "护盘方向轮动与单向拥挤",
+      "candidate_pattern": {
+        "slug": "support-rotation-crowding",
+        "name": "护盘方向轮动与单向拥挤",
+        "description": "护盘资金在权重、小票等方向之间轮动，以避免市场形成单向一致预期和拥挤；单一方向拉升或回调本身不等于护盘失效。",
+        "trigger": [
+          "护盘资金在权重、小票等方向之间切换",
+          "市场把某一方向的拉升或回调解读为护盘将沿单一路径持续或已经失效"
+        ],
+        "steps": [
+          "识别护盘资金是否在权重、小票等方向之间轮动",
+          "只拉权重而小票未跟随时，区分指数表现与市场情绪",
+          "拉小票伴随权重回调时，不据此单独判定护盘失败",
+          "避免将持续单向拉升视为可无限延续的路径"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261020-013",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 第24行只是建议回顾特定历史盘面，未说明应观察何种结构、指标或形成何种可复用判定，不能单独提炼为交易规则。",
+      "evidence_quote": "多把去年12月和今年7月底的盘面回顾回顾",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261022-001",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第36行明确给出“基民赎回→加速杀跌→阶段寻底”的因果链，属于可复用下跌机制；它与同段“先杀杠杆，然后杀基民”可合并观察，但仅来自同一视频、同一来源日期，不能直接新增规则。",
+      "evidence_quote": "基民赎回之后会带来一波的，就我们说的加速杀跌，啊，就是说一个阶段寻底的一个过程。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-20以外的另一条单日期记录并不适用：本条实际仅有2026-10-22单日期、单ASR来源；需跨日期确认赎回杀跌的适用范围，以及阶段寻底完成的确认与失效信号。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "leverage-fund-redemption-capitulation",
+      "theme_name": "杠杆出清与基民赎回寻底",
+      "candidate_pattern": {
+        "slug": "leverage-fund-redemption-capitulation",
+        "name": "杠杆出清与基民赎回寻底",
+        "description": "下跌过程中先出现杠杆出清，随后基民赎回带来加速杀跌，并进入阶段性寻底过程。",
+        "trigger": [
+          "市场下跌并出现杠杆出清",
+          "杠杆出清后出现基民赎回及机构被动砍仓"
+        ],
+        "steps": [
+          "先识别杠杆出清",
+          "再观察基民赎回及其带来的加速杀跌",
+          "将赎回后的加速杀跌作为阶段性寻底过程继续观察"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261022-002",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第34行以2015年和2022年为例，说明“留末不留初”仍有反弹且级别未必小，超越当日点位评论；但术语定义和反弹确认条件没有给出，且只有单日期ASR，保留观察。",
+      "evidence_quote": "留末不留初就一定有，对吧？没有任何希望吗？其实也不是。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "“留头不留尾、留末不留初”的具体划分及“反弹级别不会特别小”的确认条件均未说明；需其他来源日期澄清术语并验证适用范围，暂不生成候选规则。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "late-bull-rebound",
+      "theme_name": "牛市末段反弹",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261022-003",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第36行“先杀杠杆，然后杀基民”直接提出下跌阶段顺序，随后说明赎回带来加速杀跌，具有可复用机制内容；它与001同主题但同源同日，不满足新主题的跨日期要求。",
+      "evidence_quote": "先杀杠杆，然后杀基民。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-10-22单日期、单ASR来源；需跨日期验证该顺序是否稳定并补充各阶段识别信号，原文赎回跌幅与时长的口语阈值不宜由单条ASR直接固化。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "leverage-fund-redemption-capitulation",
+      "theme_name": "杠杆出清与基民赎回寻底",
+      "candidate_pattern": {
+        "slug": "leverage-fund-redemption-capitulation",
+        "name": "杠杆出清与基民赎回寻底",
+        "description": "下跌过程中先出现杠杆出清，随后基民赎回带来加速杀跌，并进入阶段性寻底过程。",
+        "trigger": [
+          "市场下跌并出现杠杆出清",
+          "杠杆出清后出现基民赎回及机构被动砍仓"
+        ],
+        "steps": [
+          "先识别杠杆出清",
+          "再观察基民赎回及其带来的加速杀跌",
+          "将赎回后的加速杀跌作为阶段性寻底过程继续观察"
+        ],
+        "thresholds": [],
+        "table_rules": [],
+        "falsification": [],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261022-004",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 第36行以“这位置”“今天有这迹象”限定当时点位和盘面，“龙哥肯定会去捞”是当日护盘预测，没有给出可复用的触发条件或失效规则。",
+      "evidence_quote": "龙哥肯定会去捞一把的啊，肯定会去捞。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261022-006",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第36行确有“期货这边的空头气势正盛的时候就很容易涨”，但 claim 引文在“对吧？”后省略了“现货还没止跌，你”且未标省略，不属于单纯空白或标点差异；同时未说明“涨”指期货、现货还是反弹，无法形成可靠规则。",
+      "evidence_quote": "而且这这周现货还没止跌呢，对吧？期货这边的空头气势正盛的时候就很容易涨。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "先回补准确引文并澄清“很容易涨”的指向及期货与现货的联动条件；目前只有2026-10-22单日期ASR，不能据此建立反转规则。",
+      "source_verified": false,
+      "source_issue": "raw 原文为“而且这这周现货还没止跌呢，对吧？现货还没止跌，你期货这边的空头气势正盛的时候就很容易涨。”；claim.evidence_quote 在“对吧？”后少了“现货还没止跌，你”，属于未标省略的文字差异。",
+      "review_confidence": "high",
+      "theme_key": "spot-futures-short-extreme-rebound",
+      "theme_name": "现货止跌与期货空头反转",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261022-007",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 第36至38行“今年最后一次”“不要割”“好东西拿住”是对2026-10-22当时阶段低点和持仓的即时判断，未定义“好东西”或阶段低点的通用识别条件，不能升格为新主题。",
+      "evidence_quote": "廉价的好东西，对吧？不要不要割，这是今年最后一次市场相对阶段低点了。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    }
+  ]
+}

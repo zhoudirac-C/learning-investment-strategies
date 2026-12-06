@@ -1,0 +1,297 @@
+{
+  "batch_id": "batch-010",
+  "reviews": [
+    {
+      "claim_id": "claim-20261022-006-d",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 第195行只记录当日下午护盘拉升时成交响应不足，未给出可跨日复用的护盘判定条件、阈值或操作步骤；“右侧信号未现”是 claim 的解读，不在该证据句中。",
+      "evidence_quote": "下午拉了一下，只放了一点点量，没多少资金响应。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261022-006-e",
+      "decision": "irrelevant",
+      "pattern_id": null,
+      "rationale": "raw 第24-66行只是比较6月与当前群体对做空的态度，并发出“交易者孤独”的感慨；没有说明如何据此识别情绪钟摆位置或制定操作，属于情绪轶事而非可复用规则。",
+      "evidence_quote": "与之前6月大盘4100多点，我做空的时候完全相反。现在已经出现，人们开始劝网络大V们去做空了，怎么我做空的时候，像个过街老鼠似的人人喊打？真应了那句老话：真正的交易者，注定是孤独的。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261104-001",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 能定位两段对应表述，但 claim 将末句写成“会更猛”，raw 为“会越猛”，超出空白、标点或明显 ASR 格式差异；整体也只是当日反弹与护盘观点，不足以形成规则。",
+      "evidence_quote": "如果大侠们继续保持看空，那么市场跟风盘小，拉起来更快，给散户造成的踏空心理越强，未来的加速上涨会更猛。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需将 claim 引文与 raw 的“会越猛”对齐并重新核验后再关闭；当前按原文核验失败保留 observing。",
+      "source_verified": false,
+      "source_issue": "raw 第175行是“未来的加速上涨会越猛”，claim 写成“未来的加速上涨会更猛”；还将 raw 的独立引号段落与下一段合并，存在非纯标点用字差异。",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261104-002",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 对应句为“带来更多的增量资金”，claim 漏掉“更多的”，不是空白、标点或 ASR 格式差异；同时 ch29 本身允许“有符合你模式的行情”时控仓参与，不能据此直接判 contradict。",
+      "evidence_quote": "如果大侠们不保持看空，要进场了，那么会带来增量资金，为我们抬轿子，虽然会涨的慢点有震荡，但筹码交换更充分，涨的更长久。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需补齐 raw 的“更多的”并重核 claim；引文修正前不得关闭或登记矛盾。",
+      "source_verified": false,
+      "source_issue": "raw 第185行为“那么会带来更多的增量资金”，claim evidence_quote 为“那么会带来增量资金”，漏掉“更多的”。",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261104-003",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第143行确有该仓位表述，外层「」仅为标点差异；但它紧跟“符合自身策略就做”，是护盘筑底当日的配置示例，不能给 ch29 的普适控仓规则新增固定“5层/半仓”阈值。可保留为高股息—弹性攻守配置主题，等待跨日证据。",
+      "evidence_quote": "后面可以把高股息等压舱石的仓位降到5层，当下用一半的仓位做弹性，足够了。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "本条只是2026-11-04的仓位示例，尚不能证明“5层/半仓”是通用阈值，也不足以 refine ch29；需与其他日期的攻守配置证据聚合，并明确适用条件与失效条件。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "high-dividend-elastic-barbell",
+      "theme_name": "高股息与弹性仓位攻守配置",
+      "candidate_pattern": {
+        "slug": "high-dividend-elastic-barbell",
+        "name": "高股息与弹性仓位攻守配置",
+        "description": "在存在弹性机会且希望保留防守手段、或中期事态未明时，可将约一半仓位用于弹性，其余仓位用于高股息压舱石或等待高股息回调；事态明朗后再调整。固定比例仍需跨日验证。",
+        "trigger": "存在符合自身策略的弹性机会，同时需要高股息压舱石或在不确定性下保持攻守兼备",
+        "steps": [
+          "先确认行情符合自身策略并评估风险承受能力",
+          "将弹性仓位与高股息压舱石或待配置资金分开管理",
+          "参考半仓弹性、半仓高股息或等待回调的示例，事态明朗后再调整"
+        ],
+        "thresholds": [
+          "弹性仓位示例为一半；2026-11-04高股息压舱石示例为原文“5层”，2026-11-05其余一半等待高股息回调，均不得视为已验证的永久阈值"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "跨日证据显示该配置只适用于特定单日，或在不明确的市场中不能实现攻守兼备且风险超出既定承受能力"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261104-004",
+      "decision": "rejected",
+      "pattern_id": null,
+      "rationale": "raw 第143行确有该表述，但说的是投资者在护盘筑底中因上证50先靠近60日线而逐步关注中证500/1000，并优先无杠杆ETF；ch47 则是龙哥护盘资金的买入顺序，行为主体和判定依据不同，且新增60日线条件，不能直接 reinforce。",
+      "evidence_quote": "之前左侧做指数，做上证50的选手，后面可以慢慢看看中证500和中证1000。慢就是快，这波护盘筑底，最先靠近60日线的，恰恰是50。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "原 reinforce 关联明显错误，且该条仅为2026-11-04的指数选择建议，应关闭错误关联，不作为 ch47 规则证据。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "",
+      "theme_name": "",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261104-005",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第195行完整支持“市场越疯，高股息越容易被错杀”的表述，外层引号不影响核验；这可作为风偏亢奋时防御资产轮动的假设，但单日概括和性格评价不足以直接形成独立规则。",
+      "evidence_quote": "市场越疯越好，因为越疯，高股息越容易被错杀误杀。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "只有2026-11-04关于疯涨与高股息错杀的概括，“越疯/错杀”没有量化定义，且原文夹杂性格评价；需跨日证据确认这是稳定的风格轮动机制，而非当日情绪表达。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "risk-appetite-defensive-rotation",
+      "theme_name": "风偏回升与避险资产轮动",
+      "candidate_pattern": {
+        "slug": "risk-appetite-defensive-rotation",
+        "name": "风偏回升与避险资产轮动",
+        "description": "市场风险偏好回升或情绪亢奋时，避险需求下降，电信等防御资产及高股息可能遭大资金抛售；高股息在疯涨阶段也可能被错杀。该主题用于识别风格轮动，不直接给出无条件买卖指令。",
+        "trigger": "市场风险偏好回升或投机情绪亢奋，避险情绪下降",
+        "steps": [
+          "确认市场风偏回升与避险情绪下降",
+          "观察防御或高股息资产是否出现大资金抛售或错杀",
+          "结合后续资金响应评估风格轮动是否持续"
+        ],
+        "thresholds": [
+          "原文未给出风偏、避险情绪、抛售规模或错杀幅度的量化阈值"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "市场风偏持续回升或情绪亢奋时，防御或高股息资产仍持续获得资金流入且未出现相对走弱"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261104-006",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第133行逐字支持卖出电信的风偏解释，外层引号仅为标点差异；它提出了“风偏回升—避险情绪下降—大资金卖出防御资产”的一般因果假设，但当前只有一次个股操作，不能立即升级为规则。",
+      "evidence_quote": "为什么昨天我要卖电信？因为市场风偏回升，资金避险的情绪就会下滑，你不卖，有的是大资金要卖。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "只有2026-11-04中国电信一次卖出举例，尚不能把大资金抛售推广到所有防御资产；需跨日和跨标的证据，并明确风偏回升的识别条件。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "risk-appetite-defensive-rotation",
+      "theme_name": "风偏回升与避险资产轮动",
+      "candidate_pattern": {
+        "slug": "risk-appetite-defensive-rotation",
+        "name": "风偏回升与避险资产轮动",
+        "description": "市场风险偏好回升或情绪亢奋时，避险需求下降，电信等防御资产及高股息可能遭大资金抛售；高股息在疯涨阶段也可能被错杀。该主题用于识别风格轮动，不直接给出无条件买卖指令。",
+        "trigger": "市场风险偏好回升或投机情绪亢奋，避险情绪下降",
+        "steps": [
+          "确认市场风偏回升与避险情绪下降",
+          "观察防御或高股息资产是否出现大资金抛售或错杀",
+          "结合后续资金响应评估风格轮动是否持续"
+        ],
+        "thresholds": [
+          "原文未给出风偏、避险情绪、抛售规模或错杀幅度的量化阈值"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "市场风偏持续回升或情绪亢奋时，防御或高股息资产仍持续获得资金流入且未出现相对走弱"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261105-001",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第16行完整支持缩量低开与放量冲高的反向机制，第38行还提示“别激动追高”；这是反弹阶段的可复用量价—情绪假设，但只有2026-11-05一个来源日期且没有量化阈值，故观察而非直接新增规则。",
+      "evidence_quote": "越缩量，越低开，觉得反弹不能持续的人越多，市场反而容易上涨的越快，因为跟风盘少，大资金可以快乐拉升。反过来，越放量，越冲高，觉得反弹能持续的人越多，市场反而容易震荡回落，因为做短线的大资金会趁着放量止盈做T，把货出给追高的散户。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需补充不同 source_date 的反弹案例，并明确缩量/放量、低开/冲高及“人越多”的可观察口径；当前仅形成候选，不输出 new_theme。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "high",
+      "theme_key": "rebound-volume-sentiment-asymmetry",
+      "theme_name": "反弹期量价与跟风情绪不对称",
+      "candidate_pattern": {
+        "slug": "rebound-volume-sentiment-asymmetry",
+        "name": "反弹期量价与跟风情绪不对称",
+        "description": "反弹阶段，缩量低开且市场普遍怀疑持续性时，跟风盘少，大资金拉升阻力较小，价格反而可能更快上涨；放量冲高且一致性乐观时，短线大资金可能止盈做T并向追高散户出货，价格反而容易震荡回落。该关系是倾向而非确定性预测。",
+        "trigger": "反弹走势中出现缩量低开或放量冲高，并伴随对反弹持续性的悲观或乐观预期",
+        "steps": [
+          "区分反弹中的缩量低开与放量冲高",
+          "缩量低开且悲观预期增多时，观察跟风盘与大资金拉升情况",
+          "放量冲高且乐观预期增多时，警惕短线资金止盈做T，不激动追高"
+        ],
+        "thresholds": [
+          "原文未给出成交量变化百分比、低开或冲高幅度及情绪人数阈值"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "跨日反弹样本中，缩量低开且悲观时仍持续走弱，或放量冲高且乐观时仍稳定上行，并不能由其他市场因素解释"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261105-002",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第36行逐字支持，但明确是“目前就我个人而言”，且以中期不确定性为背景，不是对 ch29“市场走弱且无符合模式”空仓分支的通用修正；可与高股息—弹性攻守配置主题跨日聚合。",
+      "evidence_quote": "目前就我个人而言，做弹性一半的仓位就够了，剩下的一半，等着高股息掉下来了继续捡便宜。攻守兼备，等事态发展明了后再做调整。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "单条只是2026-11-05的个人仓位安排，不能独立 refine ch29 或新增固定半仓规则；需与其他日期证据确认适用条件、比例是否稳定及调整触发。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "high-dividend-elastic-barbell",
+      "theme_name": "高股息与弹性仓位攻守配置",
+      "candidate_pattern": {
+        "slug": "high-dividend-elastic-barbell",
+        "name": "高股息与弹性仓位攻守配置",
+        "description": "在存在弹性机会且希望保留防守手段、或中期事态未明时，可将约一半仓位用于弹性，其余仓位用于高股息压舱石或等待高股息回调；事态明朗后再调整。固定比例仍需跨日验证。",
+        "trigger": "存在符合自身策略的弹性机会，同时需要高股息压舱石或在不确定性下保持攻守兼备",
+        "steps": [
+          "先确认行情符合自身策略并评估风险承受能力",
+          "将弹性仓位与高股息压舱石或待配置资金分开管理",
+          "参考半仓弹性、半仓高股息或等待回调的示例，事态明朗后再调整"
+        ],
+        "thresholds": [
+          "弹性仓位示例为一半；2026-11-04高股息压舱石示例为原文“5层”，2026-11-05其余一半等待高股息回调，均不得视为已验证的永久阈值"
+        ],
+        "table_rules": [],
+        "falsification": [
+          "跨日证据显示该配置只适用于特定单日，或在不明确的市场中不能实现攻守兼备且风险超出既定承受能力"
+        ],
+        "computable": false,
+        "core": false,
+        "validation": {}
+      }
+    },
+    {
+      "claim_id": "claim-20261105-003",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第20-22行支持民主党政策偏好与当日板块涨跌归因，但这是2026年中期选举这一特定事件下的因果解释，不能直接泛化为稳定政治周期交易规则；保留观察。",
+      "evidence_quote": "民主党会限制AI的快速发展，数据中心建设放缓，这是昨夜美股硬件科技和今天韩股大跌的核心原因。好的一点是，民主党不喜欢搞关税战，不想干伊朗，喜欢清洁能源。这就是原油大跌，黄金、金属上涨，风光锂、创新药，等等板块上涨的核心原因。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "仅有2026-11-05单一事件与来源日期，且原文使用“核心原因”的强因果表述而无论证过程；需后续不同日期的政策与价格证据，区分短期不确定性和中期政策预期后再考虑候选规则。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "party-policy-sector-rotation",
+      "theme_name": "政党政策偏好与板块轮动",
+      "candidate_pattern": null
+    },
+    {
+      "claim_id": "claim-20261105-004",
+      "decision": "observing",
+      "pattern_id": null,
+      "rationale": "raw 第28行逐字支持“限制发展速度不等于停止发展”及AI叙事不必然一致转向，但结论依附民主党掌权和当日AI板块语境，“逢低”也没有可操作定义，暂作单日期观察主题。",
+      "evidence_quote": "民主党只是不想AI发展太快，挤压就业，并不是不发展AI。所以市场关于AI的叙事，并非会一致性转向，依然会有逢低去做多的。",
+      "conflict_quote": "",
+      "set": {},
+      "note": "需补充不同日期的AI政策与资金表现，明确何为政策仅限制节奏、何为叙事一致转向及逢低条件；当前证据不足以形成通用规则。",
+      "source_verified": true,
+      "source_issue": "",
+      "review_confidence": "medium",
+      "theme_key": "ai-policy-narrative-divergence",
+      "theme_name": "AI政策约束与叙事分化",
+      "candidate_pattern": null
+    }
+  ]
+}
